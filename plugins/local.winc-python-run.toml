@@ -1,0 +1,10 @@
+repository = "FogInTheClouds/Winc-Python-Run"
+owner_id = 128776288
+repository_id = 1502630828
+path = "plugins/python-run"
+version = "1.0.0"
+commit = "aa63bd5bc4c90bca3ece967f1e33dce37e887cd1"
+
+[[authors]]
+name = "FogInTheClouds"
+github = "FogInTheClouds"
