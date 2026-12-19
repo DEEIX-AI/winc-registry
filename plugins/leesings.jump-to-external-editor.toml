@@ -1,0 +1,10 @@
+repository = "leesings/winc-jump-to-external-editor"
+owner_id = 43227866
+repository_id = 1502216080
+path = "plugins/jump-to-external-editor"
+version = "0.6.0"
+commit = "d710306b417a93bbdaf8d6cef7a639efab0376ce"
+
+[[authors]]
+name = "leesings"
+github = "leesings"
