@@ -1,0 +1,10 @@
+repository = "tonybengue/winc-plugins"
+owner_id = 25368989
+repository_id = 1504863767
+path = "plugins/french-pack"
+version = "1.0.0"
+commit = "c1d4179f466d23434801238c8c9fd5c9da986e45"
+
+[[authors]]
+name = "Tony Bengué"
+github = "tonybengue"
