@@ -6,11 +6,11 @@
         "zh-CN": "通过 WebDAV 快照在设备间同步 Winc 用户配置和已安装插件文件。",
         "zh-Hant": "透過 WebDAV 快照在裝置間同步 Winc 使用者設定和已安裝外掛檔案。"
       },
-      "detailSha256": "53c50d2f6cf714c47637ec05be49654bda2e24c42450c7c459ec7d003a99b487",
+      "detailSha256": "ef62d61c685888e89429b5a5ae3ef05d00a34ba7ac0c1a4764cc38049d5943cb",
       "download": {
-        "filesSha256": "d5ced5b7ab6ab2f6f6d7924aa48b6641f39f9456013e31aa2948dd90c940b6a9",
+        "filesSha256": "788ff007bab433e031f16aabe517f98e414c27a8cecfb06206774cf2d136b587",
         "type": "github-archive",
-        "url": "https://codeload.github.com/Atticus6/winc-webdav-sync/zip/1cf0c60bc9a0a6a32f0e87bab181bd56150c9e60"
+        "url": "https://codeload.github.com/Atticus6/winc-webdav-sync/zip/3d836402ea11e099a5da357721edabe3543473b6"
       },
       "id": "atticus6.webdav-sync",
       "kind": "declarative",
@@ -23,10 +23,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "a93dd227bbcbcfd761abd93953e4a8e45f5aa91d52b01e7b4d1ae3f65f623608",
+      "registrationSha256": "d28d804e0c80262ae0fa7e8de4e1fdde4d4cc65891c9a08f9aab2f481f5e23b8",
       "source": {
-        "commit": "1cf0c60bc9a0a6a32f0e87bab181bd56150c9e60",
-        "committedAt": "2026-12-20T13:59:42+08:00",
+        "commit": "3d836402ea11e099a5da357721edabe3543473b6",
+        "committedAt": "2026-12-21T10:36:58+08:00",
         "official": false,
         "ownerId": "94210351",
         "path": "plugins/webdav-sync",
@@ -34,7 +34,7 @@
         "url": "https://github.com/Atticus6/winc-webdav-sync"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "winc": ">=0.3.798"
     },
     {
@@ -73,6 +73,37 @@
       "status": "active",
       "version": "1.1.1",
       "winc": ">=0.3.798"
+    },
+    {
+      "descriptions": {
+        "en-US": "A dark blue-purple theme with vivid syntax colors, based on Dark Plus Moon Lite."
+      },
+      "detailSha256": "b81e9d3f8cb9b2d0801ebd37fcefca76d0ce545da2d7ccae5308065243398497",
+      "download": {
+        "filesSha256": "f470d24c2b623dc6dc7c13f5388fa7ea9582b540768c9948257a801e18b60c41",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/MosaicAccount/winc-dark-moon-plugin/zip/c0a9a698fafed2ffccb1f89acf559157be9cf4fa"
+      },
+      "id": "darkmoon.themes",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Dark Moon"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "4e0a8dca405e104e140f8fa520d7c2f097fa6f7358b05027422dec08d8f4955c",
+      "source": {
+        "commit": "c0a9a698fafed2ffccb1f89acf559157be9cf4fa",
+        "committedAt": "2026-12-21T17:40:33+08:00",
+        "official": false,
+        "ownerId": "66773914",
+        "path": "plugins/dark-moon",
+        "repositoryId": "1505210013",
+        "url": "https://github.com/MosaicAccount/winc-dark-moon-plugin"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.3.978"
     },
     {
       "descriptions": {
@@ -147,11 +178,11 @@
         "en-US": "Review changes and history, stage files, resolve conflicts, update and commit Subversion working copies in Winc.",
         "zh-CN": "在 Winc 中查看改动和日志、暂存文件、解决冲突、更新和提交 Subversion 工作副本。"
       },
-      "detailSha256": "62e13c3ec737e2faf5640936c679e700329c49f9ecd88daa85122b9d9492046e",
+      "detailSha256": "4cb509ca49a90944e5bbb65f765d69fad09e177cf11c69af0cf4838ad34e90ff",
       "download": {
-        "filesSha256": "d9153b6c53d8dbfb0203b0f4866d2457ee0f8276a02efd18a8cd67531a69c73b",
+        "filesSha256": "f57a2671a0e448fc2a563627e4e2711a50757b91cd17a49f719d42b47b347c21",
         "type": "github-archive",
-        "url": "https://codeload.github.com/lizhian/winc-svn-plugin/zip/d13e36478078b33420decd4afda63f784d19e206"
+        "url": "https://codeload.github.com/lizhian/winc-svn-plugin/zip/4a18b216acdf8ac4e61020d46b17b3015ca545f9"
       },
       "id": "lizhian.svn",
       "kind": "declarative",
@@ -162,10 +193,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "96222be6a7804cb35f20961754bfcc1f8e30103910ab38a6849d155613dd6c02",
+      "registrationSha256": "9091bb629eead3cb94f0467743bf6586eaf068c0c4728f768965c2fc42f3be34",
       "source": {
-        "commit": "d13e36478078b33420decd4afda63f784d19e206",
-        "committedAt": "2026-12-20T21:24:27+08:00",
+        "commit": "4a18b216acdf8ac4e61020d46b17b3015ca545f9",
+        "committedAt": "2026-12-21T09:28:50+08:00",
         "official": false,
         "ownerId": "39126397",
         "path": "plugins/winc-svn-plugin",
@@ -173,8 +204,39 @@
         "url": "https://github.com/lizhian/winc-svn-plugin"
       },
       "status": "active",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "winc": ">=0.3.798"
+    },
+    {
+      "descriptions": {
+        "en-US": "Russian (ru-RU) interface localization for Winc."
+      },
+      "detailSha256": "e75d1ba224f19ef348c96abe0894e0f8744ae879c588968510c8f242a43ceff7",
+      "download": {
+        "filesSha256": "35ce2209d4aeee7f3133b0e2ce271e88fb8c92e813888eb5eb5b47b945d8eb7b",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/NeroWolfe75/winc-russian/zip/a80b80b4f6fd13d17dd96633a4d9cf1c0fcee6c7"
+      },
+      "id": "nerowolfe75.russian",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Russian Language Pack"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "7f3a64ecfa21ed92784beb340dd7ea7e8c13265b4f6a3dc3322502864008de42",
+      "source": {
+        "commit": "a80b80b4f6fd13d17dd96633a4d9cf1c0fcee6c7",
+        "committedAt": "2026-12-21T19:45:36+06:00",
+        "official": false,
+        "ownerId": "311538264",
+        "path": "plugins/russian",
+        "repositoryId": "1505702779",
+        "url": "https://github.com/NeroWolfe75/winc-russian"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.978"
     },
     {
       "descriptions": {
@@ -210,6 +272,37 @@
       "status": "active",
       "version": "0.3.0",
       "winc": ">=0.3.601"
+    },
+    {
+      "descriptions": {
+        "en-US": "French interface language pack for Winc."
+      },
+      "detailSha256": "bf96267ed8c1707c8fac734958ed04c41498ef218da971d9960e045f71c3c5ca",
+      "download": {
+        "filesSha256": "2762b3ed992a49bd84ec166cadc16ab9cfb082f1abbdac12e2e965a97b0f7807",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/tonybengue/winc-plugins/zip/c1d4179f466d23434801238c8c9fd5c9da986e45"
+      },
+      "id": "tonybengue.french-pack",
+      "kind": "declarative",
+      "names": {
+        "en-US": "French Language Pack"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "0f8bc9227752b87c23374ca624b250ca2633c42079f103f99b15b17864ec23ba",
+      "source": {
+        "commit": "c1d4179f466d23434801238c8c9fd5c9da986e45",
+        "committedAt": "2026-12-20T22:51:32+01:00",
+        "official": false,
+        "ownerId": "25368989",
+        "path": "plugins/french-pack",
+        "repositoryId": "1504863767",
+        "url": "https://github.com/tonybengue/winc-plugins"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.978"
     },
     {
       "descriptions": {
@@ -426,11 +519,11 @@
         "en-US": "Build, check and run Docker images, manage Docker Compose services and containers, with Dockerfile and Compose snippets. Uses the docker command.",
         "zh-CN": "构建、检查与运行 Docker 镜像，管理 Docker Compose 服务与容器，并提供 Dockerfile 与 Compose 代码片段。使用 docker 命令。"
       },
-      "detailSha256": "097d97cca9659d44268a71cd05d93676835c3ce93934440e5135daba68cb0791",
+      "detailSha256": "2fd204ea127a561a6ae84eee5a0406ee21f40cfd206ce63adf5a2403def8352e",
       "download": {
-        "filesSha256": "e78cc7b55739719319205d412c3065f292e07bdd3839636ceebe7cf3311a94df",
+        "filesSha256": "55d4435d8b8ef84263b3e3e010cb4dab48a89cd068c6cda77fee8dbae46f7f05",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/728e17134d6362f3502dc0c4cdf1b23673aeb869"
       },
       "id": "winc.docker",
       "kind": "declarative",
@@ -442,10 +535,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "5e40673af2ac754882000de651966f495ad277e368da8773cc0a7aee742198cf",
+      "registrationSha256": "862df71c5725b30405cb1755964f02bb800e2d2dd450bf3b85a63f1d3bfce60b",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "728e17134d6362f3502dc0c4cdf1b23673aeb869",
+        "committedAt": "2026-12-20T22:05:52Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/docker",
@@ -453,7 +546,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -776,11 +869,11 @@
         "en-US": "Run Java source files with the java launcher, check them with javac, try code in JShell, and insert common snippets.",
         "zh-CN": "以 java 启动器运行 Java 源文件，以 javac 检查源文件，在 JShell 中试运行代码，并提供常用代码片段。"
       },
-      "detailSha256": "2a73a44fa009d7968c7dedf8162a59585e6d8d6d4f7b585e633b4a776739ac84",
+      "detailSha256": "7fd938b2739d76db092a862bf9403c3dfc86b012bf1a8a11315a47fbb1c07ab7",
       "download": {
-        "filesSha256": "87e60ffc80099daeb5c03783fb44fd4d9f0234c7c617b20e9275226e11cfd0f5",
+        "filesSha256": "da968b5d0fa24e90b6fbd6e8bc2c9b02e514f28150664cf53da20fe458c84386",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/728e17134d6362f3502dc0c4cdf1b23673aeb869"
       },
       "id": "winc.java",
       "kind": "declarative",
@@ -792,10 +885,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "a9a16f69026ddb8f521dbdff5596678b184faec17ec2faf12b353e5d6271b3c6",
+      "registrationSha256": "c07356c6dbe024526b45cf3b841d41bcba932ee9d4b018124826e2c0ef9c67ce",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "728e17134d6362f3502dc0c4cdf1b23673aeb869",
+        "committedAt": "2026-12-20T22:05:52Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/java",
@@ -803,7 +896,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -916,11 +1009,11 @@
         "en-US": "Apply, diff and delete Kubernetes manifests, list pods, follow logs, watch rollouts, forward ports and switch contexts and namespaces with kubectl, with snippets for common manifests.",
         "zh-CN": "使用 kubectl 应用、比较与删除 Kubernetes 清单，列出 Pod，持续查看日志，跟踪发布进度，转发端口，以及切换上下文与命名空间，并提供常用清单的代码片段。"
       },
-      "detailSha256": "78634e80c39217e874dc461a877a5382fe626c110711b88d47971beec2d99632",
+      "detailSha256": "b0229203b2bc10e9d60217744079d1e6d5bbd01c501acc8e20c93d3d953964d1",
       "download": {
-        "filesSha256": "ab412a4faf02e82a105dece4c822b0447d3e48ef370fbb495a9e92caab1c4e59",
+        "filesSha256": "8be5be64a5c065e9a67302a33d632a7ccfdf2b933046fdac505d02d965465292",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/728e17134d6362f3502dc0c4cdf1b23673aeb869"
       },
       "id": "winc.kubernetes",
       "kind": "declarative",
@@ -932,10 +1025,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "4dbdba420fa0307ec924cedc5fd0f2e62513917b9ed81fa80e6ad195fb47e870",
+      "registrationSha256": "cece9d85bf130c2c92a1a8de131844596a8888302581c9f4b1fd0a45d26be69e",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "728e17134d6362f3502dc0c4cdf1b23673aeb869",
+        "committedAt": "2026-12-20T22:05:52Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/kubernetes",
@@ -943,7 +1036,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "winc": ">=0.2.713"
     },
     {
@@ -1441,11 +1534,11 @@
         "en-US": "Run, build, test, lint and format Cargo projects, run single Rust files with rustc, show compiler errors in the editor, and insert common snippets.",
         "zh-CN": "运行、构建、测试、检查与格式化 Cargo 项目，以 rustc 运行单个 Rust 文件，在编辑器中显示编译错误，并提供常用代码片段。"
       },
-      "detailSha256": "c3620242da22381f559b7ea4245c1c9fd796fd5a42bdcb635a4fdcd2a9f6ad3a",
+      "detailSha256": "d8617f6dda8b4c698c8929dac42048d64c300d9789433804f41cf5450f5ad72e",
       "download": {
-        "filesSha256": "c1c65638097cf0f6b5a6fc43ab1145bf23067bc29b53b10dab0bac5192750dcd",
+        "filesSha256": "03e7c20ee7bc86f6e71b301c7be4e67098f65b648ccce64b1334b75ff062d6c4",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/728e17134d6362f3502dc0c4cdf1b23673aeb869"
       },
       "id": "winc.rust",
       "kind": "declarative",
@@ -1457,10 +1550,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "8b54ac7773e28c68253b5e6233c36613dd20c56112ea1d75962a5aeb597ad87f",
+      "registrationSha256": "7b0e78e4c52c0e1527654336df71dd56f9652dba1ae38e325ee98f0404290241",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "728e17134d6362f3502dc0c4cdf1b23673aeb869",
+        "committedAt": "2026-12-20T22:05:52Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/rust",
@@ -1468,7 +1561,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -1645,10 +1738,49 @@
       "status": "active",
       "version": "1.1.1",
       "winc": ">=0.2.713"
+    },
+    {
+      "descriptions": {
+        "en-US": "Back up Winc settings and installed plugins to WebDAV, and restore trusted snapshots.",
+        "zh-CN": "将 Winc 设置和已安装插件备份到 WebDAV，并从可信快照恢复。"
+      },
+      "detailSha256": "363619a8c0401c27a44c04a7a47ad57dbe4075841b78bbeecee445db642b5cba",
+      "download": {
+        "filesSha256": "bda7a0a29582dd7d248633e06377fa4053e9cdb4b7ec14fbf2339ca3c6c60c6a",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Zitann/Winc-WebDAV/zip/278fe7743ca4b76220613cb8558d9107f0f85559"
+      },
+      "id": "zitann.webdav",
+      "kind": "declarative",
+      "names": {
+        "en-US": "WebDAV Sync",
+        "zh-CN": "WebDAV 同步"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "1ac347ce6584f9bcf5243eeacda791cb7f2945f79cbe90760a2d90ad0bbd558f",
+      "source": {
+        "commit": "278fe7743ca4b76220613cb8558d9107f0f85559",
+        "committedAt": "2026-12-21T11:36:54+08:00",
+        "official": false,
+        "ownerId": "165820058",
+        "path": "plugins/webdav",
+        "repositoryId": "1505088733",
+        "url": "https://github.com/Zitann/Winc-WebDAV"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-20T20:26:34+00:00",
-  "registryCommit": "1489f8e192de257644d93e6de71b3125a26a74ca",
+  "publishedAt": "2026-12-21T16:04:48+00:00",
+  "registryCommit": "0976979729c67ceaf5e17866f4d5a6875053909d",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
