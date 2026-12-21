@@ -76,6 +76,41 @@
     },
     {
       "descriptions": {
+        "en-US": "Coral language support: syntax highlighting, snippets and language server.",
+        "zh-CN": "Coral 语言支持：语法高亮、代码片段和语言服务器。"
+      },
+      "detailSha256": "457eafdb688ce1b97a2453b9ab101ab41dd7416b452bfa93566779a47670b0c5",
+      "download": {
+        "filesSha256": "65435c7ee74d0ff039701de9ffbd76f1155fc2b199c23d7bb6c0f8bd01c354e6",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/coralc-lang/coral-winc/zip/c749f0acacfa2b537341665d212ce7206edc4f5c"
+      },
+      "id": "coral-lang.coral",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Coral",
+        "zh-CN": "Coral"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "220a3ab40dd1cecf97e001c31c4d1948ddd479a525720ea1040dd0bceb9caffb",
+      "source": {
+        "commit": "c749f0acacfa2b537341665d212ce7206edc4f5c",
+        "committedAt": "2026-12-21T20:28:42+01:00",
+        "official": false,
+        "ownerId": "176749239",
+        "path": "plugins/coral",
+        "repositoryId": "1506089503",
+        "url": "https://github.com/coralc-lang/coral-winc"
+      },
+      "status": "active",
+      "version": "0.2.0",
+      "winc": ">=0.3.978"
+    },
+    {
+      "descriptions": {
         "en-US": "A dark blue-purple theme with vivid syntax colors, based on Dark Plus Moon Lite."
       },
       "detailSha256": "b81e9d3f8cb9b2d0801ebd37fcefca76d0ce545da2d7ccae5308065243398497",
@@ -272,6 +307,74 @@
       "status": "active",
       "version": "0.3.0",
       "winc": ">=0.3.601"
+    },
+    {
+      "descriptions": {
+        "en-US": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
+        "tr-TR": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır."
+      },
+      "detailSha256": "5a1b405d0e28665a8f6c0914ad6a074d0b9dfdf88288a202e19a6d097c553906",
+      "download": {
+        "filesSha256": "950b1e33b1b9c51a2d58174aa70900a1a7a455c09d819c080dd92c14f4e98a46",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/df9316804b9d8dbf3d3c06dfbe0739e2372d515a"
+      },
+      "id": "safabey.marpforwinc",
+      "kind": "declarative",
+      "names": {
+        "en-US": "MarpForWinc",
+        "tr-TR": "MarpForWinc"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "3cc434f9ce0baec1a6ddace818557d92e690d8329ec22a013bc86bd3ed12cd08",
+      "source": {
+        "commit": "df9316804b9d8dbf3d3c06dfbe0739e2372d515a",
+        "committedAt": "2026-12-21T23:39:46+03:00",
+        "official": false,
+        "ownerId": "173794567",
+        "path": "plugins/MarpForWinc",
+        "repositoryId": "1502656822",
+        "url": "https://github.com/safabey/safabey-winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
+        "en-US": "Turkish language support for Winc Editor.",
+        "tr-TR": "Winc Editör için Türkçe dil desteği."
+      },
+      "detailSha256": "597b9ff576ca7947deca2b122105edb7a54d570068c6890e95736bd4dabf083c",
+      "download": {
+        "filesSha256": "c69d113465a89de3ad42f83fd540b70f03a08cbf5259defcf02ccb646b917c76",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/8dba611fa292f1c92b8441b619a55c375c38fc48"
+      },
+      "id": "safabey.turkish-lang-package",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Turkish Language Package",
+        "tr-TR": "Türkçe Dil Paketi"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "ffbdac422ad0760faf6c5809be0a8e883e740871095485020322de2e9dbfee53",
+      "source": {
+        "commit": "8dba611fa292f1c92b8441b619a55c375c38fc48",
+        "committedAt": "2026-12-21T23:04:31+03:00",
+        "official": false,
+        "ownerId": "173794567",
+        "path": "plugins/TurkishLang",
+        "repositoryId": "1502656822",
+        "url": "https://github.com/safabey/safabey-winc-plugins"
+      },
+      "status": "active",
+      "version": "1.1.0",
+      "winc": ">=0.3.1030"
     },
     {
       "descriptions": {
@@ -1779,8 +1882,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-21T22:28:36+00:00",
-  "registryCommit": "234ce45fbece13842e36a81cdf8cfb4335e9e6a1",
+  "publishedAt": "2026-12-21T22:32:44+00:00",
+  "registryCommit": "104a0492530e3eed66cd65f1c44521d065ee50da",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
