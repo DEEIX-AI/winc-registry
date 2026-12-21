@@ -1,0 +1,10 @@
+repository = "MosaicAccount/winc-dark-moon-plugin"
+owner_id = 66773914
+repository_id = 1505210013
+path = "plugins/dark-moon"
+version = "0.1.0"
+commit = "08681bdcda5db6638789f2952c3b4fef75e356ca"
+
+[[authors]]
+name = "MosaicAccount"
+github = "MosaicAccount"
