@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/scala"
-version = "1.2.0"
-commit = "164d952996be91d07b64128ae4f0055eae0a6231"
+version = "1.2.1"
+commit = "bd4425692089cc7782025b64fee22be50e4ecf4e"
