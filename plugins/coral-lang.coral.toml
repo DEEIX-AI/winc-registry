@@ -2,8 +2,8 @@ repository = "coralc-lang/coral-winc"
 owner_id = 176749239
 repository_id = 1506089503
 path = "plugins/coral"
-version = "0.1.0"
-commit = "6873977d41bf5816379123b8ac0cddb3c21b5065"
+version = "0.2.0"
+commit = "c749f0acacfa2b537341665d212ce7206edc4f5c"
 
 [[authors]]
 name = "Hadron"
