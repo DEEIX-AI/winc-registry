@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/maven"
-version = "1.1.2"
-commit = "59de07c8a1acb460e0d60472d6fc0c2f51077522"
+version = "1.2.0"
+commit = "bd4425692089cc7782025b64fee22be50e4ecf4e"
