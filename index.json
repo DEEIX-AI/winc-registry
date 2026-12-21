@@ -1569,11 +1569,11 @@
         "en-US": "Run Scala files with Scala CLI, format them with Scalafmt, and compile, run and test sbt projects.",
         "zh-CN": "使用 Scala CLI 运行 Scala 文件，使用 Scalafmt 格式化，以及编译、运行和测试 sbt 项目。"
       },
-      "detailSha256": "c2ddce69c90898fe8cca3346ad94d147068b25b7da25e58b1f09473fbe54a97b",
+      "detailSha256": "02c601833c5daac9264cd2b9ea07f2029b68501ececb14a53657b207f030e14e",
       "download": {
-        "filesSha256": "57805d3d5253442e87203e241ada1889a035f6b4f71217302404572b36e2e48f",
+        "filesSha256": "94e655eaa4b14b63ba2cf397b4b7ff71af3b36282d57d170dc2f41e2ab6843f0",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/164d952996be91d07b64128ae4f0055eae0a6231"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/bd4425692089cc7782025b64fee22be50e4ecf4e"
       },
       "id": "winc.scala",
       "kind": "declarative",
@@ -1585,10 +1585,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "d1e5d3ab3ce57aa2a9e911a93ae6b5ad0e43405035af9d0d7ba8fc0a57c6a2fb",
+      "registrationSha256": "517b605ef23072f1f3c086887a99dc14f61104f6bfee6f0e83577dcdd0428346",
       "source": {
-        "commit": "164d952996be91d07b64128ae4f0055eae0a6231",
-        "committedAt": "2026-12-20T19:23:29Z",
+        "commit": "bd4425692089cc7782025b64fee22be50e4ecf4e",
+        "committedAt": "2026-12-21T16:41:20Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/scala",
@@ -1596,7 +1596,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.3.539"
     },
     {
@@ -1779,8 +1779,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-21T16:04:48+00:00",
-  "registryCommit": "0976979729c67ceaf5e17866f4d5a6875053909d",
+  "publishedAt": "2026-12-21T17:53:38+00:00",
+  "registryCommit": "50dcd344cdc6a4b5a4526249961cdade4f3b24d6",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
