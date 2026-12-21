@@ -1,0 +1,10 @@
+repository = "NeroWolfe75/winc-russian"
+owner_id = 311538264
+repository_id = 1505702779
+path = "plugins/russian"
+version = "1.0.0"
+commit = "a80b80b4f6fd13d17dd96633a4d9cf1c0fcee6c7"
+
+[[authors]]
+name = "NeroWolfe75"
+github = "NeroWolfe75"
