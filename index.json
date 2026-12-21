@@ -1184,11 +1184,11 @@
         "en-US": "Build, test and package Maven projects with the Maven Wrapper or mvn.",
         "zh-CN": "以 Maven Wrapper 或 mvn 构建、测试与打包 Maven 项目。"
       },
-      "detailSha256": "79b9c7a3c98ac58ef1b10f2d7eab8d1911e4f160d73be8c23dbf05775e426def",
+      "detailSha256": "99d21e4f858ff6483c09080cb5d02e8681a67e4aced82cf84d48b1221d20e365",
       "download": {
-        "filesSha256": "ba8b47b1f59ab5d89a08edaa51cb90cd0da0946f360290272325514b8154ea95",
+        "filesSha256": "ed385e67cbd2f21d5aa987d2a03203ba0abeeae559074ac26406ca69a286847b",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/bd4425692089cc7782025b64fee22be50e4ecf4e"
       },
       "id": "winc.maven",
       "kind": "declarative",
@@ -1200,10 +1200,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "ca551dbf13a5c6e8955c9f43658bc980ec7d46862cf68183f07becaab00fcf07",
+      "registrationSha256": "07b72536d269b641308cf647c2284c1c5af16e9ec2b23c37c6cbf4642401be6c",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "bd4425692089cc7782025b64fee22be50e4ecf4e",
+        "committedAt": "2026-12-21T16:41:20Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/maven",
@@ -1211,8 +1211,8 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
-      "winc": ">=0.2.713"
+      "version": "1.2.0",
+      "winc": ">=0.3.539"
     },
     {
       "descriptions": {
@@ -1779,8 +1779,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-21T17:53:38+00:00",
-  "registryCommit": "50dcd344cdc6a4b5a4526249961cdade4f3b24d6",
+  "publishedAt": "2026-12-21T22:28:36+00:00",
+  "registryCommit": "234ce45fbece13842e36a81cdf8cfb4335e9e6a1",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
