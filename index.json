@@ -246,11 +246,11 @@
       "descriptions": {
         "en-US": "Russian (ru-RU) interface localization for Winc."
       },
-      "detailSha256": "f8e7eed57ac74ba02963cfbd18b6f4f07271d0b05cd3979bada1c60df4badcab",
+      "detailSha256": "2c6884a64e4b64b97c4f27c9340d9236e44a16f1613266f0fcf63a3ff9231e63",
       "download": {
-        "filesSha256": "f1756fd98a80bcbc5e1fe045e338d89387b623101cfa508dd02379ac7db702aa",
+        "filesSha256": "12043f934b4517045f6c663c22f1c3fc54f5dd61e2d366bd0991689cded96211",
         "type": "github-archive",
-        "url": "https://codeload.github.com/NeroWolfe75/winc-russian/zip/a5959660f41e1a2c795e1f4e17f6ed44258113c9"
+        "url": "https://codeload.github.com/NeroWolfe75/winc-russian/zip/6436d767915017381b19ae4c58d72334a6a48b83"
       },
       "id": "nerowolfe75.russian",
       "kind": "declarative",
@@ -259,10 +259,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "2e0e090b3c62ec449fa564266a27a8bbc411f03d2b6590f928d29c40d1b9e18a",
+      "registrationSha256": "c39f00a8cd0c60050c1a138bf30e7337a8a532ba47ebcfd135de245a3d3e1590",
       "source": {
-        "commit": "a5959660f41e1a2c795e1f4e17f6ed44258113c9",
-        "committedAt": "2026-12-22T15:12:00+06:00",
+        "commit": "6436d767915017381b19ae4c58d72334a6a48b83",
+        "committedAt": "2026-12-22T20:58:22+06:00",
         "official": false,
         "ownerId": "311538264",
         "path": "plugins/russian",
@@ -270,7 +270,7 @@
         "url": "https://github.com/NeroWolfe75/winc-russian"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "winc": ">=0.3.978"
     },
     {
@@ -1882,8 +1882,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-22T12:08:19+00:00",
-  "registryCommit": "0c3523b2354b30075bffdbf4e0d045c00fe1c06c",
+  "publishedAt": "2026-12-22T16:07:35+00:00",
+  "registryCommit": "24ffe65b8bcab26d74b7cf156f1d39526b20d893",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
