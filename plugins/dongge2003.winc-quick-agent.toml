@@ -1,0 +1,10 @@
+repository = "dongge2003/winc-quick-agent"
+owner_id = 141068109
+repository_id = 1507745836
+path = "plugins/winc-quick-agent"
+version = "0.6.1"
+commit = "f1fdca08cfef3bc3c40cda1a9934ce3e7539a073"
+
+[[authors]]
+name = "dongge2003"
+github = "dongge2003"
