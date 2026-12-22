@@ -2,8 +2,8 @@ repository = "smegasberla/winc-c3"
 owner_id = 238483066
 repository_id = 1507739232
 path = "plugins/c3"
-version = "1.0.0"
-commit = "adbc2316e55a734f5fe7f77a61d2b264f47c9476"
+version = "1.1.0"
+commit = "d1e96075407c6e43367e22579f93982d781a03f8"
 
 [[authors]]
 name = "smegasberla"
