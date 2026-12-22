@@ -2,8 +2,8 @@ repository = "NeroWolfe75/winc-russian"
 owner_id = 311538264
 repository_id = 1505702779
 path = "plugins/russian"
-version = "1.2.0"
-commit = "a5959660f41e1a2c795e1f4e17f6ed44258113c9"
+version = "1.3.0"
+commit = "6436d767915017381b19ae4c58d72334a6a48b83"
 
 [[authors]]
 name = "NeroWolfe75"
