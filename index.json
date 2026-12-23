@@ -2,6 +2,43 @@
   "plugins": [
     {
       "descriptions": {
+        "en-US": "Open the print preview window, choose a printer and print settings, then print the whole file (text, PDF, images) or the selected text.",
+        "zh-CN": "打开打印预览窗口，选择打印机与打印设置后打印整个文件（文本、PDF、图片）或选中的文本。"
+      },
+      "detailSha256": "5ef7fb9211623b26fe8185d3fe33c37230ad0a4094873624f4e1cf268fc76817",
+      "download": {
+        "filesSha256": "c7db0a492ef19e9770ab4b8c6908b9c7badc49a132f8c9e57cfd090ab1d77710",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/andywang1011/winc-plugins/zip/3065299f5b1cfa15ef010358c2ca755d94c84b68"
+      },
+      "id": "andywang1011.print",
+      "kind": "declarative",
+      "names": {
+        "en-US": "System Print",
+        "zh-CN": "系统打印"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "ecfb159ddfccb396d9f9f89bb011d6ee51ff5f873379eff28cb385b019e30bbb",
+      "source": {
+        "commit": "3065299f5b1cfa15ef010358c2ca755d94c84b68",
+        "committedAt": "2026-12-23T19:07:29+08:00",
+        "official": false,
+        "ownerId": "40266446",
+        "path": "plugins/printer",
+        "repositoryId": "1507112465",
+        "url": "https://github.com/andywang1011/winc-plugins"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.978"
+    },
+    {
+      "descriptions": {
         "en-US": "Sync Winc user settings and installed plugin files using a WebDAV snapshot.",
         "zh-CN": "通过 WebDAV 快照在设备间同步 Winc 用户配置和已安装插件文件。",
         "zh-Hant": "透過 WebDAV 快照在裝置間同步 Winc 使用者設定和已安裝外掛檔案。"
@@ -79,11 +116,11 @@
         "en-US": "Coral language support: syntax highlighting, snippets and language server.",
         "zh-CN": "Coral 语言支持：语法高亮、代码片段和语言服务器。"
       },
-      "detailSha256": "457eafdb688ce1b97a2453b9ab101ab41dd7416b452bfa93566779a47670b0c5",
+      "detailSha256": "78d7294e8c19db67a82f70eda08a2cc2c48b749119ecaf266e063dbbebfc2655",
       "download": {
-        "filesSha256": "65435c7ee74d0ff039701de9ffbd76f1155fc2b199c23d7bb6c0f8bd01c354e6",
+        "filesSha256": "6339e698dd2a96e8f5f30e6dab564b8854c3a6dec10973db9037e9dab2900a55",
         "type": "github-archive",
-        "url": "https://codeload.github.com/coralc-lang/coral-winc/zip/c749f0acacfa2b537341665d212ce7206edc4f5c"
+        "url": "https://codeload.github.com/coralc-lang/coral-winc/zip/bc5187a98a42f53e4f5eb210fb0854158317eafb"
       },
       "id": "coral-lang.coral",
       "kind": "declarative",
@@ -95,10 +132,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "220a3ab40dd1cecf97e001c31c4d1948ddd479a525720ea1040dd0bceb9caffb",
+      "registrationSha256": "9a2a943d25da20079011925342d69ae13097984e5c2d40f86a3c862b8e4e006d",
       "source": {
-        "commit": "c749f0acacfa2b537341665d212ce7206edc4f5c",
-        "committedAt": "2026-12-21T20:28:42+01:00",
+        "commit": "bc5187a98a42f53e4f5eb210fb0854158317eafb",
+        "committedAt": "2026-12-23T12:08:22+01:00",
         "official": false,
         "ownerId": "176749239",
         "path": "plugins/coral",
@@ -106,7 +143,7 @@
         "url": "https://github.com/coralc-lang/coral-winc"
       },
       "status": "active",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "winc": ">=0.3.978"
     },
     {
@@ -1952,11 +1989,11 @@
         "en-US": "Start a local static HTTP server with live reload for HTML files and folders.",
         "zh-CN": "一键启动本地静态 HTTP 服务器并支持文件保存自动刷新（Live Reload）。"
       },
-      "detailSha256": "97567496f47c347eaf341bbebb9a5339f9dcdb9802f5135e082a110861df3298",
+      "detailSha256": "85befcb3577998c38179c76d7ff52c8ede18b73b7a690aa78180a3a88a1998fb",
       "download": {
-        "filesSha256": "7b525aa04966d056dfcc7775afec10b4c1bd90e154d14b0119bfa037007a830b",
+        "filesSha256": "123c564bd1fff3878fde473d79b4e9e3c31531aa18c462eb6dc9fce12752a35c",
         "type": "github-archive",
-        "url": "https://codeload.github.com/yanyoo2000/winc-live-server/zip/e9552ccd2742240fd41822930f72d3fb4e0c4cb6"
+        "url": "https://codeload.github.com/yanyoo2000/winc-live-server/zip/c386c4c1be5476ae8d0b8e6f2e3bfc2359006dbb"
       },
       "id": "yanyoo2000.live-server",
       "kind": "declarative",
@@ -1967,10 +2004,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "3e8dd9a507da95100c6278c6fc0a49b089716b095acca34d82806acaffe5f7c1",
+      "registrationSha256": "501a88346f3fed8aecf31b00493e01a51237bc4f2639f5521696d036dface434",
       "source": {
-        "commit": "e9552ccd2742240fd41822930f72d3fb4e0c4cb6",
-        "committedAt": "2026-12-23T19:14:16+08:00",
+        "commit": "c386c4c1be5476ae8d0b8e6f2e3bfc2359006dbb",
+        "committedAt": "2026-12-23T19:28:30+08:00",
         "official": false,
         "ownerId": "40030421",
         "path": "plugins/live-server",
@@ -1978,7 +2015,7 @@
         "url": "https://github.com/yanyoo2000/winc-live-server"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "winc": ">=0.3.601"
     },
     {
@@ -2021,8 +2058,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-23T11:18:34+00:00",
-  "registryCommit": "ebba0e08c2650e2e79b5deb68dff46abb52484a7",
+  "publishedAt": "2026-12-23T16:14:54+00:00",
+  "registryCommit": "a5f440c4542c7c95d64d94c55a9978ed5c9fa4e8",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
