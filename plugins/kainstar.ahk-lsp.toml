@@ -3,7 +3,7 @@ owner_id = 15249633
 repository_id = 1508264173
 path = "plugins/winc-ahk"
 version = "0.1.0"
-commit = "b00db652387c8cec5945c3cdbabd2aa548040673"
+commit = "d89f9dc25bbe52b3967cd65ed07f4f7d698f8daa"
 
 [[authors]]
 name = "kainstar"
