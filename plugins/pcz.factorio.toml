@@ -1,0 +1,10 @@
+repository = "pcz98/winc-factorio"
+owner_id = 64082994
+repository_id = 1508392568
+path = "plugins/factorio"
+version = "1.0.0"
+commit = "bf5a22c36eaad9a2a6cebf6d28ad5af1358bc17d"
+
+[[authors]]
+name = "pcz98"
+github = "pcz98"
