@@ -1949,6 +1949,40 @@
     },
     {
       "descriptions": {
+        "en-US": "Start a local static HTTP server with live reload for HTML files and folders.",
+        "zh-CN": "一键启动本地静态 HTTP 服务器并支持文件保存自动刷新（Live Reload）。"
+      },
+      "detailSha256": "97567496f47c347eaf341bbebb9a5339f9dcdb9802f5135e082a110861df3298",
+      "download": {
+        "filesSha256": "7b525aa04966d056dfcc7775afec10b4c1bd90e154d14b0119bfa037007a830b",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/yanyoo2000/winc-live-server/zip/e9552ccd2742240fd41822930f72d3fb4e0c4cb6"
+      },
+      "id": "yanyoo2000.live-server",
+      "kind": "declarative",
+      "names": {
+        "en-US": "live-server"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "3e8dd9a507da95100c6278c6fc0a49b089716b095acca34d82806acaffe5f7c1",
+      "source": {
+        "commit": "e9552ccd2742240fd41822930f72d3fb4e0c4cb6",
+        "committedAt": "2026-12-23T19:14:16+08:00",
+        "official": false,
+        "ownerId": "40030421",
+        "path": "plugins/live-server",
+        "repositoryId": "1508311098",
+        "url": "https://github.com/yanyoo2000/winc-live-server"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.601"
+    },
+    {
+      "descriptions": {
         "en-US": "Back up Winc settings and installed plugins to WebDAV, and restore trusted snapshots.",
         "zh-CN": "将 Winc 设置和已安装插件备份到 WebDAV，并从可信快照恢复。"
       },
@@ -1987,8 +2021,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-23T10:51:23+00:00",
-  "registryCommit": "6f1f24b49808d2c9f03534d2c077b137f6975e78",
+  "publishedAt": "2026-12-23T11:18:34+00:00",
+  "registryCommit": "ebba0e08c2650e2e79b5deb68dff46abb52484a7",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
