@@ -142,6 +142,72 @@
     },
     {
       "descriptions": {
+        "en-US": "一键启动 AI 编程 Agent：Claude Code、Codex、pi。"
+      },
+      "detailSha256": "d82490a970dc1f740f0b88db8df0e9806e84be3596f4385fe0da54fcb0e42680",
+      "download": {
+        "filesSha256": "1ec5144bb288ef52917cbede888b0d8cef07244aa5a9013887189031d180e46e",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/dongge2003/winc-quick-agent/zip/f1fdca08cfef3bc3c40cda1a9934ce3e7539a073"
+      },
+      "id": "dongge2003.winc-quick-agent",
+      "kind": "declarative",
+      "names": {
+        "en-US": "快速启动agent"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "bf7f5702c3d65f196c25a6cd778ab0032fe9da15a398cc6eff7d3720e4b2d14b",
+      "source": {
+        "commit": "f1fdca08cfef3bc3c40cda1a9934ce3e7539a073",
+        "committedAt": "2026-12-23T05:22:35+08:00",
+        "official": false,
+        "ownerId": "141068109",
+        "path": "plugins/winc-quick-agent",
+        "repositoryId": "1507745836",
+        "url": "https://github.com/dongge2003/winc-quick-agent"
+      },
+      "status": "active",
+      "version": "0.6.1",
+      "winc": ">=0.3.0"
+    },
+    {
+      "descriptions": {
+        "en-US": "Elvish language support: syntax highlighting, snippets, run and compile checks, and the built-in Elvish language server (elvish -lsp)."
+      },
+      "detailSha256": "edea269c83b74cb0abdd8d9b7965ff3620386aa39c0daa8c778de9f1a19a5ac6",
+      "download": {
+        "filesSha256": "97626234a7f0be369b01f7c64fd28b9dd7a22ccb03b726557213132867fac24c",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/iandol/winc-elvish/zip/e517fdcce8bce8684fb66c544256f1ed8b149bed"
+      },
+      "id": "iandol.elvish",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Elvish"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "18101d778d5879b3d0ceefabc677fab9cc5ce1c3b323aed9d424a8d6adbaa7a1",
+      "source": {
+        "commit": "e517fdcce8bce8684fb66c544256f1ed8b149bed",
+        "committedAt": "2026-12-23T16:01:09+08:00",
+        "official": false,
+        "ownerId": "153905",
+        "path": "plugins/elvish",
+        "repositoryId": "1508315151",
+        "url": "https://github.com/iandol/winc-elvish"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.978"
+    },
+    {
+      "descriptions": {
         "en-US": "Completion, diagnostics, navigation, rename, hover, inlay hints and semantic highlighting for Zig with the zig-analyzer language server.",
         "zh-CN": "使用 zig-analyzer 语言服务器，为 Zig 提供补全、诊断、跳转、重命名、悬停提示、内联提示和语义高亮。"
       },
@@ -177,13 +243,52 @@
     },
     {
       "descriptions": {
+        "en-US": "Adds limn syntax highlighting for AutoHotkey v2 scripts (.ahk/.ahk2) and connects thqby's ahk2 language server (using Node.js from PATH) for hover docs, go to definition, completion, signature help, diagnostics, document symbols, folding, semantic highlighting, rename, and formatting.",
+        "zh-CN": "为 AutoHotkey v2 脚本（.ahk/.ahk2）提供 limn 语法高亮，并通过 thqby 的 ahk2 语言服务器（使用 PATH 中的 Node.js）提供悬浮文档、转到定义、补全、签名帮助、诊断、文档符号、折叠、语义高亮、重命名与格式化。"
+      },
+      "detailSha256": "838ddc473e4117d382f2fb8cd21261966fcbdd4f7e2950a1a830af16d580c610",
+      "download": {
+        "filesSha256": "65436895b81568d63ab40605be6bc1ff5996e3fbb8daa170bfe35833d5448f0e",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/kainstar/winc-ahk/zip/39502571771375ed4a3e15200c37b37124e7b663"
+      },
+      "id": "kainstar.ahk-lsp",
+      "kind": "declarative",
+      "names": {
+        "en-US": "AutoHotkey",
+        "zh-CN": "AutoHotkey"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "1b008e219bf3e2a69c03469232714762de4f07088360e2d9782f4a65af8a66e3",
+      "source": {
+        "commit": "39502571771375ed4a3e15200c37b37124e7b663",
+        "committedAt": "2026-12-23T15:37:41+08:00",
+        "official": false,
+        "ownerId": "15249633",
+        "path": "plugins/winc-ahk",
+        "repositoryId": "1508264173",
+        "url": "https://github.com/kainstar/winc-ahk"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
         "en-US": "在 go.mod 中查看依赖更新。首次打开时可按提示安装语言服务器。"
       },
-      "detailSha256": "ce7d414b0abe14a9dd529bce46405d5d5e9f79159d2583e1ab68f01358736a2f",
+      "detailSha256": "48acb1d2bf99a130c14a39f5d1aac3b5ef32ec2367b1cb6651720ffad9f98d83",
       "download": {
-        "filesSha256": "71a26a92dff47e6533c6dfb831fca3de5da496e6432287bff87e4253cd43be6c",
+        "filesSha256": "7c5ea18facd64ae4213af083e54b06c47955912c32e52c0ffa26cd34b88dc70e",
         "type": "github-archive",
-        "url": "https://codeload.github.com/lifei6671/winc-gomod-lsp/zip/037950017776b700290ceb26a060f166a9e507da"
+        "url": "https://codeload.github.com/lifei6671/winc-gomod-lsp/zip/0670b35d1cf55699209ef1bdadeb22fbda4e0171"
       },
       "id": "lifei6671.go-mod-lsp",
       "kind": "declarative",
@@ -194,10 +299,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "62bc109e8eed126bee8a4fb415971b008b34dd24649a2d2597aad30ec692c9af",
+      "registrationSha256": "e30dcf8190a413554a7f45df667e97d9cd069e97ced22e5372e5c98b1f4da92a",
       "source": {
-        "commit": "037950017776b700290ceb26a060f166a9e507da",
-        "committedAt": "2026-12-20T11:00:26+08:00",
+        "commit": "0670b35d1cf55699209ef1bdadeb22fbda4e0171",
+        "committedAt": "2026-12-23T15:15:39+08:00",
         "official": false,
         "ownerId": "3665700",
         "path": "plugins/winc",
@@ -205,7 +310,7 @@
         "url": "https://github.com/lifei6671/winc-gomod-lsp"
       },
       "status": "active",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "winc": ">=0.3.798"
     },
     {
@@ -1882,8 +1987,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-22T16:07:35+00:00",
-  "registryCommit": "24ffe65b8bcab26d74b7cf156f1d39526b20d893",
+  "publishedAt": "2026-12-23T10:51:23+00:00",
+  "registryCommit": "6f1f24b49808d2c9f03534d2c077b137f6975e78",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
