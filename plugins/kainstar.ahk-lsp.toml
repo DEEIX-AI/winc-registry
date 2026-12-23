@@ -1,0 +1,10 @@
+repository = "kainstar/winc-ahk"
+owner_id = 15249633
+repository_id = 1508264173
+path = "plugins/winc-ahk"
+version = "0.1.0"
+commit = "b22c7dcc33ace65ca167b540656cf76abb09f0e5"
+
+[[authors]]
+name = "kainstar"
+github = "kainstar"
