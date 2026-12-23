@@ -2,8 +2,8 @@ repository = "yanyoo2000/winc-live-server"
 owner_id = 40030421
 repository_id = 1508311098
 path = "plugins/live-server"
-version = "0.1.0"
-commit = "e9552ccd2742240fd41822930f72d3fb4e0c4cb6"
+version = "0.1.1"
+commit = "c386c4c1be5476ae8d0b8e6f2e3bfc2359006dbb"
 
 [[authors]]
 name = "yanyoo2000"
