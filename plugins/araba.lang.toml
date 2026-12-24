@@ -1,4 +1,6 @@
 repository = "SOG-web/araba-winc-plugin"
 path = "plugins/araba-lang"
-version = "0.2.0"
-commit = "c65c38da2aa5b1ac37a37644f674df39b3e1b4d0"
+version = "0.3.0"
+commit = "90871ac816f6cb9d7fd21422873c18880169f608"
+owner_id = 61606062
+repository_id = 1509353257
