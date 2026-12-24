@@ -5,11 +5,11 @@
         "en-US": "Open the print preview window, choose a printer and print settings, then print the whole file (text, PDF, images) or the selected text.",
         "zh-CN": "打开打印预览窗口，选择打印机与打印设置后打印整个文件（文本、PDF、图片）或选中的文本。"
       },
-      "detailSha256": "5ef7fb9211623b26fe8185d3fe33c37230ad0a4094873624f4e1cf268fc76817",
+      "detailSha256": "7cd4366ab68192f5e3953692782454ce29651d683a487ec2064586f143a88d1a",
       "download": {
-        "filesSha256": "c7db0a492ef19e9770ab4b8c6908b9c7badc49a132f8c9e57cfd090ab1d77710",
+        "filesSha256": "b13a5bdddf5981b90fc608f8ec6ae9107c07b426ea6a027fa12f68ac6e3ea5e0",
         "type": "github-archive",
-        "url": "https://codeload.github.com/andywang1011/winc-plugins/zip/3065299f5b1cfa15ef010358c2ca755d94c84b68"
+        "url": "https://codeload.github.com/andywang1011/winc-plugins/zip/ad79572293fa6b2c4431ac9894a953cccd253739"
       },
       "id": "andywang1011.print",
       "kind": "declarative",
@@ -23,10 +23,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "ecfb159ddfccb396d9f9f89bb011d6ee51ff5f873379eff28cb385b019e30bbb",
+      "registrationSha256": "9ced7f469907cdffa20560e181f896cc154ea3991c5041b39d8ea3f0f9e1668f",
       "source": {
-        "commit": "3065299f5b1cfa15ef010358c2ca755d94c84b68",
-        "committedAt": "2026-12-23T19:07:29+08:00",
+        "commit": "ad79572293fa6b2c4431ac9894a953cccd253739",
+        "committedAt": "2026-12-24T09:12:30+08:00",
         "official": false,
         "ownerId": "40266446",
         "path": "plugins/printer",
@@ -34,7 +34,7 @@
         "url": "https://github.com/andywang1011/winc-plugins"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "winc": ">=0.3.978"
     },
     {
@@ -383,6 +383,41 @@
       "status": "active",
       "version": "1.3.2",
       "winc": ">=0.3.798"
+    },
+    {
+      "descriptions": {
+        "en-US": "复制代码引用和相对路径，跳到空括号，智能补符号，PHP 类与 Git 快捷操作。"
+      },
+      "detailSha256": "66d6c63c195e84919d9c9f3127c1f1c9769ad0fdb5bc57c4e5541675f40ce277",
+      "download": {
+        "filesSha256": "30694d7a98f936e961cc94091d18f04d3d9e973047b21dfc83d03b1a68c1e995",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/luoyou/winc-link/zip/6ef80b10be2c286315d0e3e3440df874686e1a99"
+      },
+      "id": "luoyou.ling",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Ling 令"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "24afed8c931eed3d69a8cd4f77a7b7b0fe527cde9a56e95adf6fb09936a065a4",
+      "source": {
+        "commit": "6ef80b10be2c286315d0e3e3440df874686e1a99",
+        "committedAt": "2026-12-24T09:01:45+08:00",
+        "official": false,
+        "ownerId": "2688923",
+        "path": "plugins/ling",
+        "repositoryId": "1508013825",
+        "url": "https://github.com/luoyou/winc-link"
+      },
+      "status": "active",
+      "version": "1.1.0",
+      "winc": ">=0.3.1030"
     },
     {
       "descriptions": {
@@ -2058,8 +2093,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-23T22:58:15+00:00",
-  "registryCommit": "a498f91aed34482e8043601dddcd642c4be95e01",
+  "publishedAt": "2026-12-24T01:58:09+00:00",
+  "registryCommit": "529fcf16ad1fe53d5544e58cae0eb6d072ee61c7",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
