@@ -2,5 +2,5 @@ repository = "luoyou/winc-link"
 owner_id = 2688923
 repository_id = 1508013825
 path = "plugins/ling"
-version = "1.1.0"
-commit = "6ef80b10be2c286315d0e3e3440df874686e1a99"
+version = "1.2.0"
+commit = "99eca885e730636c33a1752fdef711f853bad22c"
