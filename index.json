@@ -182,11 +182,11 @@
         "en-US": "C and C++ language server, project index, lint and formatting with clice.",
         "zh-CN": "使用 clice 提供 C/C++ 语言服务器、项目索引、lint 与格式化。"
       },
-      "detailSha256": "934c3c3709a7822c07d478be9c31dbd0a6cc1394b895d7a405a3d37be330aace",
+      "detailSha256": "5ff374acfa3f0216b14bfa5535ccb8923089d8bb41b3236ee005e32416bcf552",
       "download": {
-        "filesSha256": "f82e3487b5450cc2f8d85b229ab1dd4f6189b1afdf4f8f6fa9d5a599449d5243",
+        "filesSha256": "59755bff37f070f71ccae4c9e700233f877de3c3c4f68d42ddbb3dc5082954f7",
         "type": "github-archive",
-        "url": "https://codeload.github.com/deretame/winc-plugin-clice/zip/98c1d1e2de8a6f03275baee3ccdc6d0e91b42f4d"
+        "url": "https://codeload.github.com/deretame/winc-plugin-clice/zip/3092d68cc759a839dcd52cf93a2e07ccadbb3a5e"
       },
       "id": "deretame.clice",
       "kind": "declarative",
@@ -198,10 +198,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "e18eae294db56ead1ee84624e1944b4e23423301b519f62518962ea374c59a05",
+      "registrationSha256": "b8e69cc51dee9d3c1511c9a59a0a674eaabc2022e3d7778d590bd2bfde22e67f",
       "source": {
-        "commit": "98c1d1e2de8a6f03275baee3ccdc6d0e91b42f4d",
-        "committedAt": "2026-12-24T09:50:54+08:00",
+        "commit": "3092d68cc759a839dcd52cf93a2e07ccadbb3a5e",
+        "committedAt": "2026-12-24T10:05:40+08:00",
         "official": false,
         "ownerId": "81013544",
         "path": "plugins/clice",
@@ -209,7 +209,7 @@
         "url": "https://github.com/deretame/winc-plugin-clice"
       },
       "status": "active",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "winc": ">=0.3.798"
     },
     {
@@ -2128,8 +2128,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-24T02:02:49+00:00",
-  "registryCommit": "7ae7288fb345b490055879852ea1e0112678a3b9",
+  "publishedAt": "2026-12-24T02:37:54+00:00",
+  "registryCommit": "87a412f14e8fafc6ae4e94b6d0504dbb088ec60c",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
