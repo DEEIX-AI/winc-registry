@@ -3,7 +3,7 @@ owner_id = 21201676
 repository_id = 1509712287
 path = "plugins/dark-plus"
 version = "0.1.0"
-commit = "da8c0b64c61fcaa698e9f7da600f2a301aedbecd"
+commit = "12a49308f3884c01e4b0515e9323d9396e720d8b"
 
 [[authors]]
 name = "DBin_K"
