@@ -1,0 +1,10 @@
+﻿repository = "lazhenyi/winc-file-icons"
+owner_id = 150743559
+repository_id = 1510387202
+path = "plugins/file-icons"
+version = "1.1.0"
+commit = "86db626db272efa0f975ff1adc918badb2b40643"
+
+[[authors]]
+name = "ZhenYi"
+github = "lazhenyi"
