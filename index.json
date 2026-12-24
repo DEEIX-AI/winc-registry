@@ -39,6 +39,39 @@
     },
     {
       "descriptions": {
+        "en-US": "Language support for Araba — .ara/.aon highlighting, file icons and snippets; araba-lsp, commands and debugger activate when the araba tools are installed"
+      },
+      "detailSha256": "70143971c63a048f1d7032d935a735021e3b1abb73924ca0291d17de12504b4c",
+      "download": {
+        "filesSha256": "0e0d039826fc762ae41d3fdadceece4fdeb03249b290013855691491c5beb2a9",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/SOG-web/araba-winc-plugin/zip/90871ac816f6cb9d7fd21422873c18880169f608"
+      },
+      "id": "araba.lang",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Araba"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "ce2ab278f56325c8a6085610b9ce4e27eafd0247026089ebe5ff1d71f07afd55",
+      "source": {
+        "commit": "90871ac816f6cb9d7fd21422873c18880169f608",
+        "committedAt": "2026-12-24T08:45:06+01:00",
+        "official": false,
+        "ownerId": "61606062",
+        "path": "plugins/araba-lang",
+        "repositoryId": "1509353257",
+        "url": "https://github.com/SOG-web/araba-winc-plugin"
+      },
+      "status": "active",
+      "version": "0.3.0",
+      "winc": ">=0.3.978"
+    },
+    {
+      "descriptions": {
         "en-US": "Sync Winc user settings and installed plugin files using a WebDAV snapshot.",
         "zh-CN": "通过 WebDAV 快照在设备间同步 Winc 用户配置和已安装插件文件。",
         "zh-Hant": "透過 WebDAV 快照在裝置間同步 Winc 使用者設定和已安裝外掛檔案。"
@@ -2223,8 +2256,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-24T14:40:28+00:00",
-  "registryCommit": "ae4412cacd4c01f28d9d885c7fc402a4d597ab5d",
+  "publishedAt": "2026-12-24T14:41:47+00:00",
+  "registryCommit": "bb4fc8acc1a94c498b24d4179d51fac6321679ba",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
