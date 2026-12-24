@@ -1,0 +1,10 @@
+repository = "deretame/winc-plugin-clice"
+owner_id = 81013544
+repository_id = 1497234685
+path = "plugins/clice"
+version = "1.2.2"
+commit = "3092d68cc759a839dcd52cf93a2e07ccadbb3a5e"
+
+[[authors]]
+name = "deretame"
+github = "deretame"

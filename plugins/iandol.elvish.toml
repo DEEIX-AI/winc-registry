@@ -2,8 +2,8 @@ repository = "iandol/winc-elvish"
 owner_id = 153905
 repository_id = 1508315151
 path = "plugins/elvish"
-version = "1.0.0"
-commit = "e517fdcce8bce8684fb66c544256f1ed8b149bed"
+version = "1.0.1"
+commit = "d66b1ab9b8a6c55374e6cc6743c4e15da2080d01"
 
 [[authors]]
 name = "Ian Max Andolina"
