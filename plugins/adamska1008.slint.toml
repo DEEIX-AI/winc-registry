@@ -1,0 +1,10 @@
+repository = "Adamska1008/winc-slint"
+owner_id = 74649019
+repository_id = 1510480657
+path = "plugins/slint"
+version = "0.1.0"
+commit = "832f9616c6b5480728ffd874b41939d6811ff564"
+
+[[authors]]
+name = "Adamska1008"
+github = "Adamska1008"
