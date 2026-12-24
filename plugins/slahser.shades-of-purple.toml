@@ -1,9 +1,9 @@
-repository = "Slahser/winc-shades-of-purple-theme"
-owner_id = 3760744
-repository_id = 1509873112
+repository = "RetiredPhysicist/winc-plugins"
+owner_id = 332305768
+repository_id = 1509877078
 path = "plugins/shades-of-purple"
 version = "7.3.6"
-commit = "d5e2c4dedacdf0b41105935d1ed0ca6c107554d0"
+commit = "4f13154784d50793127771abdb459a4428d97990"
 
 [[authors]]
 name = "Slahser"
