@@ -76,6 +76,37 @@
     },
     {
       "descriptions": {
+        "en-US": "VS Code Dark+ colors for Winc."
+      },
+      "detailSha256": "20b44ca951e4e5f4463b24c835d063af4e46a9006d37d1d5a9b83cf27bf3561e",
+      "download": {
+        "filesSha256": "dc71617e54f5cf44ed3033a8d62d4068674a4804c4e698ee446c750a14c63437",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/DBinK/winc-dark-plus/zip/1f478f1e1f26bbcca2259da5ae9e358f414e9dc1"
+      },
+      "id": "binn.dark-plus",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Dark+"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "7012cd29df52a08af29448039a997a6970ae06279d4dc239462a187d8d268545",
+      "source": {
+        "commit": "1f478f1e1f26bbcca2259da5ae9e358f414e9dc1",
+        "committedAt": "2026-12-24T14:43:46+08:00",
+        "official": false,
+        "ownerId": "21201676",
+        "path": "plugins/dark-plus",
+        "repositoryId": "1509712287",
+        "url": "https://github.com/DBinK/winc-dark-plus"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.978"
+    },
+    {
+      "descriptions": {
         "en-US": "Provides syntax diagnostics, JSON Schema validation, completion, and hover documentation for JSON and JSONC. Uses a standalone language server; no VS Code installation required.",
         "zh-CN": "为 JSON 和 JSONC 提供语法诊断、JSON Schema 校验、补全和悬停说明。使用独立语言服务器，无需安装 VS Code。",
         "zh-Hant": "為 JSON 和 JSONC 提供語法診斷、JSON Schema 驗證、補全和懸停說明。使用獨立語言伺服器，無需安裝 VS Code。"
@@ -247,13 +278,46 @@
     },
     {
       "descriptions": {
+        "en-US": "Run, build, check and test Odin packages, with the ols language server and odinfmt."
+      },
+      "detailSha256": "15d27088bebb777a3fd9068325533d2754ddfbcd21d98fd7921578e70a5de759",
+      "download": {
+        "filesSha256": "b9ad679dc9c7b7cb1760c8857ec8780a697f45c22979418f1df566391be951e5",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/dunkbing/odin.winc/zip/42731b8e3628ddf3a96584b90f034b3215fbe506"
+      },
+      "id": "dunkbing.odin",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Odin"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "8b0d770054c96e3a15c3fa522d909853357ce607e45da3e5d2117464ac7e22dc",
+      "source": {
+        "commit": "42731b8e3628ddf3a96584b90f034b3215fbe506",
+        "committedAt": "2026-12-24T15:21:57+07:00",
+        "official": false,
+        "ownerId": "42113525",
+        "path": "plugins/odin",
+        "repositoryId": "1509828301",
+        "url": "https://github.com/dunkbing/odin.winc"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.798"
+    },
+    {
+      "descriptions": {
         "en-US": "Elvish language support: syntax highlighting, snippets, run and compile checks, and the built-in Elvish language server (elvish -lsp)."
       },
-      "detailSha256": "edea269c83b74cb0abdd8d9b7965ff3620386aa39c0daa8c778de9f1a19a5ac6",
+      "detailSha256": "984698bc16daa57bddaf06843460155e1cc259dfef80fa5453dae2b3e00d2c04",
       "download": {
-        "filesSha256": "97626234a7f0be369b01f7c64fd28b9dd7a22ccb03b726557213132867fac24c",
+        "filesSha256": "b6244ee0935472d0d4dae63d77639e78b6a84c65be1740655622aba5ba6d9a80",
         "type": "github-archive",
-        "url": "https://codeload.github.com/iandol/winc-elvish/zip/e517fdcce8bce8684fb66c544256f1ed8b149bed"
+        "url": "https://codeload.github.com/iandol/winc-elvish/zip/d66b1ab9b8a6c55374e6cc6743c4e15da2080d01"
       },
       "id": "iandol.elvish",
       "kind": "declarative",
@@ -264,10 +328,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "18101d778d5879b3d0ceefabc677fab9cc5ce1c3b323aed9d424a8d6adbaa7a1",
+      "registrationSha256": "1d1c4b00189dccb8a5ffc0e0354715462ac8ffff9731123c621f67f97217760c",
       "source": {
-        "commit": "e517fdcce8bce8684fb66c544256f1ed8b149bed",
-        "committedAt": "2026-12-23T16:01:09+08:00",
+        "commit": "d66b1ab9b8a6c55374e6cc6743c4e15da2080d01",
+        "committedAt": "2026-12-24T10:56:47+08:00",
         "official": false,
         "ownerId": "153905",
         "path": "plugins/elvish",
@@ -275,7 +339,7 @@
         "url": "https://github.com/iandol/winc-elvish"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "winc": ">=0.3.978"
     },
     {
@@ -423,11 +487,11 @@
       "descriptions": {
         "en-US": "复制代码引用和相对路径，跳到空括号，智能补符号，PHP 类与 Git 快捷操作。"
       },
-      "detailSha256": "66d6c63c195e84919d9c9f3127c1f1c9769ad0fdb5bc57c4e5541675f40ce277",
+      "detailSha256": "d794fac18abc0802ab71a25d40c4bbd8dc1c0d47259c8615701f941fdae63b7b",
       "download": {
-        "filesSha256": "30694d7a98f936e961cc94091d18f04d3d9e973047b21dfc83d03b1a68c1e995",
+        "filesSha256": "1378de55eabb5a62d926389fec86b4a860a90574cbf5e610c84e58859be62d83",
         "type": "github-archive",
-        "url": "https://codeload.github.com/luoyou/winc-link/zip/6ef80b10be2c286315d0e3e3440df874686e1a99"
+        "url": "https://codeload.github.com/luoyou/winc-link/zip/99eca885e730636c33a1752fdef711f853bad22c"
       },
       "id": "luoyou.ling",
       "kind": "declarative",
@@ -440,10 +504,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "24afed8c931eed3d69a8cd4f77a7b7b0fe527cde9a56e95adf6fb09936a065a4",
+      "registrationSha256": "48d08837f0bdf087ef2e8cf65fe7d0e5bfb0eaed44b2af57b2499918f7ab3e61",
       "source": {
-        "commit": "6ef80b10be2c286315d0e3e3440df874686e1a99",
-        "committedAt": "2026-12-24T09:01:45+08:00",
+        "commit": "99eca885e730636c33a1752fdef711f853bad22c",
+        "committedAt": "2026-12-24T15:05:07+08:00",
         "official": false,
         "ownerId": "2688923",
         "path": "plugins/ling",
@@ -451,7 +515,7 @@
         "url": "https://github.com/luoyou/winc-link"
       },
       "status": "active",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "winc": ">=0.3.1030"
     },
     {
@@ -586,6 +650,37 @@
       },
       "status": "active",
       "version": "1.1.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
+        "en-US": "Shades of Purple and Super Dark themes converted from the VS Code theme by Ahmad Awais."
+      },
+      "detailSha256": "225e861b1eb90b1a2fac2a23e60f8952c6b3c557259e382fb7be9fe4a8b245bb",
+      "download": {
+        "filesSha256": "4c16a8e186b941f0307df50d7403da5e30a46c0d9241df27fc77c160457a1fea",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/RetiredPhysicist/winc-plugins/zip/4f13154784d50793127771abdb459a4428d97990"
+      },
+      "id": "slahser.shades-of-purple",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Shades of Purple"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "66979d421dc884e1fd6c3e60c7f764721c9b043fd1f0f632ca3720c33822a0cc",
+      "source": {
+        "commit": "4f13154784d50793127771abdb459a4428d97990",
+        "committedAt": "2026-12-24T17:08:12+08:00",
+        "official": false,
+        "ownerId": "332305768",
+        "path": "plugins/shades-of-purple",
+        "repositoryId": "1509877078",
+        "url": "https://github.com/RetiredPhysicist/winc-plugins"
+      },
+      "status": "active",
+      "version": "7.3.6",
       "winc": ">=0.3.1030"
     },
     {
@@ -2128,8 +2223,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-24T02:37:54+00:00",
-  "registryCommit": "87a412f14e8fafc6ae4e94b6d0504dbb088ec60c",
+  "publishedAt": "2026-12-24T14:40:28+00:00",
+  "registryCommit": "ae4412cacd4c01f28d9d885c7fc402a4d597ab5d",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
