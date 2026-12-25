@@ -346,11 +346,11 @@
       "descriptions": {
         "en-US": "Elvish language support: syntax highlighting, snippets, run and compile checks, and the built-in Elvish language server (elvish -lsp)."
       },
-      "detailSha256": "984698bc16daa57bddaf06843460155e1cc259dfef80fa5453dae2b3e00d2c04",
+      "detailSha256": "5a01d09962a7cc620842b5b239ef4908825ba00b8841747a42e6337cab271b02",
       "download": {
-        "filesSha256": "b6244ee0935472d0d4dae63d77639e78b6a84c65be1740655622aba5ba6d9a80",
+        "filesSha256": "74f019783a0726786bc9f404549cd8134ca00c1ef726650b21dba2e060ffdc72",
         "type": "github-archive",
-        "url": "https://codeload.github.com/iandol/winc-elvish/zip/d66b1ab9b8a6c55374e6cc6743c4e15da2080d01"
+        "url": "https://codeload.github.com/iandol/winc-elvish/zip/3253cfb4a3353c58930d429a971f628f9c305899"
       },
       "id": "iandol.elvish",
       "kind": "declarative",
@@ -361,10 +361,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "1d1c4b00189dccb8a5ffc0e0354715462ac8ffff9731123c621f67f97217760c",
+      "registrationSha256": "a809aae9478639e5594e508155ab68535bf1576b5ab7c498bd7155b36f9baf59",
       "source": {
-        "commit": "d66b1ab9b8a6c55374e6cc6743c4e15da2080d01",
-        "committedAt": "2026-12-24T10:56:47+08:00",
+        "commit": "3253cfb4a3353c58930d429a971f628f9c305899",
+        "committedAt": "2026-12-25T08:00:17+08:00",
         "official": false,
         "ownerId": "153905",
         "path": "plugins/elvish",
@@ -372,7 +372,7 @@
         "url": "https://github.com/iandol/winc-elvish"
       },
       "status": "active",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "winc": ">=0.3.978"
     },
     {
@@ -622,11 +622,11 @@
         "en-US": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
         "tr-TR": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır."
       },
-      "detailSha256": "5a1b405d0e28665a8f6c0914ad6a074d0b9dfdf88288a202e19a6d097c553906",
+      "detailSha256": "327ce179d1eaa97d59b5f04667fbb1592d4c770ec706bc6ae05b1be15b04c143",
       "download": {
-        "filesSha256": "950b1e33b1b9c51a2d58174aa70900a1a7a455c09d819c080dd92c14f4e98a46",
+        "filesSha256": "ec2ad48084e8a9e781942369132fe2a12a6e2d5d1292ea08c2b74f4ed2877d5f",
         "type": "github-archive",
-        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/df9316804b9d8dbf3d3c06dfbe0739e2372d515a"
+        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/75d169a3b4628d883b8664515feeb9a738c38553"
       },
       "id": "safabey.marpforwinc",
       "kind": "declarative",
@@ -638,10 +638,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "3cc434f9ce0baec1a6ddace818557d92e690d8329ec22a013bc86bd3ed12cd08",
+      "registrationSha256": "aca8b91199cd236b13265f69e6c9729af027be78ad79328729cfbaf7971e4016",
       "source": {
-        "commit": "df9316804b9d8dbf3d3c06dfbe0739e2372d515a",
-        "committedAt": "2026-12-21T23:39:46+03:00",
+        "commit": "75d169a3b4628d883b8664515feeb9a738c38553",
+        "committedAt": "2026-12-25T15:47:56+03:00",
         "official": false,
         "ownerId": "173794567",
         "path": "plugins/MarpForWinc",
@@ -649,7 +649,7 @@
         "url": "https://github.com/safabey/safabey-winc-plugins"
       },
       "status": "active",
-      "version": "0.1.1",
+      "version": "0.3.0",
       "winc": ">=0.3.1030"
     },
     {
@@ -2256,8 +2256,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-24T14:41:47+00:00",
-  "registryCommit": "bb4fc8acc1a94c498b24d4179d51fac6321679ba",
+  "publishedAt": "2026-12-25T14:18:23+00:00",
+  "registryCommit": "417601b4a8509cb0e28cb90090187df1aae0ad60",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
