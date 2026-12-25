@@ -2,6 +2,15 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Winc Registry plugin manifest",
   "$defs": {
+    "commandLines": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "keybindingStep": {
       "type": "object",
       "additionalProperties": false,
@@ -210,8 +219,11 @@
           "items": {
             "type": "object",
             "required": [
-              "language",
               "command"
+            ],
+            "oneOf": [
+              { "required": ["language"] },
+              { "required": ["languages"] }
             ],
             "properties": {
               "title": {
@@ -224,6 +236,15 @@
               "language": {
                 "type": "string",
                 "minLength": 1
+              },
+              "languages": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
               },
               "command": {
                 "type": "string",
@@ -246,9 +267,21 @@
           "items": {
             "type": "object",
             "required": [
-              "type",
-              "language",
-              "command"
+              "type"
+            ],
+            "allOf": [
+              {
+                "oneOf": [
+                  { "required": ["language"] },
+                  { "required": ["languages"] }
+                ]
+              },
+              {
+                "oneOf": [
+                  { "required": ["command"] },
+                  { "required": ["commands"] }
+                ]
+              }
             ],
             "properties": {
               "title": {
@@ -266,9 +299,34 @@
                 "type": "string",
                 "minLength": 1
               },
+              "languages": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
               "command": {
                 "type": "string",
                 "minLength": 1
+              },
+              "commands": {
+                "oneOf": [
+                  { "$ref": "#/$defs/commandLines" },
+                  {
+                    "type": "object",
+                    "minProperties": 1,
+                    "additionalProperties": false,
+                    "properties": {
+                      "macos": { "$ref": "#/$defs/commandLines" },
+                      "linux": { "$ref": "#/$defs/commandLines" },
+                      "windows": { "$ref": "#/$defs/commandLines" },
+                      "default": { "$ref": "#/$defs/commandLines" }
+                    }
+                  }
+                ]
               },
               "args": {
                 "type": "array",
