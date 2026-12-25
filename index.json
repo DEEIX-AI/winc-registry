@@ -2,6 +2,40 @@
   "plugins": [
     {
       "descriptions": {
+        "en-US": "Slint syntax highlighting, snippets, language server integration and live preview.",
+        "zh-CN": "为 Slint 提供语法高亮、代码片段、语言服务器支持和实时预览。"
+      },
+      "detailSha256": "29e990ce6f6e9c249c13e38a57af1fb9f8be2335e101459c66c1c621dee7206e",
+      "download": {
+        "filesSha256": "695c40af1a26d400240b84eface907d39f0b36f0642c93d06e31007ee1ec4235",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Adamska1008/winc-slint/zip/832f9616c6b5480728ffd874b41939d6811ff564"
+      },
+      "id": "adamska1008.slint",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Slint for Winc"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "e12ea43be6f0215183442074bb18ce77f3ebe864cfc85e6ad9e195fdf8764458",
+      "source": {
+        "commit": "832f9616c6b5480728ffd874b41939d6811ff564",
+        "committedAt": "2026-12-25T02:21:51+08:00",
+        "official": false,
+        "ownerId": "74649019",
+        "path": "plugins/slint",
+        "repositoryId": "1510480657",
+        "url": "https://github.com/Adamska1008/winc-slint"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.1030,<0.4.0"
+    },
+    {
+      "descriptions": {
         "en-US": "Open the print preview window, choose a printer and print settings, then print the whole file (text, PDF, images) or the selected text.",
         "zh-CN": "打开打印预览窗口，选择打印机与打印设置后打印整个文件（文本、PDF、图片）或选中的文本。"
       },
@@ -2256,8 +2290,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-25T14:18:23+00:00",
-  "registryCommit": "417601b4a8509cb0e28cb90090187df1aae0ad60",
+  "publishedAt": "2026-12-25T14:18:49+00:00",
+  "registryCommit": "68a46bd8be6c1eb12e8cdc645acc988d2f895bf9",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
