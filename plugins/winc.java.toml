@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/java"
-version = "1.1.3"
-commit = "728e17134d6362f3502dc0c4cdf1b23673aeb869"
+version = "1.1.4"
+commit = "dd4964cf847a1a80b6c17b461c96508163ea28d6"
