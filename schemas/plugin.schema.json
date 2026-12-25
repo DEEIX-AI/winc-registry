@@ -718,6 +718,26 @@
       "type": "string",
       "pattern": "\\S",
       "maxLength": 512
+    },
+    "categories": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "languages",
+          "localizations",
+          "themes",
+          "snippets",
+          "formatters",
+          "debuggers",
+          "source-control",
+          "viewers",
+          "databases",
+          "ai",
+          "tools"
+        ]
+      }
     }
   }
 }
