@@ -643,7 +643,6 @@
         },
         "fileIcons": {
           "type": "array",
-          "maxItems": 64,
           "items": {
             "type": "object",
             "required": [
