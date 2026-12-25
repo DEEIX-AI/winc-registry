@@ -208,6 +208,7 @@ def describe(registration, files, committed_at):
         "names": localize(manifest["name"], locales),
         "descriptions": localize(manifest.get("description", ""), locales),
         "platforms": manifest.get("platforms", []),
+        **({"categories": manifest["categories"]} if "categories" in manifest else {}),
         "permissions": sorted(
             {p if isinstance(p, str) else p["kind"] for p in manifest.get("permissions", [])}
         ),
