@@ -2,8 +2,8 @@ repository = "safabey/safabey-winc-plugins"
 owner_id = 173794567
 repository_id = 1502656822
 path = "plugins/MarpForWinc"
-version = "0.2.0"
-commit = "c9a56b6760957877c6a09dc9c981bc530824da63"
+version = "0.3.0"
+commit = "75d169a3b4628d883b8664515feeb9a738c38553"
 
 [[authors]]
 name = "Ahmet Safa BAŞARA"
