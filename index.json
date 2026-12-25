@@ -926,11 +926,11 @@
         "en-US": "Run Dart files, test, analyze and format Dart packages, and run, test and build Flutter apps.",
         "zh-CN": "运行 Dart 文件，测试、分析与格式化 Dart 包，并运行、测试与构建 Flutter 应用。"
       },
-      "detailSha256": "bcbb2ac29adf77911eb179d89669629b91ead97458234e71aa3dab88858e2661",
+      "detailSha256": "5d72bf33bd25b5cfbe40be39f6d92c9d3306032d852e2b250ca8040768c21b3f",
       "download": {
-        "filesSha256": "cb29ceeea52963a9637db970040f9e1c3c2a6d04cd3dc31cd3488e2191f0cebb",
+        "filesSha256": "9871a137e4536d41f8da42a546e0e94052f1dd567f3f94710bf649220de9f27d",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
       },
       "id": "winc.dart",
       "kind": "declarative",
@@ -942,10 +942,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "cb5adde1fd87e94a9a94789f6e9a8a8f568eb76611cf2299ab77381c97ee9fea",
+      "registrationSha256": "c24e383521c9e8cc09105fa66c10a994207e97f59c633d0979b6158806010d7d",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
+        "committedAt": "2026-12-25T14:46:31Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/dart",
@@ -953,7 +953,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "winc": ">=0.2.713"
     },
     {
@@ -1136,11 +1136,11 @@
         "en-US": "Compile and run Fortran files with gfortran, show compiler errors in the editor, and build, run and test fpm projects.",
         "zh-CN": "使用 gfortran 编译并运行 Fortran 文件，在编辑器中显示编译错误，并构建、运行与测试 fpm 项目。"
       },
-      "detailSha256": "0468f2346d512b0807cbfbcef5b728d0ce537fd02d8ac10d3dbed8339d50e6e9",
+      "detailSha256": "f9d0a3b6588c41f6b5362e02a34205daa5e93b47530dd27a43ea2e7b6668d88d",
       "download": {
-        "filesSha256": "f9f9ad4e985b1da621b2ac110bdf01fa85a74c186a68bf9ad42822ac2df06c1b",
+        "filesSha256": "1dce9d59c90d4d29e6c24733d575b08e9e354ed137019912e789c50d017f7eb4",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
       },
       "id": "winc.fortran",
       "kind": "declarative",
@@ -1152,10 +1152,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "0ea78f4c91b4f64d0e77434bc6098c5d364613694f53172831e6eb760d68a0df",
+      "registrationSha256": "f2f8d85c29ca99ec47716ea3f53ad74192004041734f568cff8f287f94c5dff8",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
+        "committedAt": "2026-12-25T14:46:31Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/fortran",
@@ -1163,8 +1163,8 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
-      "winc": ">=0.2.713"
+      "version": "1.2.0",
+      "winc": ">=0.3.539"
     },
     {
       "descriptions": {
@@ -1766,11 +1766,11 @@
         "en-US": "Compile and run Nim files, and build and test nimble packages.",
         "zh-CN": "编译并运行 Nim 文件，并构建与测试 nimble 包。"
       },
-      "detailSha256": "08824cfbf8a542ff146b5b757cb16600046ae0f917f904565ad354047696cca6",
+      "detailSha256": "47d70cde280b521120da79c5abb9b8125d9557bd99b2e44b0c66e6ef6f2b4fb7",
       "download": {
-        "filesSha256": "d3f15d5ac5690057987f958dcaccb3ccab93b4b5c03313148846747630042261",
+        "filesSha256": "39a2d4ff279803648a8e74889b9a57c78f242a38741d63270ee252e4107e3165",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
       },
       "id": "winc.nim",
       "kind": "declarative",
@@ -1782,10 +1782,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "690adaf916de6ae0da0fb5ad4af5d3fdcfbd7a4cbed6b41516ec0b1ddade1c29",
+      "registrationSha256": "30e5a37a87f17b00c0a9db66d1ff5b2a3f571874624b66c805cc3ca35e588506",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
+        "committedAt": "2026-12-25T14:46:31Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/nim",
@@ -1793,8 +1793,8 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.1",
-      "winc": ">=0.2.713"
+      "version": "1.2.0",
+      "winc": ">=0.3.539"
     },
     {
       "descriptions": {
@@ -2290,8 +2290,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-25T15:42:36+00:00",
-  "registryCommit": "32fea58a0246d0304b0aecbefa38eeea21284899",
+  "publishedAt": "2026-12-25T18:22:42+00:00",
+  "registryCommit": "930cf292ebec5db541f6975b52ee04f09171921b",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
