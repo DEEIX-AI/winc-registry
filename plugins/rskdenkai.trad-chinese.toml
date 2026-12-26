@@ -3,7 +3,7 @@ owner_id = 317327477
 repository_id = 1512350015
 path = "plugins/zh-tw"
 version = "1.0.0"
-commit = "858d0de71dab2625d00312c765f797dc5468f4a5"
+commit = "3201ca2fa0f620ce9e5d8540f10722028e0e932e"
 
 [[authors]]
 name = "レシキ電解"
