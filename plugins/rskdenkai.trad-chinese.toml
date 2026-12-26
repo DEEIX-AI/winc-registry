@@ -1,9 +1,9 @@
 repository = "rskdenkai/winc-trad-chinese"
 owner_id = 317327477
 repository_id = 1512400130
-path = "plugins/zh-tw"
-version = "1.0.0"
-commit = "ed4c694e083e079820e593c4b4aa780a8df65827"
+path = "plugins/trad-chinese"
+version = "1.0.1"
+commit = "a41fe44aac03b131d0b3ce3a38dc4808064f6e7c"
 
 [[authors]]
 name = "レシキ電解"
