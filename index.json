@@ -653,6 +653,37 @@
     },
     {
       "descriptions": {
+        "en-US": "為 Winc 添加繁體中文介面支援。"
+      },
+      "detailSha256": "dfe71c5e8da588d9ed1dfa5913a8234d69f15a54c20d7fec5b67211755b86760",
+      "download": {
+        "filesSha256": "f677da10837c99d4041d5fab6ac0fb99eb7a9b204442d82f88d74b3f2700372b",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/rskdenkai/winc-trad-chinese/zip/ed4c694e083e079820e593c4b4aa780a8df65827"
+      },
+      "id": "rskdenkai.trad-chinese",
+      "kind": "declarative",
+      "names": {
+        "en-US": "繁體中文語言包"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "68d06c8efd8b4ee591380a884836db75e34b1fd47e55fd08cac1f23cd105a121",
+      "source": {
+        "commit": "ed4c694e083e079820e593c4b4aa780a8df65827",
+        "committedAt": "2026-12-26T23:02:59+08:00",
+        "official": false,
+        "ownerId": "317327477",
+        "path": "plugins/zh-tw",
+        "repositoryId": "1512400130",
+        "url": "https://github.com/rskdenkai/winc-trad-chinese"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.1.0"
+    },
+    {
+      "descriptions": {
         "en-US": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
         "tr-TR": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır."
       },
@@ -2290,8 +2321,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-25T18:22:42+00:00",
-  "registryCommit": "930cf292ebec5db541f6975b52ee04f09171921b",
+  "publishedAt": "2026-12-26T15:19:57+00:00",
+  "registryCommit": "107b9c0e1666d06b3e89d7810e1758775315b99f",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
