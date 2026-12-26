@@ -1,0 +1,10 @@
+repository = "2286721642/winc-angular-lsp"
+owner_id = 43333114
+repository_id = 1512506542
+path = "plugins/angular"
+version = "0.1.0"
+commit = "daf4fa4bd616b73a9f3563f3301e35153dee3e6b"
+
+[[authors]]
+name = "2286721642"
+github = "2286721642"
