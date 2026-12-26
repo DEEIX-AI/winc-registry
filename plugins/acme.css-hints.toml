@@ -1,0 +1,10 @@
+repository = "RJQingHuan/winc-css-hints"
+owner_id = 53939074
+repository_id = 1508042814
+path = "plugins/acme.css-hints"
+version = "1.0.0"
+commit = "6ce4061f2a04274e711d9830e23181078732f1cd"
+
+[[authors]]
+name = "QingHuan"
+github = "RJQingHuan"
