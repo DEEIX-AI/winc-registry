@@ -1,0 +1,10 @@
+repository = "Aililyer/winc-i18n-lsp"
+owner_id = 35090512
+repository_id = 1511108803
+path = "plugins/i18n-lsp"
+version = "0.1.0"
+commit = "389167ffdebe5dcc1971c30e69b33a42403f2d0a"
+
+[[authors]]
+name = "Aililyer"
+github = "Aililyer"
