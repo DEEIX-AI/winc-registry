@@ -1,0 +1,10 @@
+repository = "printfCYQ/winc-polacode"
+owner_id = 44568105
+repository_id = 1513387509
+path = "plugins/printfcyq-polacode"
+version = "0.9.4"
+commit = "482ef9ba8a7791372b7388521c46ad7bfd215544"
+
+[[authors]]
+name = "CYQ"
+github = "printfCYQ"
