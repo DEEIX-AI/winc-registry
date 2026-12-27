@@ -2,5 +2,5 @@ repository = "Zitann/Winc-WebDAV"
 owner_id = 165820058
 repository_id = 1505088733
 path = "plugins/webdav"
-version = "1.0.0"
-commit = "278fe7743ca4b76220613cb8558d9107f0f85559"
+version = "1.1.0"
+commit = "1d29d974d3aa40c66f835afcbdf963a9dcd4253c"
