@@ -1,0 +1,10 @@
+repository = "jaywcjlove/winc-open-on-github"
+owner_id = 1680273
+repository_id = 1513137654
+path = "plugins/open-on-github"
+version = "1.2.2"
+commit = "07c8f36fd901054cb2f99abb90906efc99892119"
+
+[[authors]]
+name = "jaywcjlove"
+github = "jaywcjlove"
