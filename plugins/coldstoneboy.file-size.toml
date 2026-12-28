@@ -3,7 +3,7 @@ owner_id = 18013127
 repository_id = 1514456319
 path = "plugins/file-size"
 version = "0.5.0"
-commit = "849e02bcec252d35721506e8694bae888656332d"
+commit = "9f8193d807239048f44979370027c3efe62328f9"
 
 [[authors]]
 name = "冷石Boy"
