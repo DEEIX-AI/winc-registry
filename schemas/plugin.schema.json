@@ -807,6 +807,45 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "pickerProviders": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "type": "object",
+            "required": ["id", "title", "command", "accept"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9_-]+$" },
+              "title": { "type": "string", "minLength": 1 },
+              "trigger": { "type": "string", "minLength": 1, "maxLength": 16 },
+              "mode": { "enum": ["load", "query"] },
+              "command": {
+                "type": "object",
+                "required": ["command"],
+                "additionalProperties": false,
+                "properties": {
+                  "command": { "type": "string", "minLength": 1 },
+                  "args": { "type": "array", "items": { "type": "string" } },
+                  "cwd": { "type": ["string", "null"] },
+                  "shell": { "type": "boolean" },
+                  "platforms": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true }
+                }
+              },
+              "accept": {
+                "type": "object",
+                "required": ["command"],
+                "additionalProperties": false,
+                "properties": {
+                  "command": { "type": "string", "minLength": 1 },
+                  "args": { "type": "array", "items": { "type": "string" } },
+                  "cwd": { "type": ["string", "null"] },
+                  "shell": { "type": "boolean" },
+                  "platforms": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true }
+                }
+              }
+            }
+          }
         }
       }
     },
