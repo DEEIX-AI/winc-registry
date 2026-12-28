@@ -1,0 +1,12 @@
+# Draft registration for DEEIX-AI/winc-registry: plugins/fahoud.restful-tool.toml
+# Pinned to commit d41b99a on Fahoud/winc-restfultool (main).
+repository = "Fahoud/winc-restfultool"
+owner_id = 55725246
+repository_id = 1506501779
+path = "plugins/restful-tool"
+version = "0.2.0"
+commit = "d41b99a52be11557b8ff8191a738b9d28f9b1282"
+
+[[authors]]
+name = "Fahoud"
+github = "Fahoud"
