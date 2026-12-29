@@ -807,6 +807,48 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "pickerProviders": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title",
+              "command",
+              "accept"
+            ],
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "trigger": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mode": {
+                "enum": [
+                  "load",
+                  "query"
+                ]
+              },
+              "command": {
+                "type": "object"
+              },
+              "accept": {
+                "type": "object"
+              }
+            }
+          }
         }
       }
     },
