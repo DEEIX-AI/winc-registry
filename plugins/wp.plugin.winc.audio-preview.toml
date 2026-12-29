@@ -1,0 +1,10 @@
+repository = "sorosunrain/winc-audio-preview"
+owner_id = 10646353
+repository_id = 1516515470
+path = "plugins/audio-preview"
+version = "1.0.0"
+commit = "064fef0b274801d96c8e0fb55ac959aac533bba4"
+
+[[authors]]
+name = "sorosunrain"
+github = "sorosunrain"
