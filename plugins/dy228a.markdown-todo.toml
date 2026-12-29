@@ -1,0 +1,10 @@
+repository = "dy228a/winc-markdown-todo"
+owner_id = 29329172
+repository_id = 1515987427
+path = "plugins/dy228a.markdown-todo"
+version = "1.0.0"
+commit = "e527cd2fd1022e1d9ecfd5855db784b05a7753e3"
+
+[[authors]]
+name = "dy228a"
+github = "dy228a"
