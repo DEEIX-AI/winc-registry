@@ -1,0 +1,10 @@
+repository = "heqyu/winc-task-manager"
+owner_id = 126850138
+repository_id = 1515967205
+path = "plugins/task-manager"
+version = "1.0.0"
+commit = "c98557378d11676e353c5cc31fee00be7cf12da2"
+
+[[authors]]
+name = "heqyu"
+github = "heqyu"
