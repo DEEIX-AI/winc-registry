@@ -93,7 +93,8 @@ def validate_references(manifest, files, locales):
     for kind in ("themes", "grammarFragments"):
         paths.extend(contributes.get(kind, []))
     paths.extend(item["path"] for item in contributes.get("snippets", []))
-    paths.extend(item["icon"] for item in contributes.get("fileIcons", []))
+    for kind in ("fileIcons", "directoryIcons"):
+        paths.extend(item["icon"] for item in contributes.get(kind, []))
     paths.extend(
         item["icon"]
         for item in contributes.get("buttons", []) + contributes.get("pages", [])
