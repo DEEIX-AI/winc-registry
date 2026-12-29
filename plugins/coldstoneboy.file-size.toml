@@ -1,0 +1,10 @@
+repository = "xrr2016/winc-file-size"
+owner_id = 18013127
+repository_id = 1514456319
+path = "plugins/file-size"
+version = "0.5.1"
+commit = "a0ee364eff9adcaa8f057066827c66d4879faf10"
+
+[[authors]]
+name = "冷石Boy"
+github = "xrr2016"
