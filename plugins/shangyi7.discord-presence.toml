@@ -1,0 +1,10 @@
+repository = "ShangYi7/winc-discord-presence-plugin"
+owner_id = 130765315
+repository_id = 1516732961
+path = "plugins/discord-presence"
+version = "0.1.0"
+commit = "c57cfcb4ae0a184e2d37de12e472589151c16b5a"
+
+[[authors]]
+name = "ShangYi7"
+github = "ShangYi7"

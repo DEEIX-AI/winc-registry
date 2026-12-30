@@ -1,0 +1,10 @@
+repository = "Veng0923/winc-pi-agent"
+owner_id = 34118386
+repository_id = 1514697357
+path = "plugins/pi-mention"
+version = "0.1.2"
+commit = "4ef7dee4b197556fb9d23cf0221be0bed6756682"
+
+[[authors]]
+name = "Veng0923"
+github = "Veng0923"
