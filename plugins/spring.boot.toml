@@ -1,0 +1,10 @@
+repository = "wrm244/winc-spring-boot"
+owner_id = 54385511
+repository_id = 1516239026
+path = "plugins/spring-boot"
+version = "0.2.1"
+commit = "a218377757d0c041ee4c417745bb0d3c7764fbbe"
+
+[[authors]]
+name = "wrm244"
+github = "wrm244"
