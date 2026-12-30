@@ -1,0 +1,10 @@
+repository = "YicenLab/winc-leetcode"
+owner_id = 30857339
+repository_id = 1517567461
+path = "plugins/leetcode"
+version = "0.1.0"
+commit = "1aa844c303187c39687c98a8d26e1d80a8cbf667"
+
+[[authors]]
+name = "YiC"
+github = "YicenLab"
