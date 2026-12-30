@@ -1,0 +1,7 @@
+repository = "shuigouxioayu/winc-plugins"
+owner_id = 45066947
+repository_id = 1517409885
+categories = ["languages"]
+path = "plugins/i18n-preview"
+version = "0.1.2"
+commit = "3bbeb9d40b3994678be6af3d786a065d0da275ef"
