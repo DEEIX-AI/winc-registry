@@ -2,8 +2,8 @@ repository = "toastQaQ/winc-package-dev"
 owner_id = 47562718
 repository_id = 1517511672
 path = "plugins/package-dev"
-version = "1.2.0"
-commit = "7f2b70d8c8256b3a70c8b614f6389a5cd77e8e66"
+version = "1.2.1"
+commit = "a3a25c8dafec16d8a0b59991f2196d719e38ec95"
 
 [[authors]]
 name = "toastQaQ"
