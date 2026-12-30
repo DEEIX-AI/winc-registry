@@ -2,8 +2,8 @@ repository = "xuqiang1015/winc-py-qt-plugin"
 owner_id = 2232517
 repository_id = 1516292321
 path = "plugins/py-qt-plugin"
-version = "1.4.2"
-commit = "8668453922b4240feb5530d628ddce98c3e166d7"
+version = "1.4.3"
+commit = "8d3af4fb84bb7355318135a040abd20301726962"
 
 [[authors]]
 name = "xuqiang1015"
