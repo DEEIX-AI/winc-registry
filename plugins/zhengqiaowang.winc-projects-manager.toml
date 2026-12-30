@@ -1,0 +1,11 @@
+repository = "ZhengqiaoWang/winc-projects-manager"
+owner_id = 44991006
+repository_id = 1514953333
+categories = ["tools"]
+path = "plugins/winc-projects-manager"
+version = "0.1.1"
+commit = "a9f110c49791eb00c77a914340a99b0409138a3f"
+
+[[authors]]
+name = "ZhengqiaoWang"
+github = "ZhengqiaoWang"
