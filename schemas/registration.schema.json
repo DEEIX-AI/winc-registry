@@ -45,6 +45,28 @@
       "pattern": "^[0-9a-f]{40}$",
       "maxLength": 40
     },
+    "categories": {
+      "description": "Fallback categories for an uncategorized plugin. / 插件未声明分类时使用的备选分类。",
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "languages",
+          "localizations",
+          "themes",
+          "snippets",
+          "formatters",
+          "debuggers",
+          "source-control",
+          "viewers",
+          "databases",
+          "ai",
+          "tools"
+        ]
+      }
+    },
     "authors": {
       "type": "array",
       "minItems": 1,

@@ -40,6 +40,12 @@ name = "Example Tools"
 github = "example"
 ```
 
+## Plugin categories
+
+Set `categories` in the upstream `plugin.json`. Choose one or more distinct [categories](../schemas/plugin.schema.json#L828). Maintain official plugin categories upstream.
+
+If a community manifest omits categories or provides an empty list, add a fallback such as `categories = ["languages", "snippets"]` before any TOML tables. Keep the version and commit unchanged for category-only registration edits. Once the manifest provides a non-empty list, the index uses it and you can remove the fallback. Review reports flag registrations that still lack categories.
+
 ## Updates
 
 For community plugins, submit a PR with the new `version` and `commit`. For official plugins, update the manifest and changelog on upstream `main`. The [update bot](../docs/publication.md#official-plugin-updates) checks registered official plugins.

@@ -48,6 +48,8 @@ def summary(data, *, zh):
             flags = []
             if item["manual"]:
                 flags.append("人工审核" if zh else "Manual review")
+            if item.get("uncategorized") is True:
+                flags.append("缺少分类" if zh else "Missing categories")
             if item["process"]:
                 flags.append("`process`")
             rows.append(f"| `{name}` | {old or '—'} | {new or '—'} | {' · '.join(flags) or '—'} |")

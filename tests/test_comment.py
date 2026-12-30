@@ -52,6 +52,11 @@ class CommentTests(unittest.TestCase):
         with patch.object(comment, "api", self.api):
             comment.post(RUN, self.report)
 
+    def test_missing_categories_are_flagged_in_both_languages(self):
+        data = {"verified": 1, "changes": [CHANGE | {"uncategorized": True}]}
+        self.assertIn("Missing categories", "\n".join(comment.summary(data, zh=False)))
+        self.assertIn("缺少分类", "\n".join(comment.summary(data, zh=True)))
+
     def test_create_then_edit_only_the_bot_comment_and_skip_identical_results(self):
         self.comments.append({"user": {"login": "author"}, "body": comment.MARKER})
         self.post()

@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/rust"
-version = "1.2.0"
-commit = "e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+version = "1.2.2"
+commit = "cc47daae3ec2344517cf4ce97934c811df752efd"

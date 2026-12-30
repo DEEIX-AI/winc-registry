@@ -1,0 +1,11 @@
+repository = "jaw52/winc-catppuccin-icons"
+owner_id = 53564781
+repository_id = 1514533636
+categories = ["themes"]
+path = "plugins/catppuccin-icons-mocha"
+version = "1.0.0"
+commit = "931a09d078ddc2da469d4a4a76bbfd2c43e48635"
+
+[[authors]]
+name = "jaw52"
+github = "jaw52"

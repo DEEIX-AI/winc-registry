@@ -47,7 +47,7 @@ Write `plugin.json` as UTF-8 JSON with unique keys. All seven fields below are r
 | `winc` | Comma-separated version constraints. All must match. Use `>=`, `>`, `<=`, `<` or `=` with a full SemVer. A bare version requires an exact match. |
 | `license` | Non-empty license declaration, at most 512 characters. Use an SPDX expression when available. |
 
-Optional fields include `description`, `permissions`, `platforms`, `requires`, `categories` and `contributes`. Each contribution type must appear in the schema. Registry stores the original manifest in the plugin details. The index lists `categories` as written, and the Plugins page of Winc filters by them.
+Optional fields include `description`, `permissions`, `platforms`, `requires`, `categories` and `contributes`. Each contribution type must appear in the schema. Registry stores the original manifest in the plugin details. Winc filters plugins by the index’s `categories`. A plugin may belong to several categories. The index uses the manifest’s non-empty list first. When the list is missing or empty, the registration can supply fallback categories. The lists are never combined.
 
 ## Code plugins
 

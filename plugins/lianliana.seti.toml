@@ -1,0 +1,10 @@
+repository = "lianliana/winc-vscode-seti"
+owner_id = 83105122
+repository_id = 1514568669
+path = "plugins/seti"
+version = "1.0.0"
+commit = "4cb918b8baaa3b3f1ff9bfe0b3a9b1737ec95a4d"
+
+[[authors]]
+name = "lianliana"
+github = "lianliana"

@@ -1,0 +1,10 @@
+owner_id = 83214019
+repository = "Common-Player/winc-markdown-colors"
+repository_id = 1514665330
+path = "plugins/markdown-colors"
+version = "1.0.0"
+commit = "86586a64e21f1f51cb7fe7ab600b4bc3a4aa586e"
+
+[[authors]]
+name = "Common-Player"
+github = "Common-Player"

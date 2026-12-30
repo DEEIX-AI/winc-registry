@@ -142,6 +142,8 @@ def compare(before, after):
                 notes.append("Repository renamed, verify identity")
             if old.get("authors") != new.get("authors"):
                 notes.append("Credits")
+            if old.get("categories") != new.get("categories"):
+                notes.append("Fallback categories")
             if old["path"] != new["path"]:
                 notes.append("Source directory")
             if (old["commit"] != new["commit"] or old["path"] != new["path"]) and not hidden(new):

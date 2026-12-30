@@ -1,9 +1,10 @@
 repository = "safabey/safabey-winc-plugins"
 owner_id = 173794567
 repository_id = 1502656822
+categories = ["localizations"]
 path = "plugins/TurkishLang"
-version = "1.1.0"
-commit = "8dba611fa292f1c92b8441b619a55c375c38fc48"
+version = "1.2.0"
+commit = "d60d7504a374e2b6351f44ae5b9057f070e3d326"
 
 [[authors]]
 name = "Ahmet Safa BAŞARA"

@@ -148,6 +148,8 @@ def compare(before, after, *, manual=None):
                 notes.append("Blocked commits")
             if old.get("authors") != new.get("authors"):
                 notes.append("Credits")
+            if old.get("categories") != new.get("categories"):
+                notes.append("Fallback categories")
             if old["path"] != new["path"]:
                 notes.append("Source directory")
             if source_changed(old, new) and not hidden(new):
@@ -401,6 +403,10 @@ def run(action, lines, *, candidate=None, upstream=False, complete=False, verifi
         lines.extend(report)
         if errors:
             raise ValueError("\n".join(errors))
+        uncategorized = {item["id"] for item in items if item["id"] in pending and not item.get("categories")}
+        if uncategorized:
+            names = ", ".join(f"`{name}`" for name in sorted(uncategorized))
+            lines.append(f"Missing categories: {names}")
         if path := os.getenv("REGISTRY_REVIEW_PATH"):
             permissions = {item["id"]: item.get("permissions", []) for item in items}
             changes = [
@@ -409,6 +415,7 @@ def run(action, lines, *, candidate=None, upstream=False, complete=False, verifi
                     "before": before.get(name, {}).get("version"),
                     "after": current.get(name, {}).get("version"),
                     "manual": name in manual or name in old_community or name in new_community,
+                    "uncategorized": name in uncategorized,
                     "process": "process" in permissions.get(name, []),
                 }
                 for name in sorted(before.keys() | current.keys())

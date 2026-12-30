@@ -1,6 +1,7 @@
 repository = "YIYMOU/winc-proto-lsp"
 owner_id = 76717106
 repository_id = 1513557556
+categories = ["languages"]
 path = "plugins/winc-proto-lsp"
 version = "0.2.0"
 commit = "e90cd0d0cdeebb7473e69da6b4f095fd8d52533b"

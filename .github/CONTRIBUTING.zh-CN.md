@@ -40,6 +40,12 @@ name = "Example Tools"
 github = "example"
 ```
 
+## 插件分类
+
+在上游 `plugin.json` 中填写 `categories`，可以选择多个不同的[分类](../schemas/plugin.schema.json#L828)。官方插件在上游维护分类。
+
+社区插件的清单没有分类或分类为空时，可以在注册文件所有表之前添加备选分类，例如 `categories = ["languages", "snippets"]`。仅修改备选分类时保持版本和提交不变。上游提供非空分类后，索引自动采用上游列表，可以移除备选字段。两处均无分类时，审核报告会提示补充。
+
 ## 版本更新
 
 社区插件通过 PR 更新 `version` 和 `commit`。官方插件在上游更新清单和更新日志并合入 `main`，由[更新机器人](../docs/publication.zh-CN.md#官方插件更新)检查已收录的插件。

@@ -1,0 +1,6 @@
+repository = "cyhndaugust/winc-plugins"
+owner_id = 129363137
+repository_id = 1514410645
+path = "plugins/agent-context"
+version = "0.1.2"
+commit = "59cbe98ca505defcc7109a371a5157b5438b0ca9"

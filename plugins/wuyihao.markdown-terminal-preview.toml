@@ -1,6 +1,7 @@
 repository = "a142857/winc-plugins"
 owner_id = 12496277
 repository_id = 1513531600
+categories = ["viewers"]
 path = "plugins/markdown-terminal-preview"
 version = "1.4.0"
 commit = "93271d550e1edf5df5b17e7575b9faa1e4131f38"

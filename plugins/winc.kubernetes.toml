@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/kubernetes"
-version = "1.2.3"
-commit = "728e17134d6362f3502dc0c4cdf1b23673aeb869"
+version = "1.2.4"
+commit = "8f4bb0c97e8c9b24ec8dae6976051a9515facfca"

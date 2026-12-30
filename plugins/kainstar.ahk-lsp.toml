@@ -1,6 +1,7 @@
 repository = "kainstar/winc-ahk"
 owner_id = 15249633
 repository_id = 1508264173
+categories = ["languages"]
 path = "plugins/winc-ahk"
 version = "0.1.0"
 commit = "39502571771375ed4a3e15200c37b37124e7b663"

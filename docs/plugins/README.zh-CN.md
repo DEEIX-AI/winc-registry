@@ -47,7 +47,7 @@ plugins/
 | `winc` | 支持 `>=`、`>`、`<=`、`<` 或 `=` 加完整 SemVer。省略比较符表示精确匹配。多个条件以逗号分隔，须同时满足。 |
 | `license` | 非空许可证声明，最长 512 个字符。优先使用 SPDX 表达式。 |
 
-可选字段包括 `description`、`permissions`、`platforms`、`requires`、`categories` 和 `contributes`。贡献类型须在清单规范中列出。Registry 在插件详情中保留原始清单。索引按原样列出 `categories`，Winc 的插件页面按它筛选。
+可选字段包括 `description`、`permissions`、`platforms`、`requires`、`categories` 和 `contributes`。贡献类型须在清单规范中列出。Registry 在插件详情中保留原始清单。Winc 的插件页面按索引中的 `categories` 筛选。一个插件可属于多个分类。索引优先使用清单中的非空分类列表。清单未填写分类或列表为空时，使用注册文件中的备选分类。两处的列表不会合并。
 
 ## 代码插件
 

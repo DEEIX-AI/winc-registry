@@ -1,0 +1,11 @@
+repository = "deretame/winc-plugin-catppuccin-latte-icons"
+owner_id = 81013544
+repository_id = 1514468844
+categories = ["themes"]
+path = "plugins/catppuccin-latte-icons"
+version = "1.0.1"
+commit = "f4f2de4f5380567f40aa156938c14e736e1ce4ca"
+
+[[authors]]
+name = "deretame"
+github = "deretame"

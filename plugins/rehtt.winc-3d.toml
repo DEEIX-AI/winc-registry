@@ -1,0 +1,10 @@
+repository = "Rehtt/winc-3d"
+owner_id = 28680927
+repository_id = 1514571375
+path = "plugins/winc-3d"
+version = "0.1.3"
+commit = "db37ee53fcf0054544ea14ddc72ba4e2518e4d75"
+
+[[authors]]
+name = "Rehtt"
+github = "Rehtt"

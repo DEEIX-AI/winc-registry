@@ -1,6 +1,7 @@
 repository = "andywang1011/winc-plugins"
 owner_id = 40266446
 repository_id = 1507112465
+categories = ["tools"]
 path = "plugins/printer"
 version = "1.0.1"
 commit = "ad79572293fa6b2c4431ac9894a953cccd253739"

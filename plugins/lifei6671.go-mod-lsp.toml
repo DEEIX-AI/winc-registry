@@ -1,6 +1,7 @@
 repository = "lifei6671/winc-gomod-lsp"
 owner_id = 3665700
 repository_id = 1502037735
+categories = ["languages"]
 path = "plugins/winc"
 version = "0.1.2"
 commit = "0670b35d1cf55699209ef1bdadeb22fbda4e0171"

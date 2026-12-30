@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/go"
-version = "1.2.0"
-commit = "e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+version = "1.2.1"
+commit = "8f4bb0c97e8c9b24ec8dae6976051a9515facfca"

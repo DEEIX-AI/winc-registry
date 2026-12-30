@@ -1,6 +1,7 @@
 repository = "rskdenkai/winc-trad-chinese"
 owner_id = 317327477
 repository_id = 1512400130
+categories = ["localizations"]
 path = "plugins/trad-chinese"
 version = "1.0.2"
 commit = "da7b22e3348f7f97b207a6b379a678194a05801c"
