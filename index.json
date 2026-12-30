@@ -614,6 +614,47 @@
     },
     {
       "categories": [
+        "viewers",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Independent native diagram editor for Winc with native UI controls, draw.io file compatibility, and no WebView"
+      },
+      "detailSha256": "ef95a7f6415d4b08726a56ab086d7a2ffcc51b38357c8670485c6c44580fe734",
+      "download": {
+        "filesSha256": "8772af0824dfa7fadecbded61f3e89e1acfccbb0155058b69fa62fe55af13475",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/EthanDot666/winc-native-diagrams/zip/bc5f13d7a930b7d064ec3c614df2515e34b9f3bb"
+      },
+      "id": "dot.drawio-native",
+      "kind": "code",
+      "names": {
+        "en-US": "Native Diagrams"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "registrationSha256": "97ae9011fc85a5953a1852aaec8734b8ed96040af547068b2b59443f3607d6e3",
+      "source": {
+        "commit": "bc5f13d7a930b7d064ec3c614df2515e34b9f3bb",
+        "committedAt": "2026-12-30T10:01:15+08:00",
+        "official": false,
+        "ownerId": "374635107",
+        "path": "plugins/native-diagrams",
+        "repositoryId": "1514934943",
+        "url": "https://github.com/EthanDot666/winc-native-diagrams"
+      },
+      "status": "active",
+      "version": "1.0.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "formatters"
       ],
@@ -648,6 +689,44 @@
       "status": "active",
       "version": "0.1.0",
       "winc": ">=0.3.798"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Manage todo lists inside markdown files with ease.",
+        "zh-CN": "轻松管理 Markdown 文件中的待办清单。"
+      },
+      "detailSha256": "d19f721eca5aa9133396e9246635bf8c9385686876eb631ab3620a7004db4f3f",
+      "download": {
+        "filesSha256": "be61f6019f27b9c79efcb6b4a5ac0e57926c03738255c83a450cb2510d6c051e",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/dy228a/winc-markdown-todo/zip/8f8549c3790ad0d98fcab82628763cb5b864552d"
+      },
+      "id": "dy228a.markdown-todo",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Markdown Todo",
+        "zh-CN": "Markdown Todo"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "bbd2cdf8462da1ec8ac73177de1c21433159cb04739806b21fd5f72ad31179d9",
+      "source": {
+        "commit": "8f8549c3790ad0d98fcab82628763cb5b864552d",
+        "committedAt": "2026-12-30T10:02:49+08:00",
+        "official": false,
+        "ownerId": "29329172",
+        "path": "plugins/dy228a.markdown-todo",
+        "repositoryId": "1515987427",
+        "url": "https://github.com/dy228a/winc-markdown-todo"
+      },
+      "status": "active",
+      "version": "1.0.1",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -1229,19 +1308,22 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "ai"
+      ],
       "descriptions": {
         "en-US": "按 Codex 回合记录文件变化，查看差异、恢复文件或撤销恢复。"
       },
-      "detailSha256": "6a391aef1546209960024d406de6f02a0ec79a8b8941a9d4822c1a7f58888d5f",
+      "detailSha256": "3d6ce426d5d6ca14c0fb540b09f11893fb8b7aa829df611b9791c63d9d85a59f",
       "download": {
-        "filesSha256": "ec868578842d1c0abbf007e17c7409e94c9cdd6b29fcbc278b6d8661dc00cb27",
+        "filesSha256": "6a7bd08fb98f26179ee07403933b7cc2c56905e5ac673686d625cada4c420606",
         "type": "github-archive",
-        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/32cacc732d01c191152059cc87a4b182bc62e0ac"
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/c9567ed484e3abed6be3968b768a105fc2623f04"
       },
       "id": "karson1992.edit-timeline",
       "kind": "code",
       "names": {
-        "en-US": "Edit Timeline for Codex"
+        "en-US": "edit-timeline-codex"
       },
       "permissions": [
         "file",
@@ -1250,10 +1332,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "201fb63e0049f8ae17397cebe33254539732770ab4c313e514857076f1453a86",
+      "registrationSha256": "66c10142f4f5337ba3be27fe17834d87f95eae5b83bb62a61d0365b48ec2300a",
       "source": {
-        "commit": "32cacc732d01c191152059cc87a4b182bc62e0ac",
-        "committedAt": "2026-12-29T10:51:22+08:00",
+        "commit": "c9567ed484e3abed6be3968b768a105fc2623f04",
+        "committedAt": "2026-12-30T09:59:38+08:00",
         "official": false,
         "ownerId": "278322017",
         "path": "plugins/timeline",
@@ -1261,7 +1343,46 @@
         "url": "https://github.com/qiukangsong1992-sketch/edit-timeline-winc"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.1.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "languages",
+        "themes"
+      ],
+      "descriptions": {
+        "en-US": "Vue 模板与样式高亮，跳转到组件、脚本声明和样式类。需要 Node.js 18 或更高版本。"
+      },
+      "detailSha256": "b489aff7bcd509e533a03365ba1c2de904e26d859b04d2f7fac7f4ac0fba1c4a",
+      "download": {
+        "filesSha256": "beeb3433a68758465a348db595edd9a03873dbc845275a96f147c5aff46fe581",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/winc-vue-review/zip/b204bc4ae6ba7987a7d48ca9a2ad51568c3ce46c"
+      },
+      "id": "karson1992.vue-review",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Vue Review"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "2f9a3cc6fbdcda322f24273296a444b2738bc253254103bf9d79a6c7af3e72d5",
+      "source": {
+        "commit": "b204bc4ae6ba7987a7d48ca9a2ad51568c3ce46c",
+        "committedAt": "2026-12-30T11:26:18+08:00",
+        "official": false,
+        "ownerId": "278322017",
+        "path": "plugins/vue-review",
+        "repositoryId": "1517523865",
+        "url": "https://github.com/qiukangsong1992-sketch/winc-vue-review"
+      },
+      "status": "active",
+      "version": "0.3.2",
       "winc": ">=0.4.0"
     },
     {
@@ -1863,11 +1984,11 @@
         "en-US": "Show translations for calls such as strings('key'), t('key'), $t('key') or i18n.t('key') as inline hints, with multi-language hover details. Configurable i18n directory, function names and preview language, with a TypeScript language server proxy.",
         "zh-CN": "为 strings('key')、t('key')、$t('key')、i18n.t('key') 等翻译调用显示内联译文提示和悬停多语言详情；支持配置 i18n 目录、函数名和预览语言，并代理 TypeScript 语言服务器。"
       },
-      "detailSha256": "1beb9773226bb0be3d1da80d3da82db560e96117855731560725dbca8edf6cc8",
+      "detailSha256": "469e3531006272d6757367c773ec673f353659f2d0b4371088bc90a4ff837db9",
       "download": {
-        "filesSha256": "93c85d1dc46e9cdbb66b09263aa2415eb9cbd3d92c9094c2ac41029497655314",
+        "filesSha256": "e2ba3b0cfad9cbc8ea83ea91ba44eb049ccc8c268d08873a6eed93b66ab96cd4",
         "type": "github-archive",
-        "url": "https://codeload.github.com/shuigouxioayu/winc-plugins/zip/8cfcf8e617a3e1bd02ecf6d186e9d8a8de0b62b3"
+        "url": "https://codeload.github.com/shuigouxioayu/winc-plugins/zip/a5c29545e82bc8501df245816699423e9cbe4407"
       },
       "id": "shuigouxioayu.i18n-preview",
       "kind": "declarative",
@@ -1879,10 +2000,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "b5b580a4a293f8044fe694bc37728d1042048c5a07ec3b35c0a961fbb7c5004a",
+      "registrationSha256": "7558d78699dcb6f45bafc66fe1676ed444046213d719db68b0426e892bb223da",
       "source": {
-        "commit": "8cfcf8e617a3e1bd02ecf6d186e9d8a8de0b62b3",
-        "committedAt": "2026-12-25T15:44:15+08:00",
+        "commit": "a5c29545e82bc8501df245816699423e9cbe4407",
+        "committedAt": "2026-12-30T10:01:58+08:00",
         "official": false,
         "ownerId": "45066947",
         "path": "plugins/i18n-preview",
@@ -1890,7 +2011,7 @@
         "url": "https://github.com/shuigouxioayu/winc-plugins"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "winc": ">=0.3.1030"
     },
     {
@@ -4294,8 +4415,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T01:32:47+00:00",
-  "registryCommit": "d50d357e5134db151b2c123f12adff685d3dfb29",
+  "publishedAt": "2026-12-30T03:37:23+00:00",
+  "registryCommit": "638781a961f097dbfe5609440bc6444a907189d8",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
