@@ -3,7 +3,7 @@ owner_id = 64082994
 repository_id = 1508392568
 path = "plugins/factorio"
 version = "1.0.0"
-commit = "a194789b1b7cfdbb6d32c78443b4d74ebfa64062"
+commit = "ba33d06f264ad465d6d62fec0f6855ae6818116d"
 
 [[authors]]
 name = "pcz98"
