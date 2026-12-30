@@ -1,0 +1,10 @@
+repository = "issakk/winc-send-to-terminal"
+owner_id = 9296623
+repository_id = 1516019209
+path = "plugins/send-to-terminal"
+version = "0.3.0"
+commit = "4d525c314a710b24e010fde8160cf6fbf740d249"
+
+[[authors]]
+name = "issakk"
+github = "issakk"
