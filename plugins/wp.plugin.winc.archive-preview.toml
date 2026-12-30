@@ -1,0 +1,10 @@
+repository = "sorosunrain/winc-archive-preview"
+owner_id = 10646353
+repository_id = 1517788972
+path = "plugins/archive-preview"
+version = "1.0.0"
+commit = "e93fa8ce2e7100ed33ca710738a21b010e9922b8"
+
+[[authors]]
+name = "sorosunrain"
+github = "sorosunrain"
