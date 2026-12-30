@@ -1,0 +1,10 @@
+repository = "issakk/winc-quick-hc"
+owner_id = 9296623
+repository_id = 1517457045
+path = "plugins/quick-hc"
+version = "0.2.1"
+commit = "2ac69a9d1d5dabb3f3930340cd80ad0d40ab5af2"
+
+[[authors]]
+name = "issakk"
+github = "issakk"

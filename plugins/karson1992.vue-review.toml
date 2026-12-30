@@ -2,5 +2,5 @@ repository = "qiukangsong1992-sketch/winc-vue-review"
 owner_id = 278322017
 repository_id = 1517523865
 path = "plugins/vue-review"
-version = "0.3.2"
-commit = "b204bc4ae6ba7987a7d48ca9a2ad51568c3ce46c"
+version = "0.3.3"
+commit = "59fe871c43bf3e0c40ed1941f96ff496d082ba91"

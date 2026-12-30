@@ -1,0 +1,10 @@
+repository = "xuqiang1015/winc-py-qt-plugin"
+owner_id = 2232517
+repository_id = 1516292321
+path = "plugins/py-qt-plugin"
+version = "1.4.5"
+commit = "338d83773039ca07ad18905bc4fb4fa07465c987"
+
+[[authors]]
+name = "xuqiang1015"
+github = "xuqiang1015"

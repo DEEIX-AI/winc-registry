@@ -91,11 +91,11 @@
         "en-US": "Slint syntax highlighting, snippets, language server integration and live preview.",
         "zh-CN": "为 Slint 提供语法高亮、代码片段、语言服务器支持和实时预览。"
       },
-      "detailSha256": "49f64774d22224c2d5049fe1ada14482adb509159c30131e50286d097fa54ac7",
+      "detailSha256": "6d109cd8f94aeb4838453ad9a78dd9095a50fa78a4c438bccd4dfffddf785ff6",
       "download": {
-        "filesSha256": "695c40af1a26d400240b84eface907d39f0b36f0642c93d06e31007ee1ec4235",
+        "filesSha256": "124cb89a9b892b537bcd2a75fe4d3be1c4a6a2fbff17d691855dd5e57cb5a09f",
         "type": "github-archive",
-        "url": "https://codeload.github.com/Adamska1008/winc-slint/zip/832f9616c6b5480728ffd874b41939d6811ff564"
+        "url": "https://codeload.github.com/Adamska1008/winc-slint/zip/7c985e12dbdddcdbf4e3ffec80aaeca4d8472859"
       },
       "id": "adamska1008.slint",
       "kind": "declarative",
@@ -106,10 +106,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "2d0773cf8fbd1f6ece82613b7e98efc9a4d8ddc2ea2d67566e4cc45a219f37ea",
+      "registrationSha256": "06519471b748256891a267fa711afa044edb6ab6aca6a129eb6c29347a42613b",
       "source": {
-        "commit": "832f9616c6b5480728ffd874b41939d6811ff564",
-        "committedAt": "2026-12-25T02:21:51+08:00",
+        "commit": "7c985e12dbdddcdbf4e3ffec80aaeca4d8472859",
+        "committedAt": "2026-12-30T16:27:21+08:00",
         "official": false,
         "ownerId": "74649019",
         "path": "plugins/slint",
@@ -117,8 +117,8 @@
         "url": "https://github.com/Adamska1008/winc-slint"
       },
       "status": "active",
-      "version": "0.1.0",
-      "winc": ">=0.3.1030,<0.4.0"
+      "version": "0.1.1",
+      "winc": ">=0.3.1030"
     },
     {
       "categories": [
@@ -654,6 +654,42 @@
       "winc": ">=0.4.0"
     },
     {
+      "descriptions": {
+        "en-US": "Run and build Jai programs, with the Jails language server."
+      },
+      "detailSha256": "3e6e97239c56f1d700f89a6dc6f933af8fc6bafcf3c625c80224141a6e98c942",
+      "download": {
+        "filesSha256": "36b43134625d1f7e3125555672dab495fa3c18c48789fbbf52365b794e811c8a",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/dunkbing/jai.winc/zip/0d0945ab084c29450c93eef8d841ee7f18996406"
+      },
+      "id": "dunkbing.jai",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Jai"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "d4a2fd4f7bc58aea342c9fdbba0749f6cd163229a36050d1541b22f48d535872",
+      "source": {
+        "commit": "0d0945ab084c29450c93eef8d841ee7f18996406",
+        "committedAt": "2026-12-30T14:50:32+07:00",
+        "official": false,
+        "ownerId": "42113525",
+        "path": "plugins/jai",
+        "repositoryId": "1517763341",
+        "url": "https://github.com/dunkbing/jai.winc"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
       "categories": [
         "languages",
         "formatters"
@@ -726,6 +762,46 @@
       },
       "status": "active",
       "version": "1.0.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Locate Spring MVC Controller endpoint definitions in the current workspace.",
+        "zh-CN": "快速定位当前工作区中的 Spring MVC Controller 接口定义。"
+      },
+      "detailSha256": "55313933df9011b9b0b1b376799976e7b768627f31f544e06c49c2bdc0ef85f3",
+      "download": {
+        "filesSha256": "e113d9dd92bcf98e4f6935a83bd9ba7292ae818ba2192e9689c33e9d49d564ae",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Fahoud/winc-restfultool/zip/a20ea8f58254a180828ce4160cb6df98095b4676"
+      },
+      "id": "fahoud.restful-tool",
+      "kind": "declarative",
+      "names": {
+        "en-US": "RESTful Tool",
+        "zh-CN": "RESTful 工具"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "9665b344c8cce2fa16016488833ea1c02d02dcf923bd24995879aafd47bce004",
+      "source": {
+        "commit": "a20ea8f58254a180828ce4160cb6df98095b4676",
+        "committedAt": "2026-12-30T03:47:45Z",
+        "official": false,
+        "ownerId": "55725246",
+        "path": "plugins/restful-tool",
+        "repositoryId": "1506501779",
+        "url": "https://github.com/Fahoud/winc-restfultool"
+      },
+      "status": "active",
+      "version": "0.3.2",
       "winc": ">=0.4.0"
     },
     {
@@ -954,6 +1030,45 @@
       "status": "active",
       "version": "0.1.1",
       "winc": ">=0.3.1030"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Create a herdr-core (hc) background session for the current folder and attach to it in one click. The session is named after the folder (invalid characters are cleaned up), an existing live session is re-entered, and after detaching you can take over from phone or desktop.",
+        "zh-CN": "一键为当前文件夹创建 herdr-core（hc）后台 session 并进入：session 名用文件夹名（自动去掉不合法字符），已有同名 session 直接进入，分离后手机和电脑都能接管。"
+      },
+      "detailSha256": "152b265a15c3c3d200ab25a4511ae453cc148358b1d77c00a689f6ffeec1d9ae",
+      "download": {
+        "filesSha256": "f3b887809fcebae93e81c10af4a4890e15a8427206f24ba2359d46948c5630b6",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/issakk/winc-quick-hc/zip/8114ecf30df6719b2efdee2f30677ae0176e6317"
+      },
+      "id": "issakk.quick-hc",
+      "kind": "code",
+      "names": {
+        "en-US": "Quick hc",
+        "zh-CN": "快速打开 hc"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "ceaf130a8f66c4696eb49e973de6d440e68dd3daf0f67659b59f71430755e91c",
+      "source": {
+        "commit": "8114ecf30df6719b2efdee2f30677ae0176e6317",
+        "committedAt": "2026-12-30T11:50:34+08:00",
+        "official": false,
+        "ownerId": "9296623",
+        "path": "plugins/quick-hc",
+        "repositoryId": "1517457045",
+        "url": "https://github.com/issakk/winc-quick-hc"
+      },
+      "status": "active",
+      "version": "0.2.0",
+      "winc": ">=0.4.0"
     },
     {
       "descriptions": {
@@ -1312,13 +1427,13 @@
         "ai"
       ],
       "descriptions": {
-        "en-US": "按 Codex 回合记录文件变化，查看差异、恢复文件或撤销恢复。"
+        "en-US": "按 Codex 回合查看差异、恢复文件或撤销恢复。每次打开项目后，请先点一次时间线开始记录。"
       },
-      "detailSha256": "3d6ce426d5d6ca14c0fb540b09f11893fb8b7aa829df611b9791c63d9d85a59f",
+      "detailSha256": "b8f064facc8b81164537d17093b20cc610990fc7eeb23b82590263490d72bf84",
       "download": {
-        "filesSha256": "6a7bd08fb98f26179ee07403933b7cc2c56905e5ac673686d625cada4c420606",
+        "filesSha256": "a83154f2ff0c1f038157c9362b374572f437c307aa42b5879a9b2a5833166456",
         "type": "github-archive",
-        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/c9567ed484e3abed6be3968b768a105fc2623f04"
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/fa70cf83dc4e36c78f2e762bde9f7538fc2d162a"
       },
       "id": "karson1992.edit-timeline",
       "kind": "code",
@@ -1332,10 +1447,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "66c10142f4f5337ba3be27fe17834d87f95eae5b83bb62a61d0365b48ec2300a",
+      "registrationSha256": "b0c2088635651041d60d4f6f9ab206532cc1cdab72297510a57a685e5e634e43",
       "source": {
-        "commit": "c9567ed484e3abed6be3968b768a105fc2623f04",
-        "committedAt": "2026-12-30T09:59:38+08:00",
+        "commit": "fa70cf83dc4e36c78f2e762bde9f7538fc2d162a",
+        "committedAt": "2026-12-30T14:01:46+08:00",
         "official": false,
         "ownerId": "278322017",
         "path": "plugins/timeline",
@@ -1343,7 +1458,7 @@
         "url": "https://github.com/qiukangsong1992-sketch/edit-timeline-winc"
       },
       "status": "active",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "winc": ">=0.4.0"
     },
     {
@@ -1352,13 +1467,13 @@
         "themes"
       ],
       "descriptions": {
-        "en-US": "Vue 模板与样式高亮，跳转到组件、脚本声明和样式类。需要 Node.js 18 或更高版本。"
+        "en-US": "Vue 模板与样式高亮，支持组件、变量和样式类跳转。启用后会替代官方 JavaScript 插件的 Vue 服务，.vue 文件将不再有该服务提供的补全和诊断。需要 Node.js 18 或更高版本。"
       },
-      "detailSha256": "b489aff7bcd509e533a03365ba1c2de904e26d859b04d2f7fac7f4ac0fba1c4a",
+      "detailSha256": "93840f0c4a284a6d276200aa928cdc10ec3c1be5ac1931dc5ff60a20c971f033",
       "download": {
-        "filesSha256": "beeb3433a68758465a348db595edd9a03873dbc845275a96f147c5aff46fe581",
+        "filesSha256": "49099ab4c522624247f99e8de7d78d78524ba0487d356f78b709964b9efc4761",
         "type": "github-archive",
-        "url": "https://codeload.github.com/qiukangsong1992-sketch/winc-vue-review/zip/b204bc4ae6ba7987a7d48ca9a2ad51568c3ce46c"
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/winc-vue-review/zip/59fe871c43bf3e0c40ed1941f96ff496d082ba91"
       },
       "id": "karson1992.vue-review",
       "kind": "declarative",
@@ -1369,12 +1484,14 @@
         "process"
       ],
       "platforms": [
-        "windows"
+        "windows",
+        "macos",
+        "linux"
       ],
-      "registrationSha256": "2f9a3cc6fbdcda322f24273296a444b2738bc253254103bf9d79a6c7af3e72d5",
+      "registrationSha256": "1d47aea0906cb769e941251a700acb4fd87cd750e9356d4bf98862f47e70550e",
       "source": {
-        "commit": "b204bc4ae6ba7987a7d48ca9a2ad51568c3ce46c",
-        "committedAt": "2026-12-30T11:26:18+08:00",
+        "commit": "59fe871c43bf3e0c40ed1941f96ff496d082ba91",
+        "committedAt": "2026-12-30T11:38:12+08:00",
         "official": false,
         "ownerId": "278322017",
         "path": "plugins/vue-review",
@@ -1382,7 +1499,7 @@
         "url": "https://github.com/qiukangsong1992-sketch/winc-vue-review"
       },
       "status": "active",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "winc": ">=0.4.0"
     },
     {
@@ -1637,6 +1754,50 @@
       },
       "status": "active",
       "version": "1.0.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Encode or decode selected text (or the whole document) with Base64, Base64 URL Safe, XML, URL and Unicode; Base64 decoding displays text in the current document encoding.",
+        "zh-CN": "对选中文本（未选中则全文）进行 Base64、Base64 URL Safe、XML、URL、Unicode 编解码；base64 解码按当前文档编码显示。"
+      },
+      "detailSha256": "e5d33e5991959994d2165c4cb012c995f886539e7946be4ee300317797ddaf66",
+      "download": {
+        "filesSha256": "e6919b7f556439a2f6d8462523c6c45d43e749595be2aadbc45cfd3f9171dc50",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/myshzzx/winc-plugin-mysh-dev/zip/f15fd7e058aa91ba0ba8c824b4bffa2391e88618"
+      },
+      "id": "myshzzx.mysh-dev",
+      "kind": "code",
+      "names": {
+        "en-US": "mysh Dev Tools",
+        "zh-CN": "mysh开发工具"
+      },
+      "permissions": [
+        "commands",
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "7b062470155d62f07d6c615dbc7a5fbfddd12861ade7f2a6301745c42f4d45b5",
+      "source": {
+        "commit": "f15fd7e058aa91ba0ba8c824b4bffa2391e88618",
+        "committedAt": "2026-12-30T17:43:10+08:00",
+        "official": false,
+        "ownerId": "2025090",
+        "path": "plugins/mysh-dev",
+        "repositoryId": "1517774687",
+        "url": "https://github.com/myshzzx/winc-plugin-mysh-dev"
+      },
+      "status": "active",
+      "version": "0.2.0",
       "winc": ">=0.4.0"
     },
     {
@@ -1984,11 +2145,11 @@
         "en-US": "Show translations for calls such as strings('key'), t('key'), $t('key') or i18n.t('key') as inline hints, with multi-language hover details. Configurable i18n directory, function names and preview language, with a TypeScript language server proxy.",
         "zh-CN": "为 strings('key')、t('key')、$t('key')、i18n.t('key') 等翻译调用显示内联译文提示和悬停多语言详情；支持配置 i18n 目录、函数名和预览语言，并代理 TypeScript 语言服务器。"
       },
-      "detailSha256": "469e3531006272d6757367c773ec673f353659f2d0b4371088bc90a4ff837db9",
+      "detailSha256": "6735887e9907ed19d741bf67ed17c28e157125cb767b83e965f48daf1749e5cd",
       "download": {
-        "filesSha256": "e2ba3b0cfad9cbc8ea83ea91ba44eb049ccc8c268d08873a6eed93b66ab96cd4",
+        "filesSha256": "51fa4ed745e481c2ed17f5da4a3a55e6086502870e9b504299dfb1534542cbff",
         "type": "github-archive",
-        "url": "https://codeload.github.com/shuigouxioayu/winc-plugins/zip/a5c29545e82bc8501df245816699423e9cbe4407"
+        "url": "https://codeload.github.com/shuigouxioayu/winc-plugins/zip/3bbeb9d40b3994678be6af3d786a065d0da275ef"
       },
       "id": "shuigouxioayu.i18n-preview",
       "kind": "declarative",
@@ -2000,10 +2161,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "7558d78699dcb6f45bafc66fe1676ed444046213d719db68b0426e892bb223da",
+      "registrationSha256": "304e667bea0819a9755bbfa1fa1681543790be6e1dbe392f4d418baa87bc6793",
       "source": {
-        "commit": "a5c29545e82bc8501df245816699423e9cbe4407",
-        "committedAt": "2026-12-30T10:01:58+08:00",
+        "commit": "3bbeb9d40b3994678be6af3d786a065d0da275ef",
+        "committedAt": "2026-12-30T14:14:00+08:00",
         "official": false,
         "ownerId": "45066947",
         "path": "plugins/i18n-preview",
@@ -2011,7 +2172,7 @@
         "url": "https://github.com/shuigouxioayu/winc-plugins"
       },
       "status": "active",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "winc": ">=0.3.1030"
     },
     {
@@ -2086,6 +2247,43 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "在已保存的 package.json 中点击行尾按钮，运行对应的 npm 脚本。支持本地项目和 WSL。"
+      },
+      "detailSha256": "4714348f354044e9b9b8cb6cf2f93cb8a7ef829a778ffa753a9185fc6600faf1",
+      "download": {
+        "filesSha256": "93f1af7fcf832351f181dee79240e6006de9efc6e3272d665d03db18cc3464d2",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/toastQaQ/winc-package-dev/zip/a3a25c8dafec16d8a0b59991f2196d719e38ec95"
+      },
+      "id": "toastqaq.package-dev",
+      "kind": "code",
+      "names": {
+        "en-US": "Package Dev"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "cdf5800d5a6599548f842f086e459cbb01d2505ca24d7110bff09c8545b94e9b",
+      "source": {
+        "commit": "a3a25c8dafec16d8a0b59991f2196d719e38ec95",
+        "committedAt": "2026-12-30T11:39:29+08:00",
+        "official": false,
+        "ownerId": "47562718",
+        "path": "plugins/package-dev",
+        "repositoryId": "1517511672",
+        "url": "https://github.com/toastQaQ/winc-package-dev"
+      },
+      "status": "active",
+      "version": "1.2.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "localizations"
       ],
       "descriptions": {
@@ -2127,11 +2325,11 @@
         "en-US": "Send the current selection to the pi prompt in a terminal as @file#Lstart-end.",
         "zh-CN": "把当前选区以 @文件#L行号 的形式发送到终端中运行的 pi 输入框。"
       },
-      "detailSha256": "68c22eab7ef92a286677539d0a66ffefa2ecfb2392cff7584d5db02ddbd4d2ca",
+      "detailSha256": "14cffb14d082ab8576959fc6dca2f60a37296ba367c8e120da6393d807716c42",
       "download": {
-        "filesSha256": "7bfc52fba12a0b97ffe55da1a176298ef16c93c114f6161fd889845ddcc86f57",
+        "filesSha256": "ff13a233333cd32cef5ab501fc76176c3e22fb75a1f9300341d590d43d112df4",
         "type": "github-archive",
-        "url": "https://codeload.github.com/Veng0923/winc-pi-agent/zip/4ef7dee4b197556fb9d23cf0221be0bed6756682"
+        "url": "https://codeload.github.com/Veng0923/winc-pi-agent/zip/5239b17a386fa87109027ade7daf22ea1e827e7f"
       },
       "id": "veng0923.pi-mention",
       "kind": "code",
@@ -2149,10 +2347,10 @@
         "linux",
         "windows"
       ],
-      "registrationSha256": "4d8fff160c4a2f0ada4ba6c1aafdb45209dde193f5bee8a2e12480e9d1ff60c7",
+      "registrationSha256": "b22bfb5f24a1f82128563cdf907ea179f3b7b0436e9d0d325837e9130d443e18",
       "source": {
-        "commit": "4ef7dee4b197556fb9d23cf0221be0bed6756682",
-        "committedAt": "2026-12-29T09:05:18+08:00",
+        "commit": "5239b17a386fa87109027ade7daf22ea1e827e7f",
+        "committedAt": "2026-12-30T14:34:10+08:00",
         "official": false,
         "ownerId": "34118386",
         "path": "plugins/pi-mention",
@@ -2160,7 +2358,7 @@
         "url": "https://github.com/Veng0923/winc-pi-agent"
       },
       "status": "active",
-      "version": "0.1.2",
+      "version": "0.1.4",
       "winc": ">=0.4.0"
     },
     {
@@ -4261,6 +4459,46 @@
         "tools"
       ],
       "descriptions": {
+        "en-US": "A Python Qt development toolbox for Winc on Windows. Use the selected PySide2 or PySide6 environment to compile UI and QRC files on save, build Qt files in batches, edit forms in Qt Designer with save synchronization, preview forms live, generate form templates, and extract, update, compile, or edit Qt translations in Linguist.",
+        "zh-CN": "面向 Windows 的 Winc Python Qt 开发工具箱。支持 PySide2/PySide6 环境选择、UI 与 QRC 自动编译、项目批量编译、Qt Designer 编辑与保存联动、实时界面预览、界面模板生成，以及 Qt 翻译提取、更新、编译和 Linguist 编辑。"
+      },
+      "detailSha256": "fc546024b16ebf4a2b1236dde004c1edd1e519c3521bada805f49f06facc6287",
+      "download": {
+        "filesSha256": "03c92b7769e62bbf199dfa5fdbea59e86e07fd0c5d78635096041f529c2fcd06",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/xuqiang1015/winc-py-qt-plugin/zip/338d83773039ca07ad18905bc4fb4fa07465c987"
+      },
+      "id": "xuqiang1015.py-qt-plugin",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Python Qt Tools",
+        "zh-CN": "Python Qt 工具箱"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "1727daecf2b234e39552d88cfd6108c513bf1c0ec65b7b930c4bc92feeaf6d14",
+      "source": {
+        "commit": "338d83773039ca07ad18905bc4fb4fa07465c987",
+        "committedAt": "2026-12-30T14:05:05+08:00",
+        "official": false,
+        "ownerId": "2232517",
+        "path": "plugins/py-qt-plugin",
+        "repositoryId": "1516292321",
+        "url": "https://github.com/xuqiang1015/winc-py-qt-plugin"
+      },
+      "status": "active",
+      "version": "1.4.5",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
         "en-US": "Start a local static HTTP server with live reload for HTML files and folders.",
         "zh-CN": "一键启动本地静态 HTTP 服务器并支持文件保存自动刷新（Live Reload）。"
       },
@@ -4415,8 +4653,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T03:37:23+00:00",
-  "registryCommit": "638781a961f097dbfe5609440bc6444a907189d8",
+  "publishedAt": "2026-12-30T10:07:01+00:00",
+  "registryCommit": "16b1139318079815cc952f5c348441a9effc6506",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []

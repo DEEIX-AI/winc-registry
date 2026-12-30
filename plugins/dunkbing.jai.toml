@@ -1,0 +1,10 @@
+repository = "dunkbing/jai.winc"
+owner_id = 42113525
+repository_id = 1517763341
+path = "plugins/jai"
+version = "0.1.0"
+commit = "0d0945ab084c29450c93eef8d841ee7f18996406"
+
+[[authors]]
+name = "dunkbing"
+github = "dunkbing"
