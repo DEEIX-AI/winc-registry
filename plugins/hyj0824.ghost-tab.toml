@@ -2,8 +2,8 @@ repository = "hyj0824/ghost-tab"
 owner_id = 50772730
 repository_id = 1513087640
 path = "plugins/ghost-tab"
-version = "0.3.1"
-commit = "23fe513286d108797ed05425a4d3195f9dbf881c"
+version = "0.3.2"
+commit = "004010cb215212d899683c7b45311fbd9a4e4f25"
 
 [[authors]]
 name = "Linpu Yu"
