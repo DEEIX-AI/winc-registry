@@ -2,8 +2,8 @@ repository = "tianjinsa/winc-copilot"
 owner_id = 107697707
 repository_id = 1519533604
 path = "plugins/copilot-suggestions"
-version = "1.1.0"
-commit = "e3b8e2c45a50a52cfcc1ce433df925fa8195337a"
+version = "1.1.1"
+commit = "5be6f2f57a6d22b63b6eb6eb2c0664986f30bb54"
 
 [[authors]]
 name = "tianjinsa"
