@@ -1,0 +1,11 @@
+repository = "lx0758/Winc-Plugins"
+owner_id = 9001145
+repository_id = 1517953349
+categories = ["tools"]
+path = "plugins/sftp"
+version = "0.1.0"
+commit = "9bc600f7d76338be27f6156f4cbd4454238134a3"
+
+[[authors]]
+name = "lx0758"
+github = "lx0758"
