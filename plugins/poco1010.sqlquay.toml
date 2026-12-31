@@ -2,5 +2,5 @@ repository = "POCO1010/sqlquay-winc"
 owner_id = 45227126
 repository_id = 1517743478
 path = "plugins/sqlquay"
-version = "0.1.2"
-commit = "2fe5019fdea40d2b2073a4c5a177afca709eb76e"
+version = "0.2.0"
+commit = "8534e1439e843b2749ae3ab6e32bd26e6ee25433"
