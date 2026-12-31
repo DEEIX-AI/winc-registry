@@ -1,0 +1,11 @@
+repository = "IIIStudio/winc-cos"
+owner_id = 255971758
+repository_id = 1519905437
+path = "plugins/cos-upload"
+version = "0.4.2"
+commit = "5e89a43f8b1f242bf3f8109a6b6d94c0722f5648"
+categories = ["tools"]
+
+[[authors]]
+name = "MatrixBuilder"
+github = "MatrixBuilder"
