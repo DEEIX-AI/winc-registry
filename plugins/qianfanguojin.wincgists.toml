@@ -2,8 +2,8 @@ repository = "qianfanguojin/WincGists"
 owner_id = 41330843
 repository_id = 1510485155
 path = "plugins/wincgists"
-version = "0.3.1"
-commit = "adba6ac4c920a55db65211078e6736a4b8506096"
+version = "0.3.2"
+commit = "eecceeb92c5bc2d77ebc12e750a86487b139ba01"
 
 [[authors]]
 name = "qianfanguojin"
