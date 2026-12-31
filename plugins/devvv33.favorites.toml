@@ -1,0 +1,10 @@
+repository = "devvv33/winc-favorites"
+owner_id = 253401913
+repository_id = 1519091388
+path = "plugins/favorites"
+version = "0.1.0"
+commit = "df13716e7dba48ad6e83463ed1f44e083713f515"
+
+[[authors]]
+name = "devvv33"
+github = "devvv33"
