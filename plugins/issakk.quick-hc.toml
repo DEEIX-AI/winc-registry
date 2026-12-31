@@ -2,8 +2,8 @@ repository = "issakk/winc-quick-hc"
 owner_id = 9296623
 repository_id = 1517457045
 path = "plugins/quick-hc"
-version = "0.2.2"
-commit = "6a51bd7610f0feee0da60d6f7bf64ecb619eb963"
+version = "0.2.3"
+commit = "3b72a7ca3a19d786cb7d452cff3af8dfe835198e"
 
 [[authors]]
 name = "issakk"
