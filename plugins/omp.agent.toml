@@ -1,0 +1,10 @@
+repository = "xiao-xiao-kang/winc-omp-plugin"
+owner_id = 14104274
+repository_id = 1519870496
+path = "plugins/omp"
+version = "0.2.0"
+commit = "03da7e04ffe52fef2e831b3c4d73bb8a2a2ec68c"
+
+[[authors]]
+name = "xiao-xiao-kang"
+github = "xiao-xiao-kang"
