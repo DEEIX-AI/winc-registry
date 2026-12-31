@@ -3,8 +3,8 @@ owner_id = 64255045
 repository_id = 1519400826
 categories = ["tools"]
 path = "plugins/bing-translate"
-version = "0.1.1"
-commit = "74a20f2f3ebed2b12611b1ac308907437ee6e74c"
+version = "0.1.2"
+commit = "330f6f2d938cac31f164a9209f1b60f7b3e6f758"
 
 [[authors]]
 name = "QiLi1998"
