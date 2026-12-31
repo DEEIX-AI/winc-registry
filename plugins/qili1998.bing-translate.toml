@@ -1,0 +1,11 @@
+repository = "jtf-1998/winc_translation"
+owner_id = 64255045
+repository_id = 1519400826
+categories = ["tools"]
+path = "plugins/bing-translate"
+version = "0.1.0"
+commit = "bc5ef23bd8a5a7a3e30923485e5a5c52fe335225"
+
+[[authors]]
+name = "QiLi1998"
+github = "jtf-1998"
