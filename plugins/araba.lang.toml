@@ -2,6 +2,6 @@ repository = "ROU-Technology/araba-winc-plugin"
 categories = ["languages", "debuggers", "snippets"]
 path = "plugins/araba-lang"
 version = "0.4.0"
-commit = "fca8411b21037cc403f889f881ee570c94c4a8b5"
+commit = "fc65f64e05af1aa804446c5b2818c72dd7a879a2"
 owner_id = 74458474
 repository_id = 1509353257
