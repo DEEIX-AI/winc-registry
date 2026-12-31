@@ -5,3 +5,8 @@ version = "0.4.0"
 commit = "fc65f64e05af1aa804446c5b2818c72dd7a879a2"
 owner_id = 74458474
 repository_id = 1509353257
+review = "https://github.com/DEEIX-AI/winc-registry/pull/238"
+
+[transfer]
+from_owner_id = 61606062
+from_repository_id = 1509353257
