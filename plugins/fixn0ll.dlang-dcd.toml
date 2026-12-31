@@ -1,0 +1,10 @@
+repository = "fixn0ll/winc-dlang-dcd"
+owner_id = 123653752
+repository_id = 1519364773
+path = "plugins/dlang-dcd"
+version = "0.4.0"
+commit = "f1f92064a91aabcbae2db32c2700c077711e646e"
+
+[[authors]]
+name = "fixn0ll"
+github = "fixn0ll"
