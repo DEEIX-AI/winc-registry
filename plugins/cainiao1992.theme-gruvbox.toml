@@ -1,0 +1,11 @@
+repository = "cainiao1992/winc-theme-gruvbox"
+owner_id = 18435004
+repository_id = 1519501643
+categories = ["themes"]
+path = "plugins/gruvbox"
+version = "0.1.1"
+commit = "de0e30691406569268d7dd7f50a62c707e6a40da"
+
+[[authors]]
+name = "Xiangfang Chen"
+github = "cainiao1992"
