@@ -2,8 +2,8 @@ repository = "ShangYi7/winc-verilog-plugin"
 owner_id = 130765315
 repository_id = 1518113718
 path = "plugins/verilog"
-version = "0.15.0"
-commit = "989160ddfa0d961208b14bf757892642083af1c6"
+version = "0.15.1"
+commit = "968c0800905899676e095728169cf244aa0b925d"
 
 [[authors]]
 name = "ShangYi7"
