@@ -2,8 +2,8 @@ repository = "EthanDot666/winc-native-diagrams"
 owner_id = 374635107
 repository_id = 1514934943
 path = "plugins/native-diagrams"
-version = "1.0.1"
-commit = "bc5f13d7a930b7d064ec3c614df2515e34b9f3bb"
+version = "1.0.2"
+commit = "06ab9ee80d867df3fd0a555008fd23b71bbe50c9"
 
 [[authors]]
 name = "Ethan Dot"
