@@ -2,8 +2,8 @@ repository = "Re-dorn/winc-tortoisesvn"
 owner_id = 53510907
 repository_id = 1519163708
 path = "plugins/tortoisesvn"
-version = "1.2.0"
-commit = "cfda36589aa29c2c8cea2db183ea938c141fac8a"
+version = "1.2.1"
+commit = "91dc2b3e6cddbbe35cd43ee00d013da1b44d3aa7"
 
 [[authors]]
 name = "Re-dorn"
