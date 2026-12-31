@@ -1,7 +1,7 @@
-repository = "SOG-web/araba-winc-plugin"
+repository = "ROU-Technology/araba-winc-plugin"
 categories = ["languages", "debuggers", "snippets"]
 path = "plugins/araba-lang"
-version = "0.3.2"
-commit = "3b12ca976d7d3c0dfa598abb3f37871452a2d4d5"
-owner_id = 61606062
+version = "0.4.0"
+commit = "fca8411b21037cc403f889f881ee570c94c4a8b5"
+owner_id = 74458474
 repository_id = 1509353257
