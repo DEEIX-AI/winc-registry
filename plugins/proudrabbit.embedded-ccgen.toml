@@ -2,8 +2,8 @@ repository = "ProudRabbit/winc-embedded-ccgen"
 owner_id = 56437960
 repository_id = 1518139364
 path = "plugins/embedded-ccgen"
-version = "0.1.1"
-commit = "15d108881cce16cb70eadd7442b9022a2b190152"
+version = "0.1.2"
+commit = "b961591995195bd0a0671ebaca70cc767ef34813"
 
 [[authors]]
 name = "路痴的兔子"
