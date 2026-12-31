@@ -1,0 +1,10 @@
+repository = "jiajunfeng/winc-quick-tasks"
+owner_id = 1222946
+repository_id = 1519170115
+path = "plugins/quick-tasks"
+version = "1.0.0"
+commit = "7f3a0596b08c58655c7e134143b9b49aed6c1e5b"
+
+[[authors]]
+name = "Jia Junfeng"
+github = "jiajunfeng"
