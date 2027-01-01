@@ -1,0 +1,10 @@
+repository = "robertluwang/winc-plugins"
+owner_id = 20781253
+repository_id = 1520939153
+path = "plugins/ai-launchers"
+version = "0.1.0"
+commit = "9d337f2bb920b2d9d7102dba5b8d856b903f8757"
+
+[[authors]]
+name = "Robert Wang"
+github = "robertluwang"
