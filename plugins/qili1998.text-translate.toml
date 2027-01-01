@@ -1,0 +1,11 @@
+repository = "jtf-1998/winc_translation"
+owner_id = 64255045
+repository_id = 1519400826
+categories = ["tools"]
+path = "plugins/text-translate"
+version = "0.1.6"
+commit = "7a7e60d120a8148dc2e957b50d542a6ca76afea7"
+
+[[authors]]
+name = "QiLi1998"
+github = "jtf-1998"

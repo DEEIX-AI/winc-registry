@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/ipynb"
-version = "1.2.0"
-commit = "e5df406f42f464f03996f5128cf62f69131f81ca"
+version = "1.4.0"
+commit = "bfdaab1e39d703d61f28517b30bbc306b3c337d2"

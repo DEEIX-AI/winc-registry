@@ -657,7 +657,8 @@
                     "branch",
                     "tag",
                     "stash",
-                    "repository"
+                    "repository",
+                    "terminal"
                   ]
                 }
               }
@@ -689,7 +690,9 @@
                 "enum": [
                   "tabBar",
                   "statusBar",
-                  "toolbar"
+                  "toolbar",
+                  "sidebar",
+                  "gitCommit"
                 ]
               },
               "icon": {
@@ -789,6 +792,32 @@
                 }
               },
               "fileNames": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 128,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "directoryIcons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "icon",
+              "directoryNames"
+            ],
+            "properties": {
+              "icon": {
+                "type": "string",
+                "pattern": "\\.[sS][vV][gG]$"
+              },
+              "directoryNames": {
                 "type": "array",
                 "minItems": 1,
                 "maxItems": 128,

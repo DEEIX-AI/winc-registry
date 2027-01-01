@@ -2,5 +2,5 @@ repository = "JFly-tk/winc-plugin-cmake-build-bar"
 owner_id = 221001206
 repository_id = 1517971583
 path = "plugins/cmake-build-bar"
-version = "0.0.1"
-commit = "f784d35784f1e7b6695877a33c8fc14f82c5feab"
+version = "0.0.2"
+commit = "4315690e929b946bb46b07cb16830a0453cdea58"

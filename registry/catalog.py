@@ -100,8 +100,9 @@ def validate_references(manifest, files, locales):
             referenced(path)
     for item in contributes.get("snippets", []):
         referenced(item["path"])
-    for item in contributes.get("fileIcons", []):
-        referenced(item["icon"])
+    for kind in ("fileIcons", "directoryIcons"):
+        for item in contributes.get(kind, []):
+            referenced(item["icon"])
     for kind in ("buttons", "pages", "agentIcons"):
         for item in contributes.get(kind, []):
             icon = item.get("icon")
