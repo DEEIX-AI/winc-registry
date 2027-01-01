@@ -1,0 +1,10 @@
+repository = "bhuneshvar-k/winc-copilot"
+owner_id = 78710639
+repository_id = 1520520143
+path = "plugins/copilot"
+version = "1.0.0"
+commit = "2b91392f3e985a5fe7987f5d992e3bb7d1702470"
+
+[[authors]]
+name = "bhuneshvar-k"
+github = "bhuneshvar-k"
