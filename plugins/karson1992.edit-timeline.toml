@@ -2,5 +2,5 @@ repository = "qiukangsong1992-sketch/edit-timeline-winc"
 owner_id = 278322017
 repository_id = 1515977981
 path = "plugins/timeline"
-version = "0.1.4"
-commit = "6ecb077d99a0b0a87a83ef954445f9686af34c06"
+version = "0.1.5"
+commit = "0952e0c050c2b4afaa852e8348f69930ddc96d93"
