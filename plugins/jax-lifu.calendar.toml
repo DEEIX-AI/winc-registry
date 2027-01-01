@@ -1,0 +1,10 @@
+repository = "Jax-Lifu/winc-calendar"
+owner_id = 160861948
+repository_id = 1514590865
+path = "plugins/calendar"
+version = "0.4.0"
+commit = "ca70be16f0155638c369cf6da6abc680c1ee74d6"
+
+[[authors]]
+name = "Jax-Lifu"
+github = "Jax-Lifu"
