@@ -3,7 +3,7 @@ owner_id = 255971758
 repository_id = 1519905437
 path = "plugins/cos-upload"
 version = "0.4.3"
-commit = "c74b58ee5dcbc71da69f7de4d2fe765449cfafa9"
+commit = "09770e83e18e64ddb902c64045fba36410a572ac"
 categories = ["tools"]
 
 [[authors]]
