@@ -1,0 +1,10 @@
+repository = "linauror/winc-spell-checker"
+owner_id = 3039051
+repository_id = 1520702628
+path = "plugins/spell-checker"
+version = "0.1.10"
+commit = "b3ca8e562a3bbc77f1e70de5aa24708b90350d9f"
+
+[[authors]]
+name = "linauror"
+github = "linauror"
