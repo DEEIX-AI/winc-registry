@@ -626,6 +626,47 @@
     },
     {
       "categories": [
+        "tools",
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "左侧编写代码，右侧查看工作区、MAT 和命令行。支持运行脚本、选区与分节，使用 MATLAB 原生图窗。"
+      },
+      "detailSha256": "cebc79f13051dacf3effce0e1dec3098236e1e27da15bfc273b0159269dd070f",
+      "download": {
+        "filesSha256": "b81c056d0696d6206362c8df8a5b3e00fc89243299564df5cc76d6e858527bc6",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/chengrui1120/winc-matlab/zip/7c5f006d53620fa714b889e9682b96cec04cfa8a"
+      },
+      "id": "cr.winc-matlab",
+      "kind": "code",
+      "names": {
+        "en-US": "MATLAB 工作台"
+      },
+      "permissions": [
+        "commands",
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "62eb3b7cda783ff8630c69ff913532d7af36a3789cb26dcd79746c05f5732f64",
+      "source": {
+        "commit": "7c5f006d53620fa714b889e9682b96cec04cfa8a",
+        "committedAt": "2027-01-01T09:03:00Z",
+        "official": false,
+        "ownerId": "58114843",
+        "path": "plugins/matlab",
+        "repositoryId": "1520346415",
+        "url": "https://github.com/chengrui1120/winc-matlab"
+      },
+      "status": "active",
+      "version": "0.4.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "themes"
       ],
       "descriptions": {
@@ -5810,8 +5851,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-01T14:06:04+00:00",
-  "registryCommit": "b493b1c4684aa38dbb464397edc70257392a55ce",
+  "publishedAt": "2027-01-01T14:06:53+00:00",
+  "registryCommit": "e9b4aae9391ca562ecb41d9216fa240db75e4cd0",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
