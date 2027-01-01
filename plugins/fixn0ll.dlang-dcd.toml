@@ -2,8 +2,8 @@ repository = "fixn0ll/winc-dlang-dcd"
 owner_id = 123653752
 repository_id = 1519364773
 path = "plugins/dlang-dcd"
-version = "0.4.1"
-commit = "a45890c660cad8b41deabb108c656accd936d391"
+version = "0.4.2"
+commit = "7f2f2579a744624cc305efed909ba08045d5412a"
 
 [[authors]]
 name = "fixn0ll"
