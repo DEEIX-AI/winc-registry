@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/typst"
-version = "1.3.0"
-commit = "a89d9418525c27d719d1cb06b28daf8e2ed2f8a8"
+version = "1.4.0"
+commit = "711801e29ecd8449e5f8264223d2b5bf5d01b1f2"
