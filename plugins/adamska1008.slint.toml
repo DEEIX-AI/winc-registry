@@ -3,8 +3,8 @@ owner_id = 74649019
 repository_id = 1510480657
 categories = ["languages", "snippets", "viewers"]
 path = "plugins/slint"
-version = "0.1.0"
-commit = "832f9616c6b5480728ffd874b41939d6811ff564"
+version = "0.1.1"
+commit = "7c985e12dbdddcdbf4e3ffec80aaeca4d8472859"
 
 [[authors]]
 name = "Adamska1008"

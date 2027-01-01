@@ -1,0 +1,10 @@
+repository = "remloyal/winc-nsis"
+owner_id = 93071492
+repository_id = 1516078299
+path = "plugins/nsis"
+version = "0.1.1"
+commit = "c2a604ebbc0f840dfc15c4e85bf01f56757356d2"
+
+[[authors]]
+name = "Rain"
+github = "remloyal"

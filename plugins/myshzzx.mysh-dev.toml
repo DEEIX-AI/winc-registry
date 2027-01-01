@@ -1,0 +1,10 @@
+repository = "myshzzx/winc-plugin-mysh-dev"
+owner_id = 2025090
+repository_id = 1517774687
+path = "plugins/mysh-dev"
+version = "0.2.0"
+commit = "f15fd7e058aa91ba0ba8c824b4bffa2391e88618"
+
+[[authors]]
+name = "myshzzx"
+github = "myshzzx"

@@ -1,0 +1,6 @@
+repository = "ticatt/winc-ssh-monitor"
+owner_id = 172378148
+repository_id = 1519041424
+path = "plugins/ssh-monitor"
+version = "1.0.0"
+commit = "c67aeb25b518678fd88b73260e9dd350bfcaa5d4"

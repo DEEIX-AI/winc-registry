@@ -2,5 +2,5 @@ repository = "kimbleex/winc-image-preview"
 owner_id = 173974903
 repository_id = 1514917141
 path = "plugins/image-preview"
-version = "0.1.0"
-commit = "bdc4db7d6ab6a74f17f8d9630bea1149fa53cec6"
+version = "0.1.2"
+commit = "f64a73f8a95f19f5d2ab8f5422d8e9c7d48d1efc"

@@ -1,0 +1,7 @@
+repository = "shuigouxioayu/winc-plugins"
+owner_id = 45066947
+repository_id = 1517409885
+categories = ["snippets"]
+path = "plugins/react-native"
+version = "0.1.0"
+commit = "8cfcf8e617a3e1bd02ecf6d186e9d8a8de0b62b3"

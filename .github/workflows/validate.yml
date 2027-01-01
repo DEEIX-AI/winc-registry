@@ -52,7 +52,12 @@ jobs:
         with:
           ref: ${{ github.sha }}
           path: proposal
+          fetch-depth: 2
           persist-credentials: false
+      # The event keeps the base from the last PR update, while the merge commit uses the latest main.
+      - name: Use the base of the merge commit
+        if: github.event_name == 'pull_request'
+        run: git -C registry checkout --detach "$(git -C proposal rev-parse HEAD^1)"
       - name: Validate the registration files
         id: plan
         working-directory: registry

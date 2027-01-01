@@ -2,8 +2,8 @@ repository = "kakamatong/winc-chrome-debug"
 owner_id = 12620172
 repository_id = 1514553291
 path = "plugins/chrome-debug"
-version = "1.0.0"
-commit = "5a4d9fed17c09a763b8a7477e5904328cb34aca0"
+version = "1.0.2"
+commit = "9cb2f50bf15ed49779c2c594bc9de5453ecd8d2a"
 
 [[authors]]
 name = "kakamatong"
