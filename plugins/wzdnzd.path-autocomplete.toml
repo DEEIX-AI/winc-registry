@@ -2,8 +2,8 @@ repository = "wzdnzd/winc-plugins"
 owner_id = 8565764
 repository_id = 1520020473
 path = "plugins/path-autocomplete"
-version = "0.1.1"
-commit = "38430c74de62ae87c1fda18d8ccb1fc75f1b754a"
+version = "0.1.2"
+commit = "d30c073e85bbb86e52450065b2df26697f7851ba"
 
 [[authors]]
 name = "wzdnzd"
