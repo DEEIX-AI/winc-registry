@@ -1,0 +1,10 @@
+repository = "joyangs-cn/winc-text-tools"
+owner_id = 369787083
+repository_id = 1518920572
+path = "plugins/text-tools"
+version = "0.1.0"
+commit = "0cce65e5071a79ed0c6140a864a1e37cb4fafbb6"
+
+[[authors]]
+name = "yueying0083"
+github = "yueying0083"
