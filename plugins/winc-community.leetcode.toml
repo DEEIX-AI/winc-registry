@@ -1,0 +1,10 @@
+repository = "1m188/leetcode-winc"
+owner_id = 29992742
+repository_id = 1521354688
+path = "plugins/leetcode-winc"
+version = "0.3.1"
+commit = "cee400cee2fb3f5c959ad6a755aabbddafa5dea9"
+
+[[authors]]
+name = "yrret"
+github = "1m188"
