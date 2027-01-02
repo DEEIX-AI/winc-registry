@@ -1,0 +1,10 @@
+repository = "landon818/twig-material-icons"
+owner_id = 92028829
+repository_id = 1521685143
+path = "plugins/twig-material-icons"
+version = "5.41.0"
+commit = "7ad09d3d420ea07c9b66734b576cfb9523e18d07"
+
+[[authors]]
+name = "landon818"
+github = "landon818"
