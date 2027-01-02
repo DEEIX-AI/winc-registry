@@ -2,8 +2,8 @@ repository = "sorosunrain/winc-archive-preview"
 owner_id = 10646353
 repository_id = 1517788972
 path = "plugins/archive-preview"
-version = "1.0.0"
-commit = "e93fa8ce2e7100ed33ca710738a21b010e9922b8"
+version = "1.0.1"
+commit = "c8d5a314c1b0e553be8e484aeb95762648427a2f"
 
 [[authors]]
 name = "sorosunrain"
