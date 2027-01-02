@@ -2,8 +2,8 @@ repository = "ShangYi7/winc-discord-presence-plugin"
 owner_id = 130765315
 repository_id = 1516732961
 path = "plugins/discord-presence"
-version = "0.1.0"
-commit = "c57cfcb4ae0a184e2d37de12e472589151c16b5a"
+version = "0.1.1"
+commit = "89198158253f698c247cdf9c92b26d39c250498b"
 
 [[authors]]
 name = "ShangYi7"

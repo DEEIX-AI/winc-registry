@@ -1,0 +1,10 @@
+repository = "hebekeg/winc-japanese"
+owner_id = 32514646
+repository_id = 1519164962
+path = "plugins/hebekeg.japanese"
+version = "0.2.0"
+commit = "bd397ffd93bec4cdbe9e2ffb2936621976922ded"
+
+[[authors]]
+name = "hebekeg"
+github = "hebekeg"

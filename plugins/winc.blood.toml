@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/blood"
-version = "1.0.0"
-commit = "9b8d74584afa467d0b5df3cc24f050845ed7d4ee"
+version = "1.0.1"
+commit = "bfdaab1e39d703d61f28517b30bbc306b3c337d2"

@@ -1,0 +1,10 @@
+repository = "FlyDangerFox/winc-mermaid"
+owner_id = 35953507
+repository_id = 1519178367
+path = "plugins/mermaid-export"
+version = "0.3.6"
+commit = "715a720b5c837d3f6ac0405408669f27e606ed70"
+
+[[authors]]
+name = "FlyDangerFox"
+github = "FlyDangerFox"

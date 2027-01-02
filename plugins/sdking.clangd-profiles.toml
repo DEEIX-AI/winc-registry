@@ -1,0 +1,10 @@
+repository = "SdKay/winc-clangd-profiles"
+owner_id = 18526517
+repository_id = 1519239632
+path = "plugins/clangd-profiles"
+version = "0.1.1"
+commit = "1dc1f998cd2db5ab1150f595bf42184b81df2d85"
+
+[[authors]]
+name = "sdking.xing"
+github = "SdKay"
