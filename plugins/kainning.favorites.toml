@@ -2,8 +2,8 @@ repository = "KaiNing/winc-favorites"
 owner_id = 3782712
 repository_id = 1520586796
 path = "plugins/favorites"
-version = "2.0.0"
-commit = "bba2622e44d802ae73fa5d08c6eda92e1dcf88fa"
+version = "3.0.0"
+commit = "770c1812930b7995878f1099155f7305338f4bed"
 
 [[authors]]
 name = "KaiNing"
