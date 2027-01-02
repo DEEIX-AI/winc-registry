@@ -2,5 +2,5 @@ repository = "cainiao1992/winc-hexeditor"
 owner_id = 18435004
 repository_id = 1517047133
 path = "plugins/hexeditor"
-version = "0.2.3"
-commit = "3eac914e13ecdfaa2287bc8d30d19e0b8a47e159"
+version = "0.3.0"
+commit = "2e7610bf86433c32973cef750ecffd90c5627c89"
