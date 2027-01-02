@@ -1,0 +1,10 @@
+repository = "hlr-hoop/javamgr-winc-plugin"
+owner_id = 55656882
+repository_id = 1519385640
+path = "plugins/javamgr"
+version = "0.3.0"
+commit = "26534a3ebd57ea3fa54221769eb73cb34b665d52"
+
+[[authors]]
+name = "hlr-hoop"
+github = "hlr-hoop"
