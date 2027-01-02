@@ -2,8 +2,8 @@ repository = "zaoangod/winc-plugin-oime-imc"
 owner_id = 15064137
 repository_id = 1518972295
 path = "plugins/oime-imc"
-version = "0.0.2"
-commit = "4cd015b26697d8018869aa0a085c751421b43c0b"
+version = "0.0.3"
+commit = "7e6b0e6123f67d7891afc2c42fb52112ad702eed"
 
 [[authors]]
 name = "zaoangod"
