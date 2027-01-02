@@ -2,8 +2,8 @@ repository = "yaohy2014/winc-tools"
 owner_id = 118656244
 repository_id = 1521459443
 path = "plugins/winc-json-tools"
-version = "1.2.1"
-commit = "6ae34016cfacbca69fb8623ba82e45d5f39ddf6b"
+version = "1.2.2"
+commit = "f7adcfd5775b025a0450d819fb71118407746aa6"
 
 [[authors]]
 name = "yaohy2014"
