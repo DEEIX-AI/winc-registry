@@ -1,0 +1,10 @@
+repository = "chinring7/winc-google-translate"
+owner_id = 160372878
+repository_id = 1519247185
+path = "plugins/winc-google-translate"
+version = "1.4.0"
+commit = "68de19645a9e988ac671956ef55ac97aa01bf61f"
+
+[[authors]]
+name = "chinring"
+github = "chinring7"

@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/c-cpp"
-version = "1.2.1"
-commit = "8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
+version = "1.2.2"
+commit = "bfdaab1e39d703d61f28517b30bbc306b3c337d2"

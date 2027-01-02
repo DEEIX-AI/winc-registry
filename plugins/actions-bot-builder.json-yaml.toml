@@ -1,0 +1,10 @@
+commit = "3304c71e8f828cc6317283a33d25ba5aeae48c40"
+owner_id = 358771438
+path = "plugins/json-yaml"
+repository = "actions-bot-builder/winc-json-yaml"
+repository_id = 1520597231
+version = "1.0.0"
+
+[[authors]]
+github = "actions-bot-builder"
+name = "actions-bot-builder"

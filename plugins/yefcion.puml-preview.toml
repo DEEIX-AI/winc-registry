@@ -1,0 +1,10 @@
+repository = "yefcion/winc-puml"
+owner_id = 31892364
+repository_id = 1517622594
+path = "plugins/puml-preview"
+version = "0.3.1"
+commit = "5d8dd3a4a22b02dc4292a7fcef4d27d3add81522"
+
+[[authors]]
+name = "yefcion"
+github = "yefcion"

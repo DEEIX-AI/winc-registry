@@ -1,0 +1,10 @@
+repository = "toastQaQ/winc-package-dev"
+owner_id = 47562718
+repository_id = 1517511672
+path = "plugins/package-dev"
+version = "1.2.1"
+commit = "a3a25c8dafec16d8a0b59991f2196d719e38ec95"
+
+[[authors]]
+name = "toastQaQ"
+github = "toastQaQ"
