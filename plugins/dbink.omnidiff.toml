@@ -1,0 +1,10 @@
+repository = "DBinK/winc-omnidiff"
+owner_id = 21201676
+repository_id = 1520672735
+path = "plugins/omnidiff"
+version = "0.1.0"
+commit = "fdec68c3b65c20297e7cdfb3ab6fde33e3f2314c"
+
+[[authors]]
+name = "DBinK"
+github = "DBinK"
