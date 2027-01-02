@@ -1,0 +1,10 @@
+repository = "Muyujiu/winc-migu"
+owner_id = 47892794
+repository_id = 1518303914
+path = "plugins/migu"
+version = "0.2.2"
+commit = "c417a356bddf550651c6e317aa3d220172a99893"
+
+[[authors]]
+name = "Muyujiu"
+github = "Muyujiu"
