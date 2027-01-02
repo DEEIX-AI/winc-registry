@@ -1,0 +1,10 @@
+repository = "vvenv/janja"
+owner_id = 1201028
+repository_id = 989161365
+path = "plugins/janja"
+version = "0.1.2"
+commit = "1ecdb3367bb508918fa5b94c81040d8bf06bea3f"
+
+[[authors]]
+name = "♨"
+github = "vvenv"
