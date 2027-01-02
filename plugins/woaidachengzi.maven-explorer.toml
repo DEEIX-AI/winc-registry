@@ -1,0 +1,10 @@
+repository = "woaidachengzi/winc-maven"
+owner_id = 27337481
+repository_id = 1520501005
+path = "plugins/maven-explorer"
+version = "0.3.0"
+commit = "5e070bc8daea919d9399ab39706730424211ed80"
+
+[[authors]]
+name = "woaidachengzi"
+github = "woaidachengzi"
