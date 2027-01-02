@@ -2,8 +2,8 @@ repository = "linauror/winc-spell-checker"
 owner_id = 3039051
 repository_id = 1520702628
 path = "plugins/spell-checker"
-version = "0.1.11"
-commit = "1a5793ec9b3ee26d2e37f7773d43c61cc84aec7b"
+version = "0.1.12"
+commit = "2373e12c3d1d93ceb4be90519e6c0e23acac37f3"
 
 [[authors]]
 name = "linauror"
