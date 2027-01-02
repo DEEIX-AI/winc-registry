@@ -1,0 +1,10 @@
+repository = "yaohy2014/winc-tools"
+owner_id = 118656244
+repository_id = 1521459443
+path = "plugins/winc-json-tools"
+version = "1.2.3"
+commit = "76b5d9c6808c51002392d80a01500a47d702a6cf"
+
+[[authors]]
+name = "yaohy2014"
+github = "yaohy2014"
