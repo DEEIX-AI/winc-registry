@@ -1,0 +1,10 @@
+repository = "reflog/fennel-winc"
+owner_id = 109876
+repository_id = 1518247310
+path = "plugins/fennel"
+version = "0.1.0"
+commit = "dcf5abb73feee4204bd493ee3b247046194de6f7"
+
+[[authors]]
+name = "Ilya Yakelzon"
+github = "reflog"

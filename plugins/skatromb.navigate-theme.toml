@@ -1,0 +1,10 @@
+repository = "skatromb/navigate-theme"
+owner_id = 1759463
+repository_id = 1432044630
+path = "plugins/navigate"
+version = "0.1.0"
+commit = "1299eb8e0f7d8ce78e87959df2b7bfd763b196c2"
+
+[[authors]]
+name = "Vania Livadnyi"
+github = "skatromb"

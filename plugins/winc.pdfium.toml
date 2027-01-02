@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/pdfium"
-version = "1.0.0"
-commit = "36f1775bc069a4c832bc5df2f4ec3abd98965ae6"
+version = "1.1.0"
+commit = "bfdaab1e39d703d61f28517b30bbc306b3c337d2"

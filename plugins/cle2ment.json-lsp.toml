@@ -1,10 +1,12 @@
-repository = "Cle2ment/winc-json-lsp"
+repository = "Cle2ment/winc-jsonc-support"
 owner_id = 88412363
 repository_id = 1500182129
 categories = ["languages", "snippets"]
 path = "plugins/cle2ment.json-lsp"
-version = "1.1.1"
-commit = "60d239cae850a5f0e8d374d0f1aeecb7a03c9c9e"
+version = "1.1.2"
+commit = "f5fb408994355c79fcad02b0f750822bf0e7108c"
+status = "deprecated"
+review = "https://github.com/DEEIX-AI/winc-registry/pull/230"
 
 [[authors]]
 name = "Cle2ment"

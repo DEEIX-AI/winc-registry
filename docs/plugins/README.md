@@ -59,6 +59,34 @@ A code plugin runs a prebuilt program on the user’s computer. `main.binaries` 
 
 Community code plugins appear in the marketplace of Winc versions later than 0.4.0. They cannot be the `replacement` of another plugin.
 
+## Terminal tab icons
+
+Use a built-in icon such as `winc:code` to follow the theme, or a relative path to an SVG inside the plugin directory (up to 16 KiB) to keep its original colors.
+
+**Automatic matching.** Declarative and code plugins can register icons in `plugin.json` without starting a plugin process.
+
+```json
+{
+  "contributes": {
+    "agentIcons": [
+      { "names": ["pi", "pi-cli"], "icon": "icons/pi.svg" }
+    ]
+  }
+}
+```
+
+Each entry takes 1 to 128 names of 1 to 32 ASCII letters, digits or `_.+-` characters. Winc ignores case and removes one trailing `.exe`, `.cmd` or `.ps1`. The resulting names must be nonempty and unique across the manifest. For example, `Pi.EXE` and `pi` conflict.
+
+Winc checks the OSC 7501 `app`, the program launched by `winc/openTerminal`, the foreground process and the running shell command, in that order. For each name, the first enabled plugin with a usable icon takes precedence over Winc’s built-in mapping. Renaming the tab does not affect matching. The automatic icon clears when the agent exits.
+
+**One terminal.** When `winc/initialize` reports `capabilities.revision` 49 or later, a code plugin can pass `icon` to `winc/openTerminal`. This request accepts SVG paths of up to 1024 UTF-8 bytes. The plugin still needs permission to run the program. By default, the terminal opens in the foreground, so the request must follow a user interaction with the plugin within 5 seconds.
+
+```json
+{ "argv": ["pi"], "title": "Review", "icon": "winc:code" }
+```
+
+An explicit icon overrides automatic matching and stays with the tab after the program exits. Omit `icon` or pass `null` for automatic matching. An invalid icon or unreadable SVG fails the request with error `-32602` for `icon`.
+
 ## Localized descriptions
 
 Provide a default `README.md` in any language. Use `README.<locale>.md` for translations, such as `README.zh-CN.md` or `README.zh-Hant-TW.md`. Each file must contain non-empty UTF-8 text up to 1 MiB. Official plugins provide an English default and Simplified Chinese translation.
@@ -79,6 +107,6 @@ Winc reads a trusted `index.json` (16 MiB maximum), downloads the pinned GitHub 
 
 ## Validation
 
-- Registry checks repository identity, commit history, version consistency, manifest structure, required files, translations and references to themes, grammar fragments, snippets, interface languages, file icons and button icons. It verifies catalog and file digests without running plugin commands.
+- Registry checks repository identity, commit history, version consistency, manifest structure, required files, translations and references to themes, grammar fragments, snippets, interface languages, file icons, button icons and agent icons. It verifies catalog and file digests without running plugin commands.
 - Maintainers review the source, license, commands, permissions, prebuilt programs and external dependencies.
 - Winc checks runtime constraints, compatibility and local tools when loading a plugin.

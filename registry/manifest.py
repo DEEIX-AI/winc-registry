@@ -52,11 +52,25 @@ def validate_programs(manifest, repository):
         raise ValueError("Missing prebuilt programs — " + ", ".join(missing))
 
 
+def validate_agent_names(entries):
+    """Winc matches aliases across entries after folding case and removing one launcher suffix."""
+    seen = set()
+    for entry in entries:
+        for name in entry["names"]:
+            key = name.lower()
+            if key.endswith((".exe", ".cmd", ".ps1")):
+                key = key.rsplit(".", 1)[0]
+            if key in seen:
+                raise ValueError(f"Duplicate agent name — {name}")
+            seen.add(key)
+
+
 def validate_manifest(manifest, *, repository=None):
     ensure_supported(manifest)
     error = next(VALIDATOR.iter_errors(manifest), None)
     if error:
         raise ValueError(f"Invalid plugin manifest — {error.json_path}: {error.message}")
+    validate_agent_names(manifest.get("contributes", {}).get("agentIcons", []))
     if manifest["type"] == "code":
         validate_programs(manifest, repository)
 

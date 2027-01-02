@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/agent"
-version = "1.4.0"
-commit = "cc47daae3ec2344517cf4ce97934c811df752efd"
+version = "1.12.0"
+commit = "08a1bde392fdf597859e6455ab1cb26498750e25"

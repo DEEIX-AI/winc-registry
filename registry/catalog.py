@@ -88,21 +88,29 @@ def validate_references(manifest, files, locales):
         ):
             raise ValueError(f"Invalid locale table — {locale}")
 
-    contributes = manifest.get("contributes", {})
-    paths = []
-    for kind in ("themes", "grammarFragments"):
-        paths.extend(contributes.get(kind, []))
-    paths.extend(item["path"] for item in contributes.get("snippets", []))
-    paths.extend(item["icon"] for item in contributes.get("fileIcons", []))
-    paths.extend(
-        item["icon"]
-        for item in contributes.get("buttons", []) + contributes.get("pages", [])
-        if "icon" in item and not item["icon"].startswith("winc:")
-    )
-    for path in paths:
+    def referenced(path):
         validate_files({path: None})
         if path not in files:
             raise ValueError(f"Missing referenced file — {path}")
+        return files[path]
+
+    contributes = manifest.get("contributes", {})
+    for kind in ("themes", "grammarFragments"):
+        for path in contributes.get(kind, []):
+            referenced(path)
+    for item in contributes.get("snippets", []):
+        referenced(item["path"])
+    for kind in ("fileIcons", "directoryIcons"):
+        for item in contributes.get(kind, []):
+            referenced(item["icon"])
+    for kind in ("buttons", "pages", "agentIcons"):
+        for item in contributes.get(kind, []):
+            icon = item.get("icon")
+            if icon is None or icon.startswith("winc:"):
+                continue
+            data = referenced(icon)
+            if kind == "agentIcons" and len(data) > 16 * 1024:
+                raise ValueError(f"Oversized agent icon — {icon}")
     for item in contributes.get("localizations", []):
         path = item["path"]
         validate_files({path: None})
