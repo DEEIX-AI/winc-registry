@@ -2,8 +2,8 @@ repository = "vvenv/janja"
 owner_id = 1201028
 repository_id = 989161365
 path = "plugins/janja"
-version = "0.1.1"
-commit = "23023ee31781966b9b5d942b0eb1e4e0685f225f"
+version = "0.1.2"
+commit = "096c4ef04b60f146e3a915f7df2d365b2018e26a"
 
 [[authors]]
 name = "♨"
