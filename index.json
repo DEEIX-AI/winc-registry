@@ -83,6 +83,44 @@
     },
     {
       "categories": [
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "Syntax and JSON Schema validation, formatting, completion and hover for JSON, JSONC and YAML files.",
+        "zh-CN": "为 JSON、JSONC 和 YAML 文件提供语法与 JSON Schema 校验、格式化、补全与悬停提示。"
+      },
+      "detailSha256": "d433b12aa3879e28771e4f7f35ae6ff28b480e01279f8ff1c063a963cf01f78a",
+      "download": {
+        "filesSha256": "05b21fad03d870f87d9dbe6b24ce0eed25944d7faa1da2022ce279ba6f06f489",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/actions-bot-builder/winc-json-yaml/zip/3304c71e8f828cc6317283a33d25ba5aeae48c40"
+      },
+      "id": "actions-bot-builder.json-yaml",
+      "kind": "declarative",
+      "names": {
+        "en-US": "JSON & YAML",
+        "zh-CN": "JSON 与 YAML"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "12ef589abd0b0b32bcc63a9389ff9cfd7dfdd2ad31a4898feb5877672f3df774",
+      "source": {
+        "commit": "3304c71e8f828cc6317283a33d25ba5aeae48c40",
+        "committedAt": "2027-01-01T15:50:31+01:00",
+        "official": false,
+        "ownerId": "358771438",
+        "path": "plugins/json-yaml",
+        "repositoryId": "1520597231",
+        "url": "https://github.com/actions-bot-builder/winc-json-yaml"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets",
         "viewers"
@@ -464,6 +502,49 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Incrementally uploads the current workspace to Tencent COS and removes managed remote objects after local moves or deletions.",
+        "zh-CN": "把当前工作区增量上传到腾讯云 COS，并在本地移动或删除文件后清理已纳管的远端对象。"
+      },
+      "detailSha256": "891989d31e7a58f4f322a61fe138729d0bca1296b23a93597797baa4bea46cee",
+      "download": {
+        "filesSha256": "97168e690f6558c45a7dc493aeddca37af427cc61c246aca642f7646cc67875d",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/IIIStudio/winc-cos/zip/09770e83e18e64ddb902c64045fba36410a572ac"
+      },
+      "id": "ck.cos-upload",
+      "kind": "code",
+      "names": {
+        "en-US": "Winc COS Upload",
+        "zh-CN": "Winc COS 上传"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "faae96f838ad5510d330a34d1f0dbf68a1e2886ee093f4d0e5527ff51e0f4e55",
+      "source": {
+        "commit": "09770e83e18e64ddb902c64045fba36410a572ac",
+        "committedAt": "2027-01-01T23:22:11+08:00",
+        "official": false,
+        "ownerId": "255971758",
+        "path": "plugins/cos-upload",
+        "repositoryId": "1519905437",
+        "url": "https://github.com/IIIStudio/winc-cos"
+      },
+      "status": "active",
+      "version": "0.4.3",
+      "winc": ">=0.4.0,<0.5.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets"
       ],
@@ -632,11 +713,11 @@
       "descriptions": {
         "en-US": "左侧编写代码，右侧查看工作区、MAT 和命令行。支持运行脚本、选区与分节，使用 MATLAB 原生图窗。"
       },
-      "detailSha256": "cebc79f13051dacf3effce0e1dec3098236e1e27da15bfc273b0159269dd070f",
+      "detailSha256": "b819fa8994aba28eb3fc1f244305cf67ce34f09b395d426d5d0dea92d47c9734",
       "download": {
-        "filesSha256": "b81c056d0696d6206362c8df8a5b3e00fc89243299564df5cc76d6e858527bc6",
+        "filesSha256": "a5200d0761e35d45659989e01f7a215e01f3680be8e556b3e9674151986d260f",
         "type": "github-archive",
-        "url": "https://codeload.github.com/chengrui1120/winc-matlab/zip/7c5f006d53620fa714b889e9682b96cec04cfa8a"
+        "url": "https://codeload.github.com/chengrui1120/winc-matlab/zip/950dde8c6b86f4943ae26828c8b715c028f341ab"
       },
       "id": "cr.winc-matlab",
       "kind": "code",
@@ -651,10 +732,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "62eb3b7cda783ff8630c69ff913532d7af36a3789cb26dcd79746c05f5732f64",
+      "registrationSha256": "05302bdbe4e32272ee595d9af3893396df0da2cb64635ae815c8110804fbca3e",
       "source": {
-        "commit": "7c5f006d53620fa714b889e9682b96cec04cfa8a",
-        "committedAt": "2027-01-01T09:03:00Z",
+        "commit": "950dde8c6b86f4943ae26828c8b715c028f341ab",
+        "committedAt": "2027-01-01T15:05:21Z",
         "official": false,
         "ownerId": "58114843",
         "path": "plugins/matlab",
@@ -662,7 +743,7 @@
         "url": "https://github.com/chengrui1120/winc-matlab"
       },
       "status": "active",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "winc": ">=0.4.0"
     },
     {
@@ -698,6 +779,48 @@
       "status": "active",
       "version": "0.1.1",
       "winc": ">=0.3.978"
+    },
+    {
+      "categories": [
+        "ai",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Writes the current Winc editor selection to ~/.youarehere/ for CLI agents, like the VS Code extension in this repository."
+      },
+      "detailSha256": "036fa007b25420ec026da61aa19a7bd3c8edecc5617f570f2f4090fabbcae665",
+      "download": {
+        "filesSha256": "dcc2c675ae4f53a5ca5b7484f653db67a51b588f47bf667a07b9c0184d2ffad0",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/DBinK/YouAreHere/zip/f4572aabc8e480b9a6f4d0fe777e9374101b21ef"
+      },
+      "id": "dbink.youarehere",
+      "kind": "code",
+      "names": {
+        "en-US": "You Are Here"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "e6ea68beb7cbd4ed0c503c3fdd4c85b694d730f6f000f62441f56518d326564d",
+      "source": {
+        "commit": "f4572aabc8e480b9a6f4d0fe777e9374101b21ef",
+        "committedAt": "2027-01-02T04:25:20+08:00",
+        "official": false,
+        "ownerId": "21201676",
+        "path": "plugins/youarehere",
+        "repositoryId": "1375273845",
+        "url": "https://github.com/DBinK/YouAreHere"
+      },
+      "status": "active",
+      "version": "0.3.2",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -1127,6 +1250,51 @@
       },
       "status": "active",
       "version": "0.2.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "languages",
+        "formatters",
+        "debuggers",
+        "snippets"
+      ],
+      "descriptions": {
+        "en-US": "Native D2 plugin for Winc: DCD LSP (with Windows proxy) and optional serve-d, dfmt, dscanner, lldb, snippets, rdmd, and live DUB auto-configuration.",
+        "ru-RU": "Нативный D2-плагин для Winc: DCD LSP (с Windows-прокси) и опциональный serve-d, dfmt, dscanner, lldb, сниппеты, rdmd и живая автонастройка DUB."
+      },
+      "detailSha256": "0eefebc7bb171729fd0a1f4f53abfa85f421f082fd3c441b271d94bfaff1c883",
+      "download": {
+        "filesSha256": "c49ee03d38193b747771edfd6e209fc20589b66c185dbfab489650595535bf43",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/fixn0ll/winc-dlang-dcd/zip/49c86525fbe28b06d23f8b4b8bcbb78b400f89ed"
+      },
+      "id": "fixn0ll.dlang-dcd",
+      "kind": "code",
+      "names": {
+        "en-US": "D (DCD LSP)",
+        "ru-RU": "D (DCD LSP)"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "61355c2d34b2a309a538637ed1143ad72a00f89d6514677b6e08ec8350017965",
+      "source": {
+        "commit": "49c86525fbe28b06d23f8b4b8bcbb78b400f89ed",
+        "committedAt": "2027-01-01T17:23:36+02:00",
+        "official": false,
+        "ownerId": "123653752",
+        "path": "plugins/dlang-dcd",
+        "repositoryId": "1519364773",
+        "url": "https://github.com/fixn0ll/winc-dlang-dcd"
+      },
+      "status": "active",
+      "version": "0.4.3",
       "winc": ">=0.4.0"
     },
     {
@@ -2242,11 +2410,11 @@
       "descriptions": {
         "en-US": "An unofficial port of Material Icon Theme for Winc. Matches files by name and extension using a static set of SVG icons."
       },
-      "detailSha256": "41e9c9100e2617bb2a9eafe888fd89f67446c7203846e526e58b89c939252b21",
+      "detailSha256": "46203b257040d8e80d695616bd5cbee9e7040b40f32ff96c8e88fcde8e58633d",
       "download": {
-        "filesSha256": "b30229c5233293d995606518dcae6ead087428715393298a2d24161a57f6dcce",
+        "filesSha256": "c15997f0b332b0c3172ba78a2b09962aba8fbee56536e96b4647c2c53e79a5e7",
         "type": "github-archive",
-        "url": "https://codeload.github.com/M-Kepler/winc-material-icons/zip/dfdb3a51558513c543e5281ae8f2f4d9037e8262"
+        "url": "https://codeload.github.com/M-Kepler/winc-material-icons/zip/d43bbba59d2211cba84639081adc316bab6553d4"
       },
       "id": "m-kepler.material-icons",
       "kind": "declarative",
@@ -2255,10 +2423,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "4d165570a6fd28650afa16fa1d03f65b159b3cc4a283a6b9cdc081fe7997da21",
+      "registrationSha256": "71b311ec6dd5fb2300bf07b96b913dd8af9e46d4bb7507d896d986d9fc05df40",
       "source": {
-        "commit": "dfdb3a51558513c543e5281ae8f2f4d9037e8262",
-        "committedAt": "2026-12-28T12:26:40+08:00",
+        "commit": "d43bbba59d2211cba84639081adc316bab6553d4",
+        "committedAt": "2027-01-01T09:56:57Z",
         "official": false,
         "ownerId": "10304170",
         "path": "plugins/material-icons",
@@ -2266,7 +2434,7 @@
         "url": "https://github.com/M-Kepler/winc-material-icons"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "winc": ">=0.4.0"
     },
     {
@@ -2277,11 +2445,11 @@
         "en-US": "Dim Markdown syntax in the source editor using theme colors.",
         "zh-CN": "在源码编辑器中用主题色弱化 Markdown 语法标记。"
       },
-      "detailSha256": "03f5df8f6a25bfa0f5f4f6c0fce77504f4d10776601fce3d997697e1e5ef1c48",
+      "detailSha256": "bf80447fdf598dabec3e525646354476d425892d58c8c4a33904b79bc507472c",
       "download": {
-        "filesSha256": "19155038e4d44b717b80351e4d34e4ab1e6d89379ccd9669a259f5803e1f9779",
+        "filesSha256": "04bcec872e7c118be5639e5aa408cccff6ba29b50e7a999f7d1749464b5f8f81",
         "type": "github-archive",
-        "url": "https://codeload.github.com/haimu0427/MdInline/zip/2534ab27a1160ce565a6c5c2a2aa77e3d8818cf5"
+        "url": "https://codeload.github.com/haimu0427/MdInline/zip/fd04775ac61454e20142d83f0cd2c3b70da303fa"
       },
       "id": "mdinline.lite",
       "kind": "code",
@@ -2292,11 +2460,15 @@
         "file",
         "process"
       ],
-      "platforms": [],
-      "registrationSha256": "1ac84aa2f7cfc53384c076266659a70ca1064dacaf6ce76f9edc9b9c96beaf28",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "registrationSha256": "2896e6fcd385b3eedc7180a556c0fd2bfeb768ae65baad016371d5f5104e5716",
       "source": {
-        "commit": "2534ab27a1160ce565a6c5c2a2aa77e3d8818cf5",
-        "committedAt": "2026-12-31T12:56:26Z",
+        "commit": "fd04775ac61454e20142d83f0cd2c3b70da303fa",
+        "committedAt": "2027-01-01T14:40:34Z",
         "official": false,
         "ownerId": "177769575",
         "path": "plugins/mdinline-lite",
@@ -2304,7 +2476,7 @@
         "url": "https://github.com/haimu0427/MdInline"
       },
       "status": "active",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "winc": ">=0.4.0"
     },
     {
@@ -3248,6 +3420,40 @@
         "themes"
       ],
       "descriptions": {
+        "en-US": "Color theme that helps you navigate through the code"
+      },
+      "detailSha256": "9eeeff85f6806cbfeb65be8b04b331ea4e46bcbae4173842effe504fb33b9e90",
+      "download": {
+        "filesSha256": "9121225aec7515244b251772bfa28140c7ef81b60e8b1f3542c9d2e34f209724",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/skatromb/navigate-theme/zip/99af523f452bddc9ef95db5aa1496ffdd46c8ed5"
+      },
+      "id": "skatromb.navigate-theme",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Navigate"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "9b96871122e1740b57d19ba506f69b71f1309937f20e9c1a1d100b311aad8dde",
+      "source": {
+        "commit": "99af523f452bddc9ef95db5aa1496ffdd46c8ed5",
+        "committedAt": "2027-01-02T00:18:13+01:00",
+        "official": false,
+        "ownerId": "1759463",
+        "path": "plugins/navigate",
+        "repositoryId": "1432044630",
+        "url": "https://github.com/skatromb/navigate-theme"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.4.408"
+    },
+    {
+      "categories": [
+        "themes"
+      ],
+      "descriptions": {
         "en-US": "Shades of Purple and Super Dark themes converted from the VS Code theme by Ahmad Awais."
       },
       "detailSha256": "3ce3faa9ca99bd605d95a84efb60e102517b3d0829f552363ecc6cad96299713",
@@ -3439,11 +3645,11 @@
         "en-US": "Work with coding agents such as Claude Code, Codex, Antigravity and Gemini CLI in a panel beside the editor and review the changes they make.",
         "zh-CN": "在编辑器旁的面板中使用 Claude Code、Codex、Antigravity 和 Gemini CLI 等编程智能体，并审阅它们做出的修改。"
       },
-      "detailSha256": "35f082c5bd53a17c3e89d5b3dc36290b415e4b050c2d58f5879ea61f3187443f",
+      "detailSha256": "20f74d2dc332efe460d0cae99484eaa45f2767e2a3bcf902905f19d5c72614c1",
       "download": {
-        "filesSha256": "7a3f20393f0f61b6c6963877211c40503709b7fb7c3ffde5e0a3bc6f8536a03f",
+        "filesSha256": "6eec27d69b0afe55f39a39f1cf5e7b0acf7a08a6f261bbfbd98bd79991258fc3",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/711801e29ecd8449e5f8264223d2b5bf5d01b1f2"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/e698cc591df2c499bb02fb20ef63fb40441f7a4e"
       },
       "id": "winc.agent",
       "kind": "code",
@@ -3458,10 +3664,10 @@
         "terminals"
       ],
       "platforms": [],
-      "registrationSha256": "23926362f2693f0f5989734cb4883825678b118a34fc519db397a8c8a136bc03",
+      "registrationSha256": "cb33bab46dbfc14b01a7c9b8b2c74f6f4beabe6f398bb3ad5d9b1669d98cb5c4",
       "source": {
-        "commit": "711801e29ecd8449e5f8264223d2b5bf5d01b1f2",
-        "committedAt": "2027-01-01T19:44:33Z",
+        "commit": "e698cc591df2c499bb02fb20ef63fb40441f7a4e",
+        "committedAt": "2027-01-02T05:19:06Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/agent",
@@ -3469,7 +3675,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.11.0",
+      "version": "1.13.0",
       "winc": ">=0.4.0"
     },
     {
@@ -5739,11 +5945,11 @@
         "en-US": "Unofficial LeetCode plugin for Winc with CN/Global support, explorer, solutions, and judging.",
         "zh-CN": "Winc 非官方力扣刷题插件，支持中/国际站、题库、题解与在线判题。"
       },
-      "detailSha256": "e58a093caec3df23f985289730b49c4311bd9f829f39b8b574e4ec780a53717a",
+      "detailSha256": "fba28d240f2de40a2486ba9c11dcb1bf32fbaa7ca88fab7d540bd5cb0f62648f",
       "download": {
-        "filesSha256": "0c4920962f69ab344a9b5cad69c0ef7a807c40279312413e1058e80f18220023",
+        "filesSha256": "fc9b13267132b48fb230349533fae02dad391d4f77e74bf7e0d548a8c4381e8d",
         "type": "github-archive",
-        "url": "https://codeload.github.com/YicenLab/winc-leetcode/zip/f8a82eadff233f8cdc014b30a9c78bab40435bf8"
+        "url": "https://codeload.github.com/YicenLab/winc-leetcode/zip/c424e08000ba56523a71401545d73d6878362334"
       },
       "id": "yicenlab.leetcode",
       "kind": "code",
@@ -5756,10 +5962,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "d70238c6403c3703f66234a519243c61f85baaf57b7e2dc060ab6081ac8513ef",
+      "registrationSha256": "ba61c20cd456f4ad838e3e65f7afb81dc0fc1ca49287df3dcc92cbd1f31dd3e5",
       "source": {
-        "commit": "f8a82eadff233f8cdc014b30a9c78bab40435bf8",
-        "committedAt": "2026-12-31T19:17:41+08:00",
+        "commit": "c424e08000ba56523a71401545d73d6878362334",
+        "committedAt": "2027-01-02T01:46:29+08:00",
         "official": false,
         "ownerId": "30857339",
         "path": "plugins/leetcode",
@@ -5767,7 +5973,7 @@
         "url": "https://github.com/YicenLab/winc-leetcode"
       },
       "status": "active",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "winc": ">=0.4.0"
     },
     {
@@ -5851,8 +6057,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-01T19:45:29+00:00",
-  "registryCommit": "acea24283752e00a2229c3c69f678fad25f6f549",
+  "publishedAt": "2027-01-02T05:21:51+00:00",
+  "registryCommit": "ea586c6bc45b9e8b62e58a0f2f5ec9d1b417095d",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
