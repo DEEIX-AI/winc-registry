@@ -2,8 +2,8 @@ repository = "FantasyDream/winc-plugins"
 owner_id = 24907641
 repository_id = 1518870897
 path = "plugins/spring-endpoints"
-version = "0.2.0"
-commit = "1104a8839b066020418a809e45ef859e2b91b23d"
+version = "0.3.0"
+commit = "9189448ce5df0955328d617033d2d6d6da821d2e"
 
 [[authors]]
 name = "FantasyDream"
