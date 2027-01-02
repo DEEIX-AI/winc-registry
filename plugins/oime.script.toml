@@ -2,8 +2,8 @@ repository = "zaoangod/winc-plugin-oime-script"
 owner_id = 15064137
 repository_id = 1519648026
 path = "plugins/oime-script"
-version = "0.0.2"
-commit = "cff625b23d16eb4d94d68522561e05e593cb043c"
+version = "0.0.3"
+commit = "551e542296635dffb7d9120aa37f9b5b0ab7b67c"
 
 [[authors]]
 name = "zaoangod"
