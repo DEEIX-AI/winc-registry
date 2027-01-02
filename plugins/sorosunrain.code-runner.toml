@@ -1,0 +1,10 @@
+repository = "sorosunrain/winc-code-runner"
+owner_id = 10646353
+repository_id = 1517538495
+path = "plugins/code-runner"
+version = "1.0.2"
+commit = "8fadadec48b216ab2c1ade6c83ce75764a2d88e1"
+
+[[authors]]
+name = "sorosunrain"
+github = "sorosunrain"
