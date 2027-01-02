@@ -1,0 +1,11 @@
+repository = "fengling375/winc-unreal-angelscript"
+owner_id = 30562260
+repository_id = 1520415216
+categories = ["languages", "debuggers", "snippets"]
+path = "plugins/unreal-angelscript"
+version = "0.1.1"
+commit = "4bf13b6faf58fdb152d6531d7f31b6a75493362a"
+
+[[authors]]
+name = "fengling375"
+github = "fengling375"
