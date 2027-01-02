@@ -782,17 +782,61 @@
     },
     {
       "categories": [
+        "source-control",
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "AST-aware diff highlighting and content diff viewer powered by the external omnidiff CLI.",
+        "zh-CN": "基于外部 omnidiff CLI 的 AST 级差异高亮与多格式内容差异视图插件。"
+      },
+      "detailSha256": "22565b3d0d58be18b9ae200aeca1395df59c2266d1bb934b2307c4fa44aa648a",
+      "download": {
+        "filesSha256": "4a318aadbb929b40b90eab0fab3f891c0aaf43154e2c707d06925389d114590b",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/DBinK/winc-omnidiff/zip/fdec68c3b65c20297e7cdfb3ab6fde33e3f2314c"
+      },
+      "id": "dbink.omnidiff",
+      "kind": "code",
+      "names": {
+        "en-US": "OmniDiff",
+        "zh-CN": "OmniDiff"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "29b585192c421e9298b9d4af62ec035caa0a859f945c3970b6870489967c4061",
+      "source": {
+        "commit": "fdec68c3b65c20297e7cdfb3ab6fde33e3f2314c",
+        "committedAt": "2027-01-02T13:57:14+08:00",
+        "official": false,
+        "ownerId": "21201676",
+        "path": "plugins/omnidiff",
+        "repositoryId": "1520672735",
+        "url": "https://github.com/DBinK/winc-omnidiff"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.408"
+    },
+    {
+      "categories": [
         "ai",
         "tools"
       ],
       "descriptions": {
         "en-US": "Writes the current Winc editor selection to ~/.youarehere/ for CLI agents, like the VS Code extension in this repository."
       },
-      "detailSha256": "036fa007b25420ec026da61aa19a7bd3c8edecc5617f570f2f4090fabbcae665",
+      "detailSha256": "0b9ceee36587285f3e2f61ffb0f12a883f58dbd3748749591871e6973463df98",
       "download": {
-        "filesSha256": "dcc2c675ae4f53a5ca5b7484f653db67a51b588f47bf667a07b9c0184d2ffad0",
+        "filesSha256": "ca2ca8fbb5b3e3c86af3f7b218dd75c8a33763ac1a1d27cd4924f3426b151a62",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DBinK/YouAreHere/zip/f4572aabc8e480b9a6f4d0fe777e9374101b21ef"
+        "url": "https://codeload.github.com/DBinK/YouAreHere/zip/ee5f936396c1045566fc021fc9d0ab36ee3edd82"
       },
       "id": "dbink.youarehere",
       "kind": "code",
@@ -808,10 +852,10 @@
         "linux",
         "windows"
       ],
-      "registrationSha256": "e6ea68beb7cbd4ed0c503c3fdd4c85b694d730f6f000f62441f56518d326564d",
+      "registrationSha256": "5e29d53d363283d437b863ab5897fd077538470cd67f857582d20f51dce1df98",
       "source": {
-        "commit": "f4572aabc8e480b9a6f4d0fe777e9374101b21ef",
-        "committedAt": "2027-01-02T04:25:20+08:00",
+        "commit": "ee5f936396c1045566fc021fc9d0ab36ee3edd82",
+        "committedAt": "2027-01-02T06:06:57Z",
         "official": false,
         "ownerId": "21201676",
         "path": "plugins/youarehere",
@@ -819,7 +863,7 @@
         "url": "https://github.com/DBinK/YouAreHere"
       },
       "status": "active",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "winc": ">=0.4.0"
     },
     {
@@ -2328,6 +2372,49 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Spell checking for text and code with suggestions, quick fixes and workspace dictionaries.",
+        "zh-CN": "检查文本和代码中的拼写错误，提供建议、快速修复与工作区词典。"
+      },
+      "detailSha256": "2fa27479260dfe5c6dc7fbc6f945d5202a6476f86435ef7b4b31e3b6f69a3ff1",
+      "download": {
+        "filesSha256": "0edf0f28ecef6782f0ab907c51d4482be7f45a04d03dcfac8a3d355c0993066a",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/linauror/winc-spell-checker/zip/2373e12c3d1d93ceb4be90519e6c0e23acac37f3"
+      },
+      "id": "linauror.spell-checker",
+      "kind": "code",
+      "names": {
+        "en-US": "Spell Checker",
+        "zh-CN": "拼写检查"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "06ab5224756483a83683d93071975dec793b47d3e5cd91f825659245b2523273",
+      "source": {
+        "commit": "2373e12c3d1d93ceb4be90519e6c0e23acac37f3",
+        "committedAt": "2027-01-02T05:49:34Z",
+        "official": false,
+        "ownerId": "3039051",
+        "path": "plugins/spell-checker",
+        "repositoryId": "1520702628",
+        "url": "https://github.com/linauror/winc-spell-checker"
+      },
+      "status": "active",
+      "version": "0.1.12",
+      "winc": ">=0.4.408"
+    },
+    {
+      "categories": [
         "source-control"
       ],
       "descriptions": {
@@ -2608,11 +2695,11 @@
         "en-US": "Highlight, complete, validate and format .imc configuration files with oime-imc.",
         "zh-CN": "为 .imc 配置文件提供高亮、片段、布尔值补全、实时语法检查和格式化。"
       },
-      "detailSha256": "941c498611a3aebabfc40d5278c4c2e5a86a06937610ca592e08c6f60ea010a9",
+      "detailSha256": "5eeecd85633bbe396379978c17ca3b84731736b01691f7bc69548459a5a59001",
       "download": {
-        "filesSha256": "1522850aabbb1280f1fe1a72f52d7303c44f0ce92aab89fa3fa30c268797e0b3",
+        "filesSha256": "d5bef156b7db2447553cd9682713d68722823e56854c64eabf75e24166995189",
         "type": "github-archive",
-        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-imc/zip/1a79e6643f95e9741ef0a775891893f681dd4517"
+        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-imc/zip/4cd015b26697d8018869aa0a085c751421b43c0b"
       },
       "id": "oime.imc",
       "kind": "code",
@@ -2627,19 +2714,19 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "b48c86d950cb3a4a6a4171fa5757b7843d5f4b8572a1d66836aa503e4a9887ae",
+      "registrationSha256": "d8612f4c93d460bfb1b8e4f9e4365e532cfca2b0f4053365f6e4a4dd38bac947",
       "source": {
-        "commit": "1a79e6643f95e9741ef0a775891893f681dd4517",
-        "committedAt": "2026-12-31T07:17:00Z",
+        "commit": "4cd015b26697d8018869aa0a085c751421b43c0b",
+        "committedAt": "2027-01-02T08:18:46Z",
         "official": false,
         "ownerId": "15064137",
-        "path": "plugins/imc",
+        "path": "plugins/oime-imc",
         "repositoryId": "1518972295",
         "url": "https://github.com/zaoangod/winc-plugin-oime-imc"
       },
       "status": "active",
-      "version": "0.0.1",
-      "winc": ">=0.4.0,<0.5.0"
+      "version": "0.0.2",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -2651,11 +2738,11 @@
         "en-US": "Highlight, format, check and run .ime scripts with snippet support.",
         "zh-CN": "为 .ime 脚本提供语法高亮、代码片段、文档和选区格式化、编译检查和运行命令。"
       },
-      "detailSha256": "dfebfd32bee88b20433ac66fb6d367a05657fa90980740e01a67aa885054a0eb",
+      "detailSha256": "d4ea86dd7d33bedaa9eb749a020b97db1aebe774db11bfc9759bc9ab39e2f315",
       "download": {
-        "filesSha256": "b480dab5d5303876c5e1151dba5eb35da235c062e287e17802ef64773cccc5df",
+        "filesSha256": "d9d329a71159d8dcdbd1c2358860473d066653112b7683488cfeacc5e2e39706",
         "type": "github-archive",
-        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-script/zip/1951327b24ebdb6f351d267bf8703c91749502ea"
+        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-script/zip/cff625b23d16eb4d94d68522561e05e593cb043c"
       },
       "id": "oime.script",
       "kind": "code",
@@ -2670,10 +2757,10 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "fba52a7e4247974cc88723d63c797d6fec5a5b4b403cc83109d246acbeceea80",
+      "registrationSha256": "94c1bc310049d4c09f61473626a38171307f2f1b4887f82764f10db9e544efcf",
       "source": {
-        "commit": "1951327b24ebdb6f351d267bf8703c91749502ea",
-        "committedAt": "2027-01-01T03:43:54Z",
+        "commit": "cff625b23d16eb4d94d68522561e05e593cb043c",
+        "committedAt": "2027-01-02T08:47:15Z",
         "official": false,
         "ownerId": "15064137",
         "path": "plugins/oime-script",
@@ -2681,7 +2768,7 @@
         "url": "https://github.com/zaoangod/winc-plugin-oime-script"
       },
       "status": "active",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "winc": ">=0.4.0"
     },
     {
@@ -5735,6 +5822,42 @@
         "tools"
       ],
       "descriptions": {
+        "en-US": "Browse a Maven reactor, select profiles, preview commands and double-click goals to run them in the terminal."
+      },
+      "detailSha256": "6e007fd103a3196e73e21721bc41e34534d0bd6838ceb9009203fcd5223b564b",
+      "download": {
+        "filesSha256": "dd3709341a0265352566157708ebe82b53433703fa563644c1b7ca5e8c5058da",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/woaidachengzi/winc-maven/zip/5e070bc8daea919d9399ab39706730424211ed80"
+      },
+      "id": "woaidachengzi.maven-explorer",
+      "kind": "code",
+      "names": {
+        "en-US": "Maven Explorer"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "c7dfb3b50de6816fd94948f9916d4cdf06e81d2ffe8964016fefdc5d03fdf9c4",
+      "source": {
+        "commit": "5e070bc8daea919d9399ab39706730424211ed80",
+        "committedAt": "2027-01-02T13:53:21+08:00",
+        "official": false,
+        "ownerId": "27337481",
+        "path": "plugins/maven-explorer",
+        "repositoryId": "1520501005",
+        "url": "https://github.com/woaidachengzi/winc-maven"
+      },
+      "status": "active",
+      "version": "0.3.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
         "en-US": "Choose an environment, send the request at the caret in a .http file and inspect the formatted response in Winc.",
         "zh-CN": "在 .http 文件中选择环境，发送光标所在的请求，在 Winc 内查看格式化响应。"
       },
@@ -6178,8 +6301,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-02T05:23:36+00:00",
-  "registryCommit": "94c4c6b618a1ff919bb38e48bce6f4106de93029",
+  "publishedAt": "2027-01-02T09:18:49+00:00",
+  "registryCommit": "5d6f0375fcb291ee9eed8ec043a8ca5128e03d12",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
