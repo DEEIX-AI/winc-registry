@@ -4,7 +4,7 @@ owner_id = 20781253
 repository_id = 1520939153
 path = "plugins/ai-launchers"
 version = "0.1.0"
-commit = "781beb1e7a6b88e4e9c0538ff9f9fda3632ddaf5"
+commit = "781beb10c682579df2d7281911b791284dbb2a71"
 
 [[authors]]
 name = "Robert Wang"
