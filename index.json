@@ -431,14 +431,14 @@
         "tools"
       ],
       "descriptions": {
-        "en-US": "Translate selected text with Google Translate, look up each word of a selection, copy it or replace the selection.",
-        "zh-CN": "使用 Google 翻译查看选区译文、逐词查询释义、复制译文或替换选区。"
+        "en-US": "Translate selected text with Google or Bing, look up each word of a selection, copy it or replace the selection.",
+        "zh-CN": "使用 Google 或 Bing 翻译选区、逐词查询释义、复制译文或替换选区。"
       },
-      "detailSha256": "5de3a96864cda2a0ac1227edb28f4e2a3502998451f8442a3e474199b14aad80",
+      "detailSha256": "c1f07c66f4330332f0508cb35d0578bffb5f5be99ea7b781232f7df585b9039a",
       "download": {
-        "filesSha256": "6ea1fa4421a72190997f10c27733b32a21c2779bedf4eecacf27998cf6f58a3c",
+        "filesSha256": "a43809bb325f233bc1f296a10944a37e314aad59149588af4c1cbeb7d954193b",
         "type": "github-archive",
-        "url": "https://codeload.github.com/chinring7/winc-google-translate/zip/68de19645a9e988ac671956ef55ac97aa01bf61f"
+        "url": "https://codeload.github.com/chinring7/winc-google-translate/zip/a8ea000258cfe95ec8f8d7de3bbd0f64687a82f0"
       },
       "id": "chinring7.winc-google-translate",
       "kind": "code",
@@ -450,10 +450,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "4d328bb755cc62dda51dee1db6ed0cdf636cb4e987acc62aedf3a703a6825ec5",
+      "registrationSha256": "9b4626f96863f93f17c61a2be94a7342e40cf0b3f10baf3d40544156bea7256b",
       "source": {
-        "commit": "68de19645a9e988ac671956ef55ac97aa01bf61f",
-        "committedAt": "2027-01-01T15:42:37+08:00",
+        "commit": "a8ea000258cfe95ec8f8d7de3bbd0f64687a82f0",
+        "committedAt": "2027-01-02T19:13:45+08:00",
         "official": false,
         "ownerId": "160372878",
         "path": "plugins/winc-google-translate",
@@ -461,7 +461,7 @@
         "url": "https://github.com/chinring7/winc-google-translate"
       },
       "status": "active",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "winc": ">=0.4.0"
     },
     {
@@ -1307,11 +1307,11 @@
         "en-US": "Native D2 plugin for Winc: DCD LSP (with Windows proxy) and optional serve-d, dfmt, dscanner, lldb, snippets, rdmd, and live DUB auto-configuration.",
         "ru-RU": "Нативный D2-плагин для Winc: DCD LSP (с Windows-прокси) и опциональный serve-d, dfmt, dscanner, lldb, сниппеты, rdmd и живая автонастройка DUB."
       },
-      "detailSha256": "0eefebc7bb171729fd0a1f4f53abfa85f421f082fd3c441b271d94bfaff1c883",
+      "detailSha256": "89c0f30392469c6a29613899faf7f90ae3d599b3aaf89950703f2329ebad7841",
       "download": {
-        "filesSha256": "c49ee03d38193b747771edfd6e209fc20589b66c185dbfab489650595535bf43",
+        "filesSha256": "3f6511756e00b91246b5983c0d199a85672293e7a1555fa5c5f8fc9958a90654",
         "type": "github-archive",
-        "url": "https://codeload.github.com/fixn0ll/winc-dlang-dcd/zip/49c86525fbe28b06d23f8b4b8bcbb78b400f89ed"
+        "url": "https://codeload.github.com/fixn0ll/winc-dlang-dcd/zip/470891278fc6c4e6218284fafbc49609033012b1"
       },
       "id": "fixn0ll.dlang-dcd",
       "kind": "code",
@@ -1327,10 +1327,10 @@
         "linux",
         "windows"
       ],
-      "registrationSha256": "61355c2d34b2a309a538637ed1143ad72a00f89d6514677b6e08ec8350017965",
+      "registrationSha256": "b0f0b4db0b95628c351b4f131ee3b7caad66aa582475b8481d13e22ceb6e4d2b",
       "source": {
-        "commit": "49c86525fbe28b06d23f8b4b8bcbb78b400f89ed",
-        "committedAt": "2027-01-01T17:23:36+02:00",
+        "commit": "470891278fc6c4e6218284fafbc49609033012b1",
+        "committedAt": "2027-01-02T18:29:46+02:00",
         "official": false,
         "ownerId": "123653752",
         "path": "plugins/dlang-dcd",
@@ -1338,7 +1338,7 @@
         "url": "https://github.com/fixn0ll/winc-dlang-dcd"
       },
       "status": "active",
-      "version": "0.4.3",
+      "version": "0.4.5",
       "winc": ">=0.4.0"
     },
     {
@@ -2034,6 +2034,45 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "收藏常用文件和文件夹，在侧边栏（或文件树下方）以树形列表常驻显示，支持自定义分组与显示名称、页面内表单编辑，单击即可打开。作者：KaiNing。"
+      },
+      "detailSha256": "f7cbb1b447db5616b842e839cf24338f08841a362ced6df7f18233e1b07b5177",
+      "download": {
+        "filesSha256": "a6f0b9bc70f4f985e632509ed8c9757db0caaef3c4ad4f38df8231342f395b99",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/KaiNing/winc-favorites/zip/770c1812930b7995878f1099155f7305338f4bed"
+      },
+      "id": "kainning.favorites",
+      "kind": "code",
+      "names": {
+        "en-US": "收藏树"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "227b8dcb69e12ae0918d8890e9c3ebf49b95a4f7c00400ebb2e9dc55e1c9db1d",
+      "source": {
+        "commit": "770c1812930b7995878f1099155f7305338f4bed",
+        "committedAt": "2027-01-02T17:51:14+08:00",
+        "official": false,
+        "ownerId": "3782712",
+        "path": "plugins/favorites",
+        "repositoryId": "1520586796",
+        "url": "https://github.com/KaiNing/winc-favorites"
+      },
+      "status": "active",
+      "version": "3.0.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages"
       ],
       "descriptions": {
@@ -2269,13 +2308,13 @@
         "themes"
       ],
       "descriptions": {
-        "en-US": "Colourful file-type icons for the file tree, Git views, editor tabs, quick open and search results. A declarative port of the Atom file-icons package."
+        "en-US": "Colourful file and folder icons for the file tree, Git views, editor tabs, quick open and search results, based on Atom Material Icons."
       },
-      "detailSha256": "d5242bb0f7c4e24a5e82e79c048e304e8e9b4dd6dc7dd9be7d1242f5e88c2192",
+      "detailSha256": "3b1c9d98445dabb546e329b4ce5b7f1774d0a9e7ca79f98fba1639acf1c722e6",
       "download": {
-        "filesSha256": "00f131262774b24a6f86a3ef0b3bdebd2571e7b20d0a809bf5a85605a570a67d",
+        "filesSha256": "acd2f876757b5c72a5474b1bcd3658e1efdf056caf04c0a14f826b90c78f33ec",
         "type": "github-archive",
-        "url": "https://codeload.github.com/lazhenyi/winc-file-icons/zip/464d7f9f7d30ae72eb43a9df95e4581bcaf6e8ab"
+        "url": "https://codeload.github.com/lazhenyi/winc-file-icons/zip/4e657f486bbe25c7ec818ee8c1b9b6e8bc08c636"
       },
       "id": "lazhenyi.file-icons",
       "kind": "declarative",
@@ -2284,10 +2323,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "9f661e9393d1f007709e95c7cea6db781535219625e1339623ceabfb7b7ecf08",
+      "registrationSha256": "a452dc4a44153c80f3e567b4f98cf687b4f00721da337b1659aaa54e3ead6593",
       "source": {
-        "commit": "464d7f9f7d30ae72eb43a9df95e4581bcaf6e8ab",
-        "committedAt": "2026-12-25T01:06:58+08:00",
+        "commit": "4e657f486bbe25c7ec818ee8c1b9b6e8bc08c636",
+        "committedAt": "2027-01-02T18:36:39+08:00",
         "official": false,
         "ownerId": "150743559",
         "path": "plugins/file-icons",
@@ -2295,8 +2334,8 @@
         "url": "https://github.com/lazhenyi/winc-file-icons"
       },
       "status": "active",
-      "version": "1.1.0",
-      "winc": ">=0.3.1031"
+      "version": "2.0.0",
+      "winc": ">=0.4.1"
     },
     {
       "categories": [
@@ -2526,6 +2565,45 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Search selected text in the default browser from the context menu or a keyboard shortcut.",
+        "zh-CN": "用系统默认浏览器搜索选中的文字，支持右键菜单和快捷键。"
+      },
+      "detailSha256": "b02af6fd6a3ec7f1a2bde57820833c5b0ccf25dc067aea2d69ac1473ab251c3c",
+      "download": {
+        "filesSha256": "09f3401d5be9c73b9823f31b1aa893ea531c79dbd7789fb4676b288676120904",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/M-Kepler/winc-simple-search/zip/2352df6a98c81747485101d8bb7ca837c86bbd8e"
+      },
+      "id": "m-kepler.simple-search",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Simple Search"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "ba9647a1e194ae9f2290c15a0fd6bafa0aa7983ba9f83f1e56b62829321af902",
+      "source": {
+        "commit": "2352df6a98c81747485101d8bb7ca837c86bbd8e",
+        "committedAt": "2027-01-02T18:59:16+08:00",
+        "official": false,
+        "ownerId": "10304170",
+        "path": "plugins/simple-search",
+        "repositoryId": "1521622512",
+        "url": "https://github.com/M-Kepler/winc-simple-search"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.4.408"
+    },
+    {
+      "categories": [
         "languages"
       ],
       "descriptions": {
@@ -2695,11 +2773,11 @@
         "en-US": "Highlight, complete, validate and format .imc configuration files with oime-imc.",
         "zh-CN": "为 .imc 配置文件提供高亮、片段、布尔值补全、实时语法检查和格式化。"
       },
-      "detailSha256": "5eeecd85633bbe396379978c17ca3b84731736b01691f7bc69548459a5a59001",
+      "detailSha256": "bc0231cd4a3ae7f83b32c93ee155534196bf0bf42fc1415da69f7b68cf396646",
       "download": {
-        "filesSha256": "d5bef156b7db2447553cd9682713d68722823e56854c64eabf75e24166995189",
+        "filesSha256": "479a1ba787c61309b914a67c197d8e839e7b18bfaae7b45d000c3983992ffe4c",
         "type": "github-archive",
-        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-imc/zip/4cd015b26697d8018869aa0a085c751421b43c0b"
+        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-imc/zip/7e6b0e6123f67d7891afc2c42fb52112ad702eed"
       },
       "id": "oime.imc",
       "kind": "code",
@@ -2714,10 +2792,10 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "d8612f4c93d460bfb1b8e4f9e4365e532cfca2b0f4053365f6e4a4dd38bac947",
+      "registrationSha256": "5d1f7aea986d2562a87502ce93c03e455be0159623a8e1a2c8a2a47c504a19ba",
       "source": {
-        "commit": "4cd015b26697d8018869aa0a085c751421b43c0b",
-        "committedAt": "2027-01-02T08:18:46Z",
+        "commit": "7e6b0e6123f67d7891afc2c42fb52112ad702eed",
+        "committedAt": "2027-01-02T09:39:54Z",
         "official": false,
         "ownerId": "15064137",
         "path": "plugins/oime-imc",
@@ -2725,7 +2803,7 @@
         "url": "https://github.com/zaoangod/winc-plugin-oime-imc"
       },
       "status": "active",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "winc": ">=0.4.0"
     },
     {
@@ -2738,11 +2816,11 @@
         "en-US": "Highlight, format, check and run .ime scripts with snippet support.",
         "zh-CN": "为 .ime 脚本提供语法高亮、代码片段、文档和选区格式化、编译检查和运行命令。"
       },
-      "detailSha256": "d4ea86dd7d33bedaa9eb749a020b97db1aebe774db11bfc9759bc9ab39e2f315",
+      "detailSha256": "2afb993217c8e6497f681ecfb53968455cb0096d5462a9099370e001759bafd1",
       "download": {
-        "filesSha256": "d9d329a71159d8dcdbd1c2358860473d066653112b7683488cfeacc5e2e39706",
+        "filesSha256": "51c035071d490d7565e562f5b5cc941248b3e9cdce275c09df8fcff4cf6b6582",
         "type": "github-archive",
-        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-script/zip/cff625b23d16eb4d94d68522561e05e593cb043c"
+        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-script/zip/551e542296635dffb7d9120aa37f9b5b0ab7b67c"
       },
       "id": "oime.script",
       "kind": "code",
@@ -2757,10 +2835,10 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "94c1bc310049d4c09f61473626a38171307f2f1b4887f82764f10db9e544efcf",
+      "registrationSha256": "1bc73bf8121d649dc51db928c21716a2d1c7bde2d5374244402e39b9b14ae8e9",
       "source": {
-        "commit": "cff625b23d16eb4d94d68522561e05e593cb043c",
-        "committedAt": "2027-01-02T08:47:15Z",
+        "commit": "551e542296635dffb7d9120aa37f9b5b0ab7b67c",
+        "committedAt": "2027-01-02T09:45:50Z",
         "official": false,
         "ownerId": "15064137",
         "path": "plugins/oime-script",
@@ -2768,7 +2846,7 @@
         "url": "https://github.com/zaoangod/winc-plugin-oime-script"
       },
       "status": "active",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "winc": ">=0.4.0"
     },
     {
@@ -3693,6 +3771,49 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Run a selection or file in a Winc terminal with built-in language support and custom commands.",
+        "zh-CN": "在 Winc 终端中运行选区或文件，支持多种语言和自定义命令。"
+      },
+      "detailSha256": "bc57006ebdddca80c728d298893dc6387d1d687559305bd7acba1bb2aff94b41",
+      "download": {
+        "filesSha256": "29ef7fa380c8ca025010e57e92e51e29581fcda03800507142fd97c63c3e61a0",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/sorosunrain/winc-code-runner/zip/8fadadec48b216ab2c1ade6c83ce75764a2d88e1"
+      },
+      "id": "sorosunrain.code-runner",
+      "kind": "code",
+      "names": {
+        "en-US": "Code Runner",
+        "zh-CN": "代码运行器"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "8f143ab08659a24e69bc37820940bcff3e56f889b7a3c1b2f880a15266bdd380",
+      "source": {
+        "commit": "8fadadec48b216ab2c1ade6c83ce75764a2d88e1",
+        "committedAt": "2027-01-02T23:00:49+08:00",
+        "official": false,
+        "ownerId": "10646353",
+        "path": "plugins/code-runner",
+        "repositoryId": "1517538495",
+        "url": "https://github.com/sorosunrain/winc-code-runner"
+      },
+      "status": "active",
+      "version": "1.0.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "ai"
       ],
       "descriptions": {
@@ -3799,6 +3920,40 @@
       "status": "active",
       "version": "1.0.0",
       "winc": ">=0.3.978"
+    },
+    {
+      "categories": [
+        "themes"
+      ],
+      "descriptions": {
+        "en-US": "为 Winc 的文件和目录显示 Material 图标，非官方移植自 Material Icon Theme。"
+      },
+      "detailSha256": "8cb27f9cbf592ea1cc6b934f9533e82eff180b944ccddad73cee7ad6366285fd",
+      "download": {
+        "filesSha256": "e3c536cfb48bbe2dcb2cefb20f21458d7b7399646f8e87d389ab9fe6d8d7f137",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/landon818/twig-material-icons/zip/7ad09d3d420ea07c9b66734b576cfb9523e18d07"
+      },
+      "id": "twig.material-icons",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Twig Material Icons"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "7a679d95b7a731d237b61d6b517faab4f199e5323d49a249e14208594c727e28",
+      "source": {
+        "commit": "7ad09d3d420ea07c9b66734b576cfb9523e18d07",
+        "committedAt": "2027-01-02T21:13:25+08:00",
+        "official": false,
+        "ownerId": "92028829",
+        "path": "plugins/twig-material-icons",
+        "repositoryId": "1521685143",
+        "url": "https://github.com/landon818/twig-material-icons"
+      },
+      "status": "active",
+      "version": "5.41.0",
+      "winc": ">=0.4.408,<0.5.0"
     },
     {
       "categories": [
@@ -5824,11 +5979,11 @@
       "descriptions": {
         "en-US": "Browse a Maven reactor, select profiles, preview commands and double-click goals to run them in the terminal."
       },
-      "detailSha256": "6e007fd103a3196e73e21721bc41e34534d0bd6838ceb9009203fcd5223b564b",
+      "detailSha256": "0d11c2633f7a6e8627949afa5179c60909d8cc541c9125806a40e3d80628b4c4",
       "download": {
-        "filesSha256": "dd3709341a0265352566157708ebe82b53433703fa563644c1b7ca5e8c5058da",
+        "filesSha256": "8e0aea768548d8e7ac527420103a9cb43549f7d0248e98fa5a5b5d10542d4b50",
         "type": "github-archive",
-        "url": "https://codeload.github.com/woaidachengzi/winc-maven/zip/5e070bc8daea919d9399ab39706730424211ed80"
+        "url": "https://codeload.github.com/woaidachengzi/winc-maven/zip/81fd56d732ff1cfaaa38bfb41cc7567ca8796cb4"
       },
       "id": "woaidachengzi.maven-explorer",
       "kind": "code",
@@ -5839,10 +5994,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "c7dfb3b50de6816fd94948f9916d4cdf06e81d2ffe8964016fefdc5d03fdf9c4",
+      "registrationSha256": "e2bc515a645c58ba6e35d138ea6cf737722b27e6a99d1fb892800693cb6c2cc7",
       "source": {
-        "commit": "5e070bc8daea919d9399ab39706730424211ed80",
-        "committedAt": "2027-01-02T13:53:21+08:00",
+        "commit": "81fd56d732ff1cfaaa38bfb41cc7567ca8796cb4",
+        "committedAt": "2027-01-02T20:03:25+08:00",
         "official": false,
         "ownerId": "27337481",
         "path": "plugins/maven-explorer",
@@ -5850,7 +6005,7 @@
         "url": "https://github.com/woaidachengzi/winc-maven"
       },
       "status": "active",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "winc": ">=0.4.0"
     },
     {
@@ -6140,6 +6295,48 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Beautify, uglify, escape, unescape and validate JSON. Large numbers keep their full precision.",
+        "zh-CN": "美化、压缩、转义、反转义和校验 JSON，大数保持完整精度。"
+      },
+      "detailSha256": "3b278b051735336720f86879c207903b10e1cd5a4eec9d87f3769aaf85ae9c29",
+      "download": {
+        "filesSha256": "1f58eb9c26d20f0857fd5e3605da25ce667c8c1ba4518e4ba47ccdac330cacd3",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/yaohy2014/winc-tools/zip/192941449d078a62ed24c9e8df28809d7651a4f6"
+      },
+      "id": "yaohy2014.winc-json-tools",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Winc JSON Tools",
+        "zh-CN": "Winc JSON 工具"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "cadb3013ca11b7602e1125c1236099196dd99a7402748d8d022e905b6d57a8e1",
+      "source": {
+        "commit": "192941449d078a62ed24c9e8df28809d7651a4f6",
+        "committedAt": "2027-01-02T18:00:35+08:00",
+        "official": false,
+        "ownerId": "118656244",
+        "path": "plugins/winc-json-tools",
+        "repositoryId": "1521459443",
+        "url": "https://github.com/yaohy2014/winc-tools"
+      },
+      "status": "active",
+      "version": "1.2.5",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "viewers"
       ],
       "descriptions": {
@@ -6301,8 +6498,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-02T09:18:49+00:00",
-  "registryCommit": "5d6f0375fcb291ee9eed8ec043a8ca5128e03d12",
+  "publishedAt": "2027-01-02T17:07:38+00:00",
+  "registryCommit": "b3262708c3b2bed6ffc5d8c079a4ca27f3d478d9",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
